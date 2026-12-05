@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { missThreshold, scoreCentury, scoreCommander, scoreHost } from "../src/scoring";
 
-describe("Commander's Call", () => {
+describe("Commander’s Call", () => {
   it("awards 100 for the right letter and 0 for a miss", () => {
     expect(scoreCommander("B", "B")).toBe(100);
     expect(scoreCommander("A", "B")).toBe(0);
@@ -16,7 +16,7 @@ describe("Count the Host", () => {
   );
 
   it.each([[100, 100], [150, 100], [200, 100], [80, 80], [250, 80], [600, 0]])(
-    "scores a guess of %i against a range of 100-200 as %i",
+    "scores a guess of %i against a range of 100–200 as %i",
     (guess, points) => expect(scoreHost(guess, { low: 100, high: 200 })).toBe(points),
   );
 
@@ -29,7 +29,7 @@ describe("Count the Host", () => {
 
 describe("Which Century?", () => {
   it.each([[1400, 100], [1420, 100], [1450, 100], [1325, 50], [1525, 50], [1526, 49], [1600, 0], [1900, 0]])(
-    "scores a guess of %i against 1400-1450 as %i",
+    "scores a guess of %i against 1400–1450 as %i",
     (guess, points) => expect(scoreCentury(guess, 1400, 1450)).toBe(points),
   );
 

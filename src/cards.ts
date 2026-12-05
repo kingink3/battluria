@@ -61,7 +61,7 @@ export interface CenturyCard extends CardBase {
 export type Card = CommanderCard | HostCard | CenturyCard;
 
 export const mechanicNames: Record<Mechanic, string> = {
-  cc: "Commander's Call",
+  cc: "Commander’s Call",
   ch: "Count the Host",
   wc: "Which Century?",
 };

@@ -165,7 +165,12 @@ try {
     const source = readFileSync("dist/assets/" + asset, "utf8");
     assert(!source.includes("cc-agincourt-1415") && !source.includes("wc-placeholder"));
   }
+  await ready("http://127.0.0.1:5173");
+  await page.goto("http://127.0.0.1:5173", { waitUntil: "domcontentloaded" });
+  assert(await page.getByRole("button", { name: "Run", exact: true }).isEnabled());
+  assert.match(await page.locator("main").innerText(), /includes draft cards/);
   await page.close();
+  console.log("Dev server includes draft cards.");
   console.log("Checked-only preview: empty starter deck, no draft card IDs or placeholder assets in dist.");
 } finally {
   await desktop.close();

@@ -53,7 +53,7 @@ function home(): void {
   actions.append(run, survival, button("Codex of Battles", codex), button("Settings", settings));
 
   const content: HTMLElement[] = [paragraph("A solo history game about warfare from the 12th to the 19th century."), actions];
-  if (includesDrafts && cards.some(card => card.status === "draft")) content.push(paragraph("Preview edition � includes draft cards."));
+  if (includesDrafts && cards.some(card => card.status === "draft")) content.push(paragraph("Preview edition · includes draft cards."));
   if (!cards.length) content.push(paragraph("No checked cards are available in this edition."));
   else if (run.disabled) content.push(paragraph("Run needs cards for all three mechanics."));
   if (cards.length && survival.disabled) content.push(paragraph("Last Stand needs difficulty 1 cards."));
@@ -76,9 +76,9 @@ function start(mode: Mode): void {
 function status(session: Session, cardNumber: number): HTMLElement {
   const survival = session.mode === "Last Stand";
   const line = element("div", undefined, "round-status");
-  line.append(paragraph(session.mode + " � Card " + cardNumber + (survival ? "" : " / 10")));
-  if (survival) line.append(paragraph("Lives � " + session.lives + " / 3"));
-  line.append(paragraph("Points � " + number.format(session.points)));
+  line.append(paragraph(session.mode + " · Card " + cardNumber + (survival ? "" : " / 10")));
+  if (survival) line.append(paragraph("Lives · " + session.lives + " / 3"));
+  line.append(paragraph("Points · " + number.format(session.points)));
   return line;
 }
 
@@ -133,13 +133,13 @@ function summary(session: Session, depleted = false): void {
   const panel = element("section", undefined, "panel");
   const survival = session.mode === "Last Stand";
   if (survival) {
-    panel.append(paragraph("Cards survived � " + number.format(session.survived), "result"));
-    panel.append(paragraph("Total points � " + number.format(session.points)));
-    panel.append(paragraph("Best Last Stand � " + number.format(progress.bestSurvival)));
+    panel.append(paragraph("Cards survived · " + number.format(session.survived), "result"));
+    panel.append(paragraph("Total points · " + number.format(session.points)));
+    panel.append(paragraph("Best Last Stand · " + number.format(progress.bestSurvival)));
   } else {
-    panel.append(paragraph("Run score � " + number.format(session.points) + " / 1,000", "result"));
-    panel.append(paragraph("Best Run � " + number.format(progress.bestRun)));
-    panel.append(paragraph("Correct answers � " + session.correct + " / " + session.rounds));
+    panel.append(paragraph("Run score · " + number.format(session.points) + " / 1,000", "result"));
+    panel.append(paragraph("Best Run · " + number.format(progress.bestRun)));
+    panel.append(paragraph("Correct answers · " + session.correct + " / " + session.rounds));
   }
   if (depleted) panel.append(paragraph("No eligible card can follow the last battle in this edition."));
   panel.append(element("h2", "New battles"), session.unlocked.length ? list(session.unlocked) : paragraph("None this session."));

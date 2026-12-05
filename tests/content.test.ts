@@ -13,7 +13,7 @@ describe("card validation", () => {
     deck.wc[0].licence = "All rights reserved";
     const message = validateDeck(deck).join("\n");
     expect(message).toContain("duplicate card ID");
-    expect(message).toContain("min � answer low � answer high � max");
+    expect(message).toContain("min ≤ answer low ≤ answer high ≤ max");
     expect(message).toContain("/licence");
   });
 

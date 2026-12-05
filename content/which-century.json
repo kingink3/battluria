@@ -13,7 +13,7 @@
     "title": "Which Century? demo card 1",
     "museum": null,
     "object_url": null,
-    "date_label": "Demo answer: 1250-1290 (synthetic)",
+    "date_label": "Demo answer: 1250–1290 (synthetic)",
     "year_low": 1250,
     "year_high": 1290,
     "licence": "CC0-1.0"
@@ -32,7 +32,7 @@
     "title": "Which Century? demo card 2",
     "museum": null,
     "object_url": null,
-    "date_label": "Demo answer: 1520-1570 (synthetic)",
+    "date_label": "Demo answer: 1520–1570 (synthetic)",
     "year_low": 1520,
     "year_high": 1570,
     "licence": "CC0-1.0"
@@ -51,7 +51,7 @@
     "title": "Which Century? demo card 3",
     "museum": null,
     "object_url": null,
-    "date_label": "Demo answer: 1730-1780 (synthetic)",
+    "date_label": "Demo answer: 1730–1780 (synthetic)",
     "year_low": 1730,
     "year_high": 1780,
     "licence": "CC0-1.0"

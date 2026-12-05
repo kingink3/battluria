@@ -65,7 +65,7 @@ export function validateDeck(deck, { production = false } = {}) {
         const low = card.value ?? card.low;
         const high = card.value ?? card.high;
         if (card.min >= card.max || low > high || low < card.min || high > card.max) {
-          fail("expected min < max and min � answer low � answer high � max");
+          fail("expected min < max and min ≤ answer low ≤ answer high ≤ max");
         }
       } else {
         if (card.year_low > card.year_high) fail("year_low exceeds year_high");

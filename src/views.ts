@@ -37,7 +37,7 @@ export function timeline(marks: Progress["marks"]): HTMLElement {
     const progress = element("progress");
     progress.max = 10;
     progress.value = count;
-    progress.setAttribute("aria-label", ordinalCentury(century) + " � " + count + " of 10 marks");
+    progress.setAttribute("aria-label", ordinalCentury(century) + " · " + count + " of 10 marks");
     segment.append(element("span", century + "th"), progress, element("small", count === 10 ? "Forged" : count + "/10"));
     segments.append(segment);
   }
@@ -50,14 +50,14 @@ export function records(progress: Progress): HTMLElement {
   const total = mechanics.reduce((sum, mechanic) => sum + progress.stats[mechanic].answered, 0);
   section.append(element("h2", "Personal records"));
   section.append(list([
-    "Best Run � " + number.format(progress.bestRun) + " / 1,000",
-    "Best Last Stand � " + number.format(progress.bestSurvival) + " cards survived",
-    "Total cards answered � " + number.format(total),
+    "Best Run · " + number.format(progress.bestRun) + " / 1,000",
+    "Best Last Stand · " + number.format(progress.bestSurvival) + " cards survived",
+    "Total cards answered · " + number.format(total),
   ]));
   const stats = mechanics.map(mechanic => {
     const { answered, correct } = progress.stats[mechanic];
-    const accuracy = answered ? Math.round(correct / answered * 100) + "%" : "-";
-    return mechanicNames[mechanic] + " � " + accuracy;
+    const accuracy = answered ? Math.round(correct / answered * 100) + "%" : "—";
+    return mechanicNames[mechanic] + " · " + accuracy;
   });
   section.append(element("h3", "Accuracy"), list(stats));
   return section;
@@ -70,7 +70,7 @@ function guessForm(card: HostCard | Extract<Card, { mechanic: "wc" }>, onAnswer:
   const defaultValue = host ? Math.min(max, Math.max(min, Math.round(Math.sqrt(min * max)))) : 1500;
 
   const form = element("form", undefined, "guess-form");
-  const inputLabel = element("label", host ? "Your estimate � " + card.unit : "Your year");
+  const inputLabel = element("label", host ? "Your estimate · " + card.unit : "Your year");
   const input = element("input");
   input.type = "number";
   input.inputMode = host ? "decimal" : "numeric";
@@ -142,7 +142,7 @@ export function question(card: Card, onAnswer: (guess: Guess) => void): HTMLElem
       image.width = 480;
       image.height = 300;
       panel.append(element("h2", card.object_type), image);
-      if (card.placeholder) panel.append(paragraph("Draft placeholder � the date is for testing."));
+      if (card.placeholder) panel.append(paragraph("Draft placeholder · the date is for testing."));
     }
     panel.append(guessForm(card, onAnswer));
   }
@@ -152,16 +152,16 @@ export function question(card: Card, onAnswer: (guess: Guess) => void): HTMLElem
 export function hostAnswer(card: HostCard): string {
   return "value" in card
     ? number.format(card.value) + " " + card.unit
-    : number.format(card.low) + "-" + number.format(card.high) + " " + card.unit;
+    : number.format(card.low) + "–" + number.format(card.high) + " " + card.unit;
 }
 
 export function reveal(card: Card, guess: Guess, points: number, correct: boolean): HTMLElement {
   const section = element("section", undefined, "panel reveal");
-  section.append(paragraph((correct ? "Hit" : "Miss") + " � " + points + " / 100 points", "result"));
+  section.append(paragraph((correct ? "Hit" : "Miss") + " · " + points + " / 100 points", "result"));
   switch (card.mechanic) {
     case "cc": {
       section.append(element("h2", card.battle_name), paragraph(card.date_label));
-      section.append(paragraph("Your answer � " + guess), paragraph("Correct answer � " + card.answer + ". " + card.decision));
+      section.append(paragraph("Your answer · " + guess), paragraph("Correct answer · " + card.answer + ". " + card.decision));
       section.append(paragraph(card.outcome));
       const art = illustration(card);
       if (art) section.append(art);
@@ -169,14 +169,14 @@ export function reveal(card: Card, guess: Guess, points: number, correct: boolea
     }
     case "ch":
       section.append(element("h2", hostAnswer(card)));
-      section.append(paragraph("Your estimate � " + number.format(Number(guess)) + " " + card.unit));
+      section.append(paragraph("Your estimate · " + number.format(Number(guess)) + " " + card.unit));
       section.append(paragraph(card.context));
       break;
     case "wc":
-      section.append(element("h2", card.title), paragraph(card.date_label), paragraph("Your year � " + guess));
+      section.append(element("h2", card.title), paragraph(card.date_label), paragraph("Your year · " + guess));
       if (card.museum && card.object_url) section.append(link(card.museum, card.object_url));
-      if (card.placeholder) section.append(paragraph("Prototype asset � synthetic date"));
-      section.append(paragraph("Image licence � " + card.licence));
+      if (card.placeholder) section.append(paragraph("Prototype asset · synthetic date"));
+      section.append(paragraph("Image licence · " + card.licence));
       break;
   }
   if (card.sources.length) section.append(sources(card.sources));
@@ -189,7 +189,7 @@ export function battleCollection(
   const section = element("section");
   const unlocked = battles.filter(battle => progress.unlocked.includes(battle.battle_id));
   section.append(paragraph(unlocked.length + " / " + battles.length + " battles"));
-  if (!battles.length) section.append(paragraph("Battle entries appear when Commander's Call cards are available."));
+  if (!battles.length) section.append(paragraph("Battle entries appear when Commander’s Call cards are available."));
   const grid = element("ul", undefined, "codex-grid");
   for (const battle of battles) {
     const entry = element("li");
@@ -208,9 +208,9 @@ export function battleCollection(
 export function battleEntry(card: CommanderCard, facts: HostCard[], progress: Progress): HTMLElement {
   const section = element("section", undefined, "panel");
   section.append(paragraph(card.date_label));
-  if (card.place) section.append(paragraph("Place � " + card.place));
-  if (card.sides?.length) section.append(paragraph("Sides � " + card.sides.join(" � ")));
-  if (card.commanders?.length) section.append(paragraph("Commanders � " + card.commanders.join(" � ")));
+  if (card.place) section.append(paragraph("Place · " + card.place));
+  if (card.sides?.length) section.append(paragraph("Sides · " + card.sides.join(" · ")));
+  if (card.commanders?.length) section.append(paragraph("Commanders · " + card.commanders.join(" · ")));
   section.append(element("h2", "Decision"), paragraph(card.decision), element("h2", "Outcome"), paragraph(card.outcome));
   const art = illustration(card);
   if (art) section.append(art);
@@ -236,11 +236,11 @@ export function allCredits(cards: Card[]): HTMLElement {
     if (card.mechanic === "wc") {
       const holder = element("span");
       holder.append(card.object_url ? link(card.title, card.object_url) : card.title);
-      holder.append(" � " + card.licence);
+      holder.append(" · " + card.licence);
       images.push(holder);
     }
     if (card.mechanic === "cc" && card.illustration) {
-      images.push(card.battle_name + " illustration � " + (card.illustration_licence ?? "Licence unavailable"));
+      images.push(card.battle_name + " illustration · " + (card.illustration_licence ?? "Licence unavailable"));
     }
   }
   if (allSources.size) section.append(sources([...allSources.values()]));
@@ -252,6 +252,6 @@ export function allCredits(cards: Card[]): HTMLElement {
 export function eraGain(before: Progress["marks"], after: Progress["marks"]): string[] {
   return centuries.filter(century => after[century] > before[century]).map((century: Century) => {
     const difference = after[century] - before[century];
-    return ordinalCentury(century) + " � +" + difference + " " + (difference === 1 ? "mark" : "marks");
+    return ordinalCentury(century) + " · +" + difference + " " + (difference === 1 ? "mark" : "marks");
   });
 }
