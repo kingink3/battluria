@@ -79,13 +79,15 @@ async function check(browser, options, label) {
   await click(page, "Codex of Battles");
   assert.equal(await page.locator(".codex-grid .locked").count(), 8);
   await click(page, "Home");
+  let previous = await storage(page);
   await click(page, "Run");
   const mix = { cc: 0, ch: 0, wc: 0 };
   const played = [];
   for (let i = 0; i < 10; i++) {
-    const card = await playCard(page, true, await storage(page), 3);
+    const card = await playCard(page, true, previous, 3);
     mix[card.mechanic]++;
     played.push(card);
+    previous = await storage(page);
     await click(page, i === 9 ? "See results" : "Next card");
   }
   assert.deepEqual(mix, { cc: 4, ch: 3, wc: 3 });
@@ -105,10 +107,12 @@ async function check(browser, options, label) {
   if (battle) assert.equal(await page.locator("main details").count(),
     played.filter(fact => fact.mechanic === "ch" && fact.battle_id === battle.battle_id).length);
   await click(page, "Home");
+  previous = await storage(page);
   await click(page, "Last Stand");
   for (let position = 1; position <= 30; position++) {
     const cap = position <= 10 ? 1 : position <= 25 ? 2 : 3;
-    await playCard(page, position <= 27, await storage(page), cap);
+    await playCard(page, position <= 27, previous, cap);
+    previous = await storage(page);
     const lives = position <= 27 ? 3 : 30 - position;
     assert.equal(await page.locator(".round-status").getByText("Lives · " + lives + " / 3", { exact: true }).count(), 1);
     await click(page, position === 30 ? "See results" : "Next card");
@@ -129,6 +133,12 @@ async function check(browser, options, label) {
   await click(page, "Reset progress");
   await click(page, "Reset progress now");
   assert.equal((await storage(page)).bestSurvival, 0);
+  await click(page, "Run");
+  const shown = await storage(page);
+  assert.equal(Object.values(shown.seen).flat().length, 1);
+  assert.equal(Object.values(shown.stats).reduce((n, stat) => n + stat.answered, 0), 0);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  assert.deepEqual((await storage(page)).seen, shown.seen);
   assert.deepEqual(errors, []);
   assert.deepEqual(unknownRequests, []);
   console.log(label + ": Run, Last Stand, difficulty limits, per-mechanic exhaustion, Codex, Timeline, reload, reset and request origins passed.");
@@ -139,8 +149,10 @@ await Promise.all([ready(origin), ready("http://127.0.0.1:4174")]);
 const desktop = await chromium.launch();
 const mobile = await webkit.launch();
 try {
-  await check(desktop, { viewport: { width: 1300, height: 900 } }, "Chromium 1300×900");
-  await check(mobile, { ...devices["iPhone 13"], viewport: { width: 390, height: 844 } }, "WebKit 390×844");
+  await Promise.all([
+    check(desktop, { viewport: { width: 1300, height: 900 } }, "Chromium 1300×900"),
+    check(mobile, { ...devices["iPhone 13"], viewport: { width: 390, height: 844 } }, "WebKit 390×844"),
+  ]);
 
   const page = await desktop.newPage();
   await page.goto("http://127.0.0.1:4174", { waitUntil: "domcontentloaded" });

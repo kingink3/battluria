@@ -79,7 +79,7 @@ export function saveProgress(progress: Progress): void {
   }
 }
 
-export function recordAnswer(progress: Progress, card: Card, points: number, draw: DrawState) {
+export function recordAnswer(progress: Progress, card: Card, points: number) {
   const correct = points >= missThreshold[card.mechanic];
   const stats = progress.stats[card.mechanic];
   stats.answered++;
@@ -91,7 +91,5 @@ export function recordAnswer(progress: Progress, card: Card, points: number, dra
   const unlocked = card.mechanic === "cc" && !progress.unlocked.includes(card.battle_id);
   if (unlocked) progress.unlocked.push(card.battle_id);
   if (card.mechanic === "ch" && !progress.estimated.includes(card.id)) progress.estimated.push(card.id);
-  progress.seen = draw.seen;
-  progress.lastBattle = draw.lastBattle;
   return { correct, unlocked };
 }

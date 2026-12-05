@@ -89,6 +89,10 @@ function next(session: Session): void {
     summary(session, true);
     return;
   }
+  progress.seen = draw.state.seen;
+  progress.lastBattle = draw.state.lastBattle;
+  saveProgress(progress);
+
   const panel = question(draw.card, guess => answer(session, draw, guess));
   screen(mechanicNames[draw.card.mechanic], [status(session, position), panel]);
 }
@@ -102,7 +106,7 @@ function answer(session: Session, draw: Draw, guess: Guess): void {
     case "wc": points = scoreCentury(Number(guess), card.year_low, card.year_high); break;
   }
 
-  const result = recordAnswer(progress, card, points, draw.state);
+  const result = recordAnswer(progress, card, points);
   session.rounds++;
   session.points += points;
   if (result.correct) session.correct++;

@@ -49,7 +49,7 @@ A museum object card needs the museum's URL, date interval, image and CC0 or pub
 licence. The three schematic images shipped here are original CC0-1.0 development placeholders.
 Those cards have `placeholder: true`, `status: "draft"`, synthetic dates, and null museum metadata.
 
-The game remembers which cards have been played per mechanic. In Last Stand, exhaustion is
+The game remembers which cards have been shown per mechanic. In Last Stand, exhaustion is
 measured within the cards eligible at the current difficulty cap. The starter deck has fewer
 than ten difficulty 1 cards, so eligible cards can cycle before the first difficulty increase.
 The two modes never put the same battle in consecutive turns.

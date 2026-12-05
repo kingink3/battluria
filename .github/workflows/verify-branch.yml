@@ -27,8 +27,8 @@ jobs:
           "$RUNNER_TEMP/battluria-qa/node_modules/.bin/playwright" install --with-deps chromium webkit
       - name: Verify desktop and mobile games
         run: |
-          npm run preview -- --port 4173 > "$RUNNER_TEMP/battluria-preview.log" 2>&1 &
-          npx vite preview --port 4174 > "$RUNNER_TEMP/battluria-checked.log" 2>&1 &
+          npm run preview -- --host 127.0.0.1 --port 4173 > "$RUNNER_TEMP/battluria-preview.log" 2>&1 &
+          npx vite preview --host 127.0.0.1 --port 4174 > "$RUNNER_TEMP/battluria-checked.log" 2>&1 &
           node scripts/verify-browser.mjs
       - name: Print preview logs on failure
         if: failure()
