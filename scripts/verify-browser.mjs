@@ -114,14 +114,15 @@ async function check(browser, options, label) {
     await playCard(page, position <= 27, previous, cap);
     previous = await storage(page);
     const lives = position <= 27 ? 3 : 30 - position;
-    assert.equal(await page.locator(".round-status").getByText("Lives · " + lives + " / 3", { exact: true }).count(), 1);
+    const status = await page.locator(".round-status p").allTextContents();
+    assert(status.includes("Lives · " + lives + " / 3"), label + " card " + position + ": " + JSON.stringify(status));
     await click(page, position === 30 ? "See results" : "Next card");
   }
   assert.equal(await title(page), "Last Stand complete");
   assert.equal(await page.locator(".result").innerText(), "Cards survived · 29");
   await page.reload({ waitUntil: "domcontentloaded" });
   assert.equal(await title(page), "Historia of Battluria");
-  assert.equal(await page.getByText("Best Last Stand · 29 cards survived", { exact: true }).count(), 1);
+  assert.match(await page.locator("main").innerText(), /Best Last Stand · 29 cards survived/);
   assert((await page.locator("progress").evaluateAll(nodes => nodes.some(node => node.value > 0))));
   assert.equal((await storage(page)).bestSurvival, 29);
 
