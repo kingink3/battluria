@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ch-trafalgar-british-ships",
+    "mechanic": "ch",
+    "battle_id": "trafalgar-1805",
+    "century": 19,
+    "difficulty": 1,
+    "question": "How many ships of the line did Nelson bring to Trafalgar?",
+    "unit": "ships of the line",
+    "value": 27,
+    "min": 5,
+    "max": 200,
+    "context": "He faced 33 French and Spanish ships of the line — and lost none of his own.",
+    "sources": [
+      { "title": "Britannica — Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-trafalgar-allied-ships",
+    "mechanic": "ch",
+    "battle_id": "trafalgar-1805",
+    "century": 19,
+    "difficulty": 1,
+    "question": "How many French and Spanish ships of the line sailed out to meet Nelson at Trafalgar?",
+    "unit": "ships of the line",
+    "value": 33,
+    "min": 5,
+    "max": 200,
+    "context": "18 French and 15 Spanish, under Admiral Villeneuve.",
+    "sources": [
+      { "title": "Britannica — Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-constantinople-ships-overland",
+    "mechanic": "ch",
+    "battle_id": "constantinople-1453",
+    "century": 15,
+    "difficulty": 2,
+    "question": "In 1453 the Ottomans dragged ships over a hill into the Golden Horn. Roughly how many ships?",
+    "unit": "ships",
+    "low": 70,
+    "high": 80,
+    "min": 2,
+    "max": 500,
+    "context": "Accounts differ, so any answer from 70 to 80 counts as exact.",
+    "sources": [
+      { "title": "Charles Stanton, Medieval Maritime Warfare (2015)", "url": null }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-lepanto-escaped-galleys",
+    "mechanic": "ch",
+    "battle_id": "lepanto-1571",
+    "century": 16,
+    "difficulty": 2,
+    "question": "At Lepanto most of the Ottoman fleet was destroyed. How many galleys escaped with Uluch Ali?",
+    "unit": "galleys",
+    "low": 30,
+    "high": 40,
+    "min": 1,
+    "max": 300,
+    "context": "Accounts differ, so any answer from 30 to 40 counts as exact.",
+    "sources": [
+      { "title": "Britannica — Battle of Lepanto", "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571" }
+    ],
+    "status": "draft"
+  }
+]
