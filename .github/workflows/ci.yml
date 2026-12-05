@@ -1,12 +1,17 @@
-name: Check Battluria
+name: Battluria Pages
 
-on: pull_request
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
 
 permissions:
   contents: read
+  pages: read
 
 jobs:
-  check:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -17,4 +22,46 @@ jobs:
       - run: npm ci
       - run: npm run validate
       - run: npm test
-      - run: npm run build
+      - name: Build both editions
+        run: |
+          npm run build
+          npm run build -- --include-drafts
+          mv dist-preview dist/preview
+          test -f dist/index.html
+          test -f dist/preview/index.html
+
+      - name: Check Lighthouse accessibility
+        if: github.event_name == 'pull_request'
+        run: |
+          audit_dir="$RUNNER_TEMP/battluria-audit"
+          npm install --prefix "$audit_dir" --no-audit --no-fund lighthouse@13.0.1 puppeteer-core@24.37.4
+          cp scripts/audit-accessibility.mjs "$audit_dir/"
+          ./node_modules/.bin/vite preview --host 127.0.0.1 --port 4173 --strictPort &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --fail --silent --show-error --retry-connrefused --retry 10 --retry-delay 1 \
+            http://127.0.0.1:4173/preview/ > /dev/null
+          CHROME_PATH="$(command -v google-chrome)" node "$audit_dir/audit-accessibility.mjs"
+
+      - uses: actions/configure-pages@v5
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency: github-pages
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
