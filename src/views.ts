@@ -7,9 +7,9 @@ import type { Progress } from "./progress";
 
 export type Guess = Letter | number;
 
-export function sources(items: Source[]): HTMLElement {
+export function sources(items: Source[], heading: "h2" | "h3" = "h3"): HTMLElement {
   const section = element("section", undefined, "sources");
-  section.append(element("h3", "Sources"));
+  section.append(element(heading, "Sources"));
   section.append(list(items.map(source => source.url ? link(source.title, source.url) : source.title)));
   return section;
 }
@@ -28,7 +28,7 @@ function illustration(card: CommanderCard): HTMLElement | undefined {
 }
 
 export function timeline(marks: Progress["marks"]): HTMLElement {
-  const section = element("section", undefined, "panel");
+  const section = element("section", undefined, "panel era-panel");
   section.append(element("h2", "Timeline of Eras"));
   const segments = element("ol", undefined, "timeline");
   for (const century of centuries) {
@@ -129,7 +129,9 @@ export function question(card: Card, onAnswer: (guess: Guess) => void): HTMLElem
     panel.append(paragraph(card.eyebrow, "eyebrow"), paragraph(card.situation));
     const options = element("div", undefined, "option-list");
     for (const letter of ["A", "B", "C"] as const) {
-      options.append(button(letter + ". " + card.options[letter], () => onAnswer(letter)));
+      const option = button(card.options[letter], () => onAnswer(letter));
+      option.prepend(element("span", letter, "option-letter"), " ");
+      options.append(option);
     }
     panel.append(options);
   } else {
@@ -141,7 +143,9 @@ export function question(card: Card, onAnswer: (guess: Guess) => void): HTMLElem
       image.alt = card.object_type;
       image.width = 480;
       image.height = 300;
-      panel.append(element("h2", card.object_type), image);
+      const frame = element("figure", undefined, "object-frame");
+      frame.append(image);
+      panel.append(element("h2", card.object_type), frame);
       if (card.placeholder) panel.append(paragraph("Draft placeholder · the date is for testing."));
     }
     panel.append(guessForm(card, onAnswer));
@@ -188,8 +192,10 @@ export function battleCollection(
 ): HTMLElement {
   const section = element("section");
   const unlocked = battles.filter(battle => progress.unlocked.includes(battle.battle_id));
-  section.append(paragraph(unlocked.length + " / " + battles.length + " battles"));
-  if (!battles.length) section.append(paragraph("Battle entries appear when Commander’s Call cards are available."));
+  const count = element("div", undefined, "panel collection-count");
+  count.append(paragraph(unlocked.length + " / " + battles.length + " battles"));
+  if (!battles.length) count.append(paragraph("Battle entries appear when Commander’s Call cards are available."));
+  section.append(count);
   const grid = element("ul", undefined, "codex-grid");
   for (const battle of battles) {
     const entry = element("li");
@@ -197,7 +203,7 @@ export function battleCollection(
       entry.append(button(battle.battle_name, () => openBattle(battle)));
     } else {
       entry.className = "locked";
-      entry.append(element("strong", "?"), element("span", ordinalCentury(battle.century)));
+      entry.append(element("strong", "?", "silhouette"), element("span", ordinalCentury(battle.century)));
     }
     grid.append(entry);
   }
@@ -243,7 +249,7 @@ export function allCredits(cards: Card[]): HTMLElement {
       images.push(card.battle_name + " illustration · " + (card.illustration_licence ?? "Licence unavailable"));
     }
   }
-  if (allSources.size) section.append(sources([...allSources.values()]));
+  if (allSources.size) section.append(sources([...allSources.values()], "h2"));
   section.append(element("h2", "Image licences"));
   section.append(images.length ? list(images) : paragraph("No images in this edition."));
   return section;
