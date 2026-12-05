@@ -1,8 +1,58 @@
 # Historia of Battluria
 
-A solo browser game about warfare in the 12th–19th centuries: make the commander's call,
-estimate the size of the host, and date the armour.
+A solo browser game about warfare in the 12th-19th centuries. Make the commander's call,
+estimate the size of the host, and date a museum object.
 
-Spec: [`SPEC.md`](SPEC.md) · Seed content: [`content/`](content/)
+See [SPEC.md](SPEC.md) for the game rules.
 
-Build instructions will appear here once the v1 engine lands.
+## Run and check
+
+Use Node.js 22. Node.js 20.19 or later also works.
+
+```sh
+npm ci
+npm run dev
+npm run validate
+npm test
+npm run build
+npm run preview
+```
+
+- `npm run dev` starts Vite with drafts, including the seed cards.
+- `npm run validate` checks the three JSON decks, image files, numeric ranges and CC answer balance.
+- `npm test` runs the Vitest scoring, selection and content validation tests.
+- `npm run build` type-checks and builds the checked cards into `dist/`. All seed cards are drafts,
+  so this edition currently opens with an empty deck.
+- `npm run preview` builds and serves a playable draft edition from `dist-preview/`.
+  Use `npx vite preview` after `npm run build` to inspect the checked-only build.
+- `npm run build -- --include-drafts` produces the draft edition without starting a server.
+  Both dev and preview pass this switch by default. The equivalent environment setting is
+  `BATTLURIA_INCLUDE_DRAFTS=1`. Publish only `dist/`.
+
+## Content layout
+
+| Path | Contents |
+| --- | --- |
+| `content/commanders-call.json` | Commander's Call situations, answers and historical reveals |
+| `content/count-the-host.json` | Numeric questions with an exact answer or an inclusive range |
+| `content/which-century.json` | Object photos, dating ranges and image credits |
+| `content/cards.schema.json` | JSON Schema for all three card types |
+| `content/images/objects/` | Which Century? images |
+| `content/images/illustrations/` | Optional battle illustrations |
+
+Each deck is a JSON array. Keep IDs unique and stable. The Codex derives battle entries
+from Commander's Call and links played Count the Host cards by `battle_id`. A CC card can
+also supply `place`, `sides` and `commanders`. When adding an illustration, supply its
+`illustration_licence` for the credits page.
+
+A museum object card needs the museum's URL, date interval, image and CC0 or public-domain
+licence. The three schematic images shipped here are original CC0-1.0 development placeholders.
+Those cards have `placeholder: true`, `status: "draft"`, synthetic dates, and null museum metadata.
+
+The game remembers which cards have been played per mechanic. In Last Stand, exhaustion is
+measured within the cards eligible at the current difficulty cap. The starter deck has fewer
+than ten difficulty 1 cards, so eligible cards can cycle before the first difficulty increase.
+The two modes never put the same battle in consecutive turns.
+
+Records, the Codex, the timeline and recent card history are stored in the browser under
+`battluria.v1`. Settings can reset progress after confirmation.

@@ -1,0 +1,457 @@
+{
+  "$id": "https://battluria.invalid/schema/cards.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Battluria card",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/cc"
+    },
+    {
+      "$ref": "#/$defs/ch"
+    },
+    {
+      "$ref": "#/$defs/wc"
+    }
+  ],
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https?://[^\\s]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "url"
+      ]
+    },
+    "cc": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^cc-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "mechanic": {
+          "const": "cc"
+        },
+        "battle_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "century": {
+          "type": "integer",
+          "minimum": 12,
+          "maximum": 19
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "checked"
+          ]
+        },
+        "eyebrow": {
+          "type": "string",
+          "minLength": 1
+        },
+        "situation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 420
+        },
+        "options": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "B": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "C": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          "required": [
+            "A",
+            "B",
+            "C"
+          ],
+          "additionalProperties": false
+        },
+        "answer": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "battle_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "outcome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "illustration": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:content/)?images/illustrations/[a-zA-Z0-9_-]+\\.(?:webp|png|jpe?g)$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "illustration_licence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "place": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sides": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "commanders": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "id",
+        "mechanic",
+        "battle_id",
+        "century",
+        "difficulty",
+        "sources",
+        "status",
+        "eyebrow",
+        "situation",
+        "options",
+        "answer",
+        "battle_name",
+        "date_label",
+        "decision",
+        "outcome",
+        "illustration"
+      ]
+    },
+    "ch": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ch-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "mechanic": {
+          "const": "ch"
+        },
+        "battle_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "century": {
+          "type": "integer",
+          "minimum": 12,
+          "maximum": 19
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "checked"
+          ]
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "low": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "high": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "min": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "max": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "context": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "mechanic",
+        "battle_id",
+        "century",
+        "difficulty",
+        "sources",
+        "status",
+        "question",
+        "unit",
+        "min",
+        "max",
+        "context"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "value"
+          ],
+          "properties": {
+            "low": false,
+            "high": false
+          }
+        },
+        {
+          "required": [
+            "low",
+            "high"
+          ],
+          "properties": {
+            "value": false
+          }
+        }
+      ]
+    },
+    "wc": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^wc-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "mechanic": {
+          "const": "wc"
+        },
+        "battle_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "century": {
+          "type": "integer",
+          "minimum": 12,
+          "maximum": 19
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "checked"
+          ]
+        },
+        "object_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "image": {
+          "type": "string",
+          "pattern": "^(?:content/)?images/objects/[a-zA-Z0-9_-]+\\.(?:webp|png|jpe?g)$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "museum": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "object_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https?://[^\\s]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "date_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year_low": {
+          "type": "integer",
+          "minimum": 1100,
+          "maximum": 1900
+        },
+        "year_high": {
+          "type": "integer",
+          "minimum": 1100,
+          "maximum": 1900
+        },
+        "licence": {
+          "enum": [
+            "CC0",
+            "CC0-1.0",
+            "Public Domain",
+            "Public Domain Mark 1.0",
+            "PDM-1.0"
+          ]
+        },
+        "placeholder": {
+          "const": true
+        }
+      },
+      "required": [
+        "id",
+        "mechanic",
+        "battle_id",
+        "century",
+        "difficulty",
+        "sources",
+        "status",
+        "object_type",
+        "image",
+        "title",
+        "museum",
+        "object_url",
+        "date_label",
+        "year_low",
+        "year_high",
+        "licence"
+      ],
+      "if": {
+        "required": [
+          "placeholder"
+        ]
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "draft"
+          },
+          "museum": {
+            "type": "null"
+          },
+          "object_url": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "museum": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object_url": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$"
+          }
+        }
+      }
+    }
+  }
+}
