@@ -1,0 +1,20 @@
+{
+  "name": "battluria",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "dev": "node scripts/vite.mjs dev --include-drafts",
+    "preview": "node scripts/vite.mjs preview --include-drafts",
+    "build": "tsc --noEmit && node scripts/vite.mjs build",
+    "validate": "node scripts/validate.mjs",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "ajv": "^8.18.0",
+    "typescript": "5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4"
+  }
+}
