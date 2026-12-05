@@ -209,6 +209,30 @@ img { display: block; max-width: 100%; height: auto; }
 
 figcaption { font-size: 0.9rem; }
 
+.battle-illustration { display: grid; gap: 0.4rem; text-align: center; }
+.illustration-plate {
+  display: grid;
+  place-items: center;
+  border: 4px double var(--ink);
+  padding: 0.4rem;
+}
+
+.illustration-plate img { filter: grayscale(1); }
+.illustration-placeholder {
+  min-height: 7rem;
+  background: var(--crosshatch);
+  box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 5px var(--ink);
+}
+
+.illustration-placeholder::before {
+  content: "";
+  width: 2.4rem;
+  aspect-ratio: 1;
+  transform: rotate(45deg);
+  border: 4px double var(--ink);
+  background: var(--paper);
+}
+
 .era-panel { text-align: center; }
 .timeline {
   display: grid;

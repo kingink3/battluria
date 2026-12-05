@@ -14,16 +14,23 @@ export function sources(items: Source[], heading: "h2" | "h3" = "h3"): HTMLEleme
   return section;
 }
 
-function illustration(card: CommanderCard): HTMLElement | undefined {
-  if (!card.illustration) return;
-  const figure = element("figure");
-  const image = element("img");
-  image.src = card.illustration;
-  image.alt = "Illustration of " + card.battle_name;
-  image.loading = "lazy";
-  image.width = 720;
-  image.height = 480;
-  figure.append(image, element("figcaption", "Illustration"));
+function illustration(card: CommanderCard): HTMLElement {
+  const figure = element("figure", undefined, "battle-illustration");
+  const plate = element("div", undefined, "illustration-plate");
+  if (card.illustration) {
+    const image = element("img");
+    image.src = card.illustration;
+    image.alt = "Illustration of " + card.battle_name;
+    image.loading = "lazy";
+    image.width = 720;
+    image.height = 480;
+    plate.append(image);
+  } else {
+    plate.classList.add("illustration-placeholder");
+    plate.setAttribute("aria-hidden", "true");
+  }
+  const caption = card.illustration ? "Illustration" : "Illustration pending";
+  figure.append(plate, element("figcaption", caption));
   return figure;
 }
 
@@ -166,9 +173,7 @@ export function reveal(card: Card, guess: Guess, points: number, correct: boolea
     case "cc": {
       section.append(element("h2", card.battle_name), paragraph(card.date_label));
       section.append(paragraph("Your answer · " + guess), paragraph("Correct answer · " + card.answer + ". " + card.decision));
-      section.append(paragraph(card.outcome));
-      const art = illustration(card);
-      if (art) section.append(art);
+      section.append(paragraph(card.outcome), illustration(card));
       break;
     }
     case "ch":
@@ -218,9 +223,7 @@ export function battleEntry(card: CommanderCard, facts: HostCard[], progress: Pr
   if (card.sides?.length) section.append(paragraph("Sides · " + card.sides.join(" · ")));
   if (card.commanders?.length) section.append(paragraph("Commanders · " + card.commanders.join(" · ")));
   section.append(element("h2", "Decision"), paragraph(card.decision), element("h2", "Outcome"), paragraph(card.outcome));
-  const art = illustration(card);
-  if (art) section.append(art);
-  section.append(sources(card.sources));
+  section.append(illustration(card), sources(card.sources));
   const estimated = facts.filter(fact => fact.battle_id === card.battle_id && progress.estimated.includes(fact.id));
   if (estimated.length) {
     section.append(element("h2", "Facts you have estimated"));
