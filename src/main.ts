@@ -52,7 +52,7 @@ function home(): void {
   survival.disabled = !cards.some(card => card.difficulty === 1);
   actions.append(run, survival, button("Codex of Battles", codex), button("Settings", settings));
 
-  const content = [paragraph("A solo history game about warfare from the 12th to the 19th century."), actions];
+  const content: HTMLElement[] = [paragraph("A solo history game about warfare from the 12th to the 19th century."), actions];
   if (includesDrafts && cards.some(card => card.status === "draft")) content.push(paragraph("Preview edition � includes draft cards."));
   if (!cards.length) content.push(paragraph("No checked cards are available in this edition."));
   else if (run.disabled) content.push(paragraph("Run needs cards for all three mechanics."));
