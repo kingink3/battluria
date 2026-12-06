@@ -83,3 +83,13 @@ Match the provided engraving references in line density, atmospheric depth, and 
 
 Wavre, 1815. Mounted officers on a muddy road have halted and turn in their saddles toward distant smoke on the horizon. A marching column follows behind them, receding through wheel ruts, puddles and low trees. Use a wide view from behind and slightly to the side, with small anonymous faces and the pale plume clearly separated from the sky.
 ```
+
+## cc-balaclava-1854
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Balaclava, 1854. In a panoramic historical battle scene, light cavalry charge down a long open valley between hills. Puffs of cannon smoke mark the two slopes and the distant far end. Show the riders from behind and to one side, with the hollow of the valley and long, overlapping ranks giving the image depth.
+```
