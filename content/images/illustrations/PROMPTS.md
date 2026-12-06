@@ -76,11 +76,18 @@ Use the two supplied Battluria engravings as references for the density and scal
 Montgisard, 1177. Armoured knights charge down a low hill into a scattered army camp of tents and baggage, with dust in the air. View the slope from the side so the descending horsemen, loose tent rows and dropped baggage are all legible. Let light airborne dust separate the darker horsemen from the far camp. Use a wide view with no central portrait.
 ```
 
-## cc-arsuf-1191
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
 Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes and a long fortress wall stand out in silhouette against pale flame and rolling smoke. Let the smoke drift out over the river and render broken firelight reflections with sparse etched lines. Keep the city and the river legible at card size.
 ```
+## cc-arsuf-1191
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the delicate line density, atmospheric depth and open highlights of the attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognizable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Arsuf, 1191. A wide, elevated oblique view along a medieval coastal march. Keep the sea at the extreme left and leave a broad, conspicuously empty strip of dry beach between the surf and the first horse. Put the mounted knights wholly on dry sand in the middle of the long marching column, with the horses' hooves and dry footprints visible. Along the inland right edge of the column, a continuous wall of foot soldiers carries shields and crossbows. It clearly separates the knights from the opposing horse archers, who circle on the dunes at right with bows raised. Wooded hills rise farther inland. Compose the sea, the empty beach, the mounted column, the infantry wall and the dunes as distinct parallel bands receding diagonally into the distance.
+```
+
 
 ## cc-wavre-1815
 Naseby, 1645. Cavalry wheels to strike the flank of an infantry block of pikes and muskets on a ridge. In a sweeping, elevated view of rolling English farmland, show the arcing movement of the riders in the foreground and the dense, upright silhouettes of pikes along the ridge. Use a little pale gun smoke to separate the ranks. The armies and landscape are the focus.
@@ -89,15 +96,6 @@ Use the two attached existing engravings as style references for the density of 
 ```
 
 ## cc-vienna-1683
-
-```text
-Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
-
-Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
-
-Arsuf, 1191. A long medieval army column marches beside the sea. Show the shoreline obliquely from above with four distinct bands from left to right: white surf, mounted knights close to the surf, a long continuous infantry wall with shields facing inland, and separate horse archers circling across the dunes farther inland. The dark infantry wall is visibly between the protected knights and the distant horse archers. All marchers recede together diagonally into the distance. Use flowing shoreline curves and light sea haze.
-```
-
 ## cc-mohi-1241
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
