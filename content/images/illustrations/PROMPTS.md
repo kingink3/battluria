@@ -73,3 +73,13 @@ Match the provided engraving references in line density, atmospheric depth, and 
 
 Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes and a long fortress wall stand out in silhouette against pale flame and rolling smoke. Let the smoke drift out over the river and render broken firelight reflections with sparse etched lines. Keep the city and the river legible at card size.
 ```
+
+## cc-wavre-1815
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Wavre, 1815. Mounted officers on a muddy road have halted and turn in their saddles toward distant smoke on the horizon. A marching column follows behind them, receding through wheel ruts, puddles and low trees. Use a wide view from behind and slightly to the side, with small anonymous faces and the pale plume clearly separated from the sky.
+```
