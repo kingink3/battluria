@@ -66,6 +66,7 @@ Austerlitz, 1805. Early nineteenth-century infantry columns climb a misty platea
 
 ## cc-montgisard-1177
 ## cc-moscow-1812
+## cc-naseby-1645
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -82,6 +83,12 @@ Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes
 ```
 
 ## cc-wavre-1815
+Naseby, 1645. Cavalry wheels to strike the flank of an infantry block of pikes and muskets on a ridge. In a sweeping, elevated view of rolling English farmland, show the arcing movement of the riders in the foreground and the dense, upright silhouettes of pikes along the ridge. Use a little pale gun smoke to separate the ranks. The armies and landscape are the focus.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
+
+## cc-vienna-1683
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -98,6 +105,12 @@ Wavre, 1815. Mounted officers on a muddy road have halted and turn in their sadd
 ```
 
 ## cc-balaclava-1854
+Vienna, 1683. Heavy cavalry with tall feathered wings mounted on the riders’ backs charges down wooded hills toward a vast tent camp below a walled city with a prominent cathedral spire. Show the riders descending diagonally from a wooded foreground into the broad plain, with rows of tents diminishing toward the walls and the spire clearly visible above them. Depict the wings as narrow curved rows of feathers mounted to rigid frames.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
+
+## cc-blenheim-1704
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -114,6 +127,12 @@ Balaclava, 1854. In a panoramic historical battle scene, light cavalry charge do
 ```
 
 ## cc-gettysburg-1863
+Blenheim, 1704. A long column of soldiers marches through a winding river valley between hills, with horse-drawn wagons and cannon moving alongside. Use an elevated view with a column winding from the foreground toward a small church tower in the distance. Keep the river, the road and the hills distinct through the density and direction of the hatching.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
+
+## cc-poltava-1709
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -130,6 +149,12 @@ Gettysburg, 1863. Long lines of nineteenth-century infantry advance across open 
 ```
 
 ## cc-little-bighorn-1876
+Poltava, 1709. A line of low earthen redoubts stands on a broad plain, with infantry columns pushing between them under fire and a fortified camp behind. In a wide elevated view, use separate patches of pale gun smoke to show the depth of the scene while keeping the earthen shapes, infantry formations and distant camp legible. Focus on terrain and anonymous groups.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
+
+## cc-quebec-1759
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -178,4 +203,7 @@ Gravelines, 1588. At night, several small burning fireships drift across dark wa
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
 Little Bighorn, 1876. A few cavalrymen stand by their horses on a grassy hill above a winding river valley. A large camp of tipis spreads along the low ground below. Bands of drifting dust and smoke make the scene tense while the river bend, hill and camp stay distinct. Use a broad elevated view and small anonymous figures.
+Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river after disembarking from wooden boats. From the shoreline, show dark silhouettes ascending through the trees on one side, with the broad river and several boats visible on the other. Use thin breaks of pale moonlight and its reflection to make figures, rock faces, boats and water legible without losing the nocturnal atmosphere.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
