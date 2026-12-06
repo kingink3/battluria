@@ -4,6 +4,7 @@ import { drawSurvival, groupCards, planRun, type Draw } from "./deck";
 import { button, element, list, number, paragraph } from "./dom";
 import { loadProgress, newProgress, recordAnswer, saveProgress, type Progress } from "./progress";
 import { scoreCentury, scoreCommander, scoreHost } from "./scoring";
+import { loadTelegram } from "./telegram";
 import {
   allCredits, battleCollection, battleEntry, eraGain, question, records, reveal, timeline, type Guess,
 } from "./views";
@@ -28,6 +29,8 @@ const battles = [...new Map(cards.filter(card => card.mechanic === "cc").map(car
 battles.sort((left, right) => left.century - right.century);
 const facts = deck.ch as HostCard[];
 let progress = loadProgress();
+let isHomeScreen = true;
+let syncTelegramBack = () => {};
 
 function screen(title: string, children: HTMLElement[], homeScreen = false): void {
   const header = element("header", undefined, "site-header");
@@ -55,6 +58,8 @@ function screen(title: string, children: HTMLElement[], homeScreen = false): voi
   const footer = element("footer");
   footer.append(button("Sources & licences", credits, "quiet"));
   root.replaceChildren(header, main, footer);
+  isHomeScreen = homeScreen;
+  syncTelegramBack();
   heading.focus({ preventScroll: true });
   window.scrollTo(0, 0);
 }
@@ -218,3 +223,8 @@ function settings(): void {
 }
 
 home();
+syncTelegramBack = loadTelegram(() => !isHomeScreen, () => {
+  const dialog = root.querySelector<HTMLDialogElement>("dialog[open]");
+  if (dialog) dialog.close();
+  else if (!isHomeScreen) home();
+});
