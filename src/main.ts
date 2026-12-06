@@ -32,11 +32,26 @@ let progress = loadProgress();
 function screen(title: string, children: HTMLElement[], homeScreen = false): void {
   const header = element("header", undefined, "site-header");
   if (!homeScreen) header.append(button("Home", home, "quiet"));
-  const main = element("main");
+  const main = element("main", undefined, root.hasChildNodes() ? "page-turn" : undefined);
   main.id = "main";
+  const titlePlate = element("div", undefined, homeScreen ? "title-plate title-plate-home" : "title-plate");
   const heading = element("h1", title, homeScreen ? "logo" : undefined);
   heading.tabIndex = -1;
-  main.append(heading, ...children);
+  titlePlate.append(heading);
+  titlePlate.insertAdjacentHTML("afterbegin", `
+    <svg class="frame-ornament" viewBox="0 0 240 36" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 18h28c18 0 21-11 43-11h22c8 0 11 11 17 11m126 0h-28c-18 0-21-11-43-11h-22c-8 0-11 11-17 11" />
+        <path d="M21 22h19c15 0 18 8 39 8h15c11 0 11-9 18-9m107 1h-19c-15 0-18 8-39 8h-15c-11 0-11-9-18-9" />
+        <path d="M30 18c24 0 30-6 49-6h14c8 0 11 6 19 6m98 0c-24 0-30-6-49-6h-14c-8 0-11 6-19 6M40 22h53c8 0 11-1 19-1m88 1h-53c-8 0-11-1-19-1" />
+        <path d="M52 14l3 11m4-14 4 17m3-19 4 21m4-23 3 23m4-23 3 23m4-23 3 23m4-23 3 22m90-15-3 11m-4-14-4 17m-3-19-4 21m-4-23-3 23m-4-23-3 23m-4-23-3 23m-4-23-3 22" />
+        <path fill="var(--paper)" d="m120 2 5 8 9 4-3 4 3 5-9 4-5 7-5-7-9-4 3-5-3-4 9-4z" />
+        <path d="m120 10 8 8-8 8-8-8z" />
+        <circle cx="120" cy="18" r="2" fill="currentColor" />
+        <circle cx="9" cy="18" r="2" fill="var(--paper)" /><circle cx="231" cy="18" r="2" fill="var(--paper)" />
+      </g>
+    </svg>`);
+  main.append(titlePlate, ...children);
   const footer = element("footer");
   footer.append(button("Sources & licences", credits, "quiet"));
   root.replaceChildren(header, main, footer);
@@ -52,7 +67,7 @@ function home(): void {
   survival.disabled = !cards.some(card => card.difficulty === 1);
   actions.append(run, survival, button("Codex of Battles", codex), button("Settings", settings));
 
-  const content: HTMLElement[] = [paragraph("A solo history game about warfare from the 12th to the 19th century."), actions];
+  const content: HTMLElement[] = [paragraph("A solo history game about warfare from the 12th to the 19th century.", "home-intro"), actions];
   if (includesDrafts && cards.some(card => card.status === "draft")) content.push(paragraph("Preview edition · includes draft cards."));
   if (!cards.length) content.push(paragraph("No checked cards are available in this edition."));
   else if (run.disabled) content.push(paragraph("Run needs cards for all three mechanics."));
@@ -77,7 +92,17 @@ function status(session: Session, cardNumber: number): HTMLElement {
   const survival = session.mode === "Last Stand";
   const line = element("div", undefined, "round-status");
   line.append(paragraph(session.mode + " · Card " + cardNumber + (survival ? "" : " / 10")));
-  if (survival) line.append(paragraph("Lives · " + session.lives + " / 3"));
+  if (survival) {
+    const lives = paragraph("Lives · " + session.lives + " / 3", "lives");
+    const markers = element("span", undefined, "life-markers");
+    markers.setAttribute("aria-hidden", "true");
+    for (let index = 0; index < 3; index++) {
+      const lost = index >= session.lives;
+      markers.append(element("span", lost ? "×" : undefined, lost ? "life lost" : "life"));
+    }
+    lives.append(markers);
+    line.append(lives);
+  }
   line.append(paragraph("Points · " + number.format(session.points)));
   return line;
 }
@@ -130,7 +155,7 @@ function answer(session: Session, draw: Draw, guess: Guess): void {
 }
 
 function summary(session: Session, depleted = false): void {
-  const panel = element("section", undefined, "panel");
+  const panel = element("section", undefined, "panel session-summary");
   const survival = session.mode === "Last Stand";
   if (survival) {
     panel.append(paragraph("Cards survived · " + number.format(session.survived), "result"));

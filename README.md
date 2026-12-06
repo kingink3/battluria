@@ -27,7 +27,22 @@ npm run preview
   Use `npx vite preview` after `npm run build` to inspect the checked-only build.
 - `npm run build -- --include-drafts` produces the draft edition without starting a server.
   Both dev and preview pass this switch by default. The equivalent environment setting is
-  `BATTLURIA_INCLUDE_DRAFTS=1`. Publish only `dist/`.
+  `BATTLURIA_INCLUDE_DRAFTS=1`.
+
+## GitHub Pages
+
+Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**.
+The Pages workflow builds both editions on pull requests to `main`. A push to `main`
+publishes the checked edition at the site root and the draft edition at `/preview/`.
+The preview is a public playtest. It includes cards awaiting review.
+
+The workflow stages `dist-preview/` as `dist/preview/`. To check the same layout locally after
+building both editions, copy `dist-preview/` into `dist/preview/` and run `npx vite preview`.
+
+For a future custom subdomain, enter it under **Settings → Pages → Custom domain**, then
+add a DNS **CNAME** record pointing that subdomain to `kingink3.github.io`. After DNS validation,
+enable **Enforce HTTPS**. The Actions publishing source uses the repository setting for the
+domain. See [GitHub’s custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
 ## Content layout
 
