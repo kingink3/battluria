@@ -55,3 +55,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Trafalgar, 1805. In a wide elevated offshore view, two columns of tall, square-rigged sailing ships of the line cut through the enemy line at two distinct points. Open spaces between billows of gun smoke reveal the crossing formations. Show tiered gun decks, fine rigging, canvas sails and a rolling sea; use perspective and overlapping silhouettes to make both moving columns legible.
 ```
+
+## cc-austerlitz-1805
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th–19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Austerlitz, 1805. Early nineteenth-century infantry columns climb a misty plateau at sunrise. In a broad landscape, dark ranks emerge through layers of fog and follow the slope toward a crest picked out by pale dawn light. Convey the sunrise with reserve paper and fine radiating lines, entirely in monochrome.
+```
