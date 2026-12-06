@@ -103,3 +103,13 @@ Poltava, 1709. A line of low earthen redoubts stands on a broad plain, with infa
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-quebec-1759
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river after disembarking from wooden boats. From the shoreline, show dark silhouettes ascending through the trees on one side, with the broad river and several boats visible on the other. Use thin breaks of pale moonlight and its reflection to make figures, rock faces, boats and water legible without losing the nocturnal atmosphere.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
