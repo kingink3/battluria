@@ -14,12 +14,12 @@
     },
     "answer": "B",
     "battle_name": "Battle of Hattin",
-    "date_label": "3–4 July 1187",
+    "date_label": "3-4 July 1187",
     "decision": "King Guy marched to save Tiberias.",
     "outcome": "A war council on the night of 2 July decided to leave the springs. Short of water, the army was surrounded near the Horns of Hattin and destroyed. The king was captured, and Jerusalem fell to Saladin that autumn.",
     "illustration": "images/illustrations/cc-hattin-1187.webp",
     "sources": [
-      { "title": "Wikipedia — Battle of Hattin", "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin" }
+      { "title": "Wikipedia - Battle of Hattin", "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin" }
     ],
     "status": "draft"
   },
@@ -30,7 +30,7 @@
     "century": 14,
     "difficulty": 2,
     "eyebrow": "Scotland · June · 14th century",
-    "situation": "You are the king, riding along the front of your much smaller army on a small pony, armed only with an axe. The enemy’s heavy cavalry comes into view. One young knight on a big warhorse recognises you, lowers his lance and charges — alone.",
+    "situation": "You are the king, riding along the front of your much smaller army on a small pony, armed only with an axe. The enemy’s heavy cavalry comes into view. One young knight on a big warhorse recognises you, lowers his lance and charges - alone.",
     "options": {
       "A": "Ride out to meet him.",
       "B": "Ride back behind your spearmen and let them deal with him.",
@@ -38,13 +38,13 @@
     },
     "answer": "A",
     "battle_name": "Battle of Bannockburn",
-    "date_label": "23–24 June 1314",
+    "date_label": "23-24 June 1314",
     "decision": "Robert the Bruce rode straight at him.",
-    "outcome": "At the last moment he swerved past Sir Henry de Bohun’s lance, rose in his stirrups and killed him with one blow of his axe. The English vanguard pulled back; next day the Scots, perhaps 5,000–8,000 against 20,000–25,000, won the battle.",
+    "outcome": "At the last moment he swerved past Sir Henry de Bohun’s lance, rose in his stirrups and killed him with one blow of his axe. The English vanguard pulled back; next day the Scots, perhaps 5,000-8,000 against 20,000-25,000, won the battle.",
     "illustration": "images/illustrations/cc-bannockburn-1314.webp",
     "sources": [
-      { "title": "Wikipedia — Henry de Bohun", "url": "https://en.wikipedia.org/wiki/Henry_de_Bohun" },
-      { "title": "Wikipedia — Battle of Bannockburn", "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn" }
+      { "title": "Wikipedia - Henry de Bohun", "url": "https://en.wikipedia.org/wiki/Henry_de_Bohun" },
+      { "title": "Wikipedia - Battle of Bannockburn", "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn" }
     ],
     "status": "draft"
   },
@@ -55,7 +55,7 @@
     "century": 15,
     "difficulty": 1,
     "eyebrow": "Northern France · October · 15th century",
-    "situation": "Your small army is tired, sick and short of food, marching for a friendly port. A far larger army blocks the road. All morning both sides stand in line across a muddy field that narrows between two woods. They will not attack. They can afford to wait — you cannot.",
+    "situation": "Your small army is tired, sick and short of food, marching for a friendly port. A far larger army blocks the road. All morning both sides stand in line across a muddy field that narrows between two woods. They will not attack. They can afford to wait - you cannot.",
     "options": {
       "A": "Hold your position until they lose patience.",
       "B": "Slip away during the night towards the port.",
@@ -68,7 +68,7 @@
     "outcome": "The archers pulled up their sharpened stakes, advanced to extreme bowshot, drove them in again and opened fire. Provoked, the French charged across the mud into the arrows and were crushed. Historians still argue about the numbers, but the French clearly had many more men.",
     "illustration": "images/illustrations/cc-agincourt-1415.webp",
     "sources": [
-      { "title": "Wikipedia — Battle of Agincourt", "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt" }
+      { "title": "Wikipedia - Battle of Agincourt", "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt" }
     ],
     "status": "draft"
   },
@@ -79,7 +79,7 @@
     "century": 15,
     "difficulty": 2,
     "eyebrow": "The Bosporus · Spring · 15th century",
-    "situation": "You are a 21-year-old sultan besieging the greatest city in Christendom. A huge chain across the mouth of its harbour keeps your fleet out, and attacks on it have failed. The harbour walls behind the chain are weak — if only your ships could reach them.",
+    "situation": "You are a 21-year-old sultan besieging the greatest city in Christendom. A huge chain across the mouth of its harbour keeps your fleet out, and attacks on it have failed. The harbour walls behind the chain are weak - if only your ships could reach them.",
     "options": {
       "A": "Get your ships into the harbour over land.",
       "B": "Throw the whole fleet at the chain again.",
@@ -89,11 +89,11 @@
     "battle_name": "Fall of Constantinople",
     "date_label": "22 April 1453 (city fell 29 May 1453)",
     "decision": "Mehmed II hauled his ships over a hill.",
-    "outcome": "A road of greased logs was laid over the hill behind Galata, and some 70–80 ships were dragged along it into the Golden Horn, behind the chain. The defenders now had to man the harbour walls too. The city fell on 29 May 1453.",
+    "outcome": "A road of greased logs was laid over the hill behind Galata, and some 70-80 ships were dragged along it into the Golden Horn, behind the chain. The defenders now had to man the harbour walls too. The city fell on 29 May 1453.",
     "illustration": "images/illustrations/cc-constantinople-1453.webp",
     "sources": [
       { "title": "Charles Stanton, Medieval Maritime Warfare (2015)", "url": null },
-      { "title": "Wikipedia — Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople" }
+      { "title": "Wikipedia - Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople" }
     ],
     "status": "draft"
   },
@@ -114,10 +114,10 @@
     "battle_name": "Battle of Lepanto",
     "date_label": "7 October 1571",
     "decision": "Don John of Austria had the spurs cut away.",
-    "outcome": "A practical fix that also sent a message: there was no going back. The Holy League destroyed most of the Ottoman fleet; Uluch Ali got away with 30–40 galleys.",
+    "outcome": "A practical fix that also sent a message: there was no going back. The Holy League destroyed most of the Ottoman fleet; Uluch Ali got away with 30-40 galleys.",
     "illustration": "images/illustrations/cc-lepanto-1571.webp",
     "sources": [
-      { "title": "Wikipedia — Battle of Lepanto", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto" }
+      { "title": "Wikipedia - Battle of Lepanto", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto" }
     ],
     "status": "draft"
   },
@@ -141,7 +141,7 @@
     "outcome": "A fake attack held the Austrians’ attention on their right while the Prussian army marched south, hidden by the hills, and fell on their left in “oblique order”. Prince Charles took hours to see where the real attack was. The Austrians were routed; Prussia kept Silesia.",
     "illustration": "images/illustrations/cc-leuthen-1757.webp",
     "sources": [
-      { "title": "Wikipedia — Battle of Leuthen", "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen" }
+      { "title": "Wikipedia - Battle of Leuthen", "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen" }
     ],
     "status": "draft"
   },
@@ -152,7 +152,7 @@
     "century": 19,
     "difficulty": 1,
     "eyebrow": "Off the coast of Spain · October · 19th century",
-    "situation": "You command 27 ships of the line against 33 enemy ships. The textbook says: form a line parallel to theirs and trade broadsides — a fight that usually ends with no winner. You don’t want a draw. You want to destroy their fleet.",
+    "situation": "You command 27 ships of the line against 33 enemy ships. The textbook says: form a line parallel to theirs and trade broadsides - a fight that usually ends with no winner. You don’t want a draw. You want to destroy their fleet.",
     "options": {
       "A": "Attack in two columns that cut straight through their line.",
       "B": "Form the classic parallel line of battle.",
@@ -165,8 +165,8 @@
     "outcome": "The columns took heavy fire bow-on as they closed in, then broke through the Franco-Spanish line and fought ship against ship. Not one British ship was lost. Nelson himself was shot by a French marksman and died before the battle ended.",
     "illustration": "images/illustrations/cc-trafalgar-1805.webp",
     "sources": [
-      { "title": "Wikipedia — Battle of Trafalgar", "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar" },
-      { "title": "Britannica — Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+      { "title": "Wikipedia - Battle of Trafalgar", "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar" },
+      { "title": "Britannica - Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
     ],
     "status": "draft"
   },
@@ -177,7 +177,7 @@
     "century": 19,
     "difficulty": 2,
     "eyebrow": "Moravia · December · 19th century",
-    "situation": "You are the emperor. Your troops hold a broad plateau that dominates the whole field. A larger allied army, with two emperors in its camp, is closing in. You want them to attack you — and to attack in the wrong place.",
+    "situation": "You are the emperor. Your troops hold a broad plateau that dominates the whole field. A larger allied army, with two emperors in its camp, is closing in. You want them to attack you - and to attack in the wrong place.",
     "options": {
       "A": "Hold the plateau and fortify it.",
       "B": "Pull back towards your base before they arrive.",
@@ -190,7 +190,7 @@
     "outcome": "The Allies took the bait: their columns came down off the plateau to attack the weak French right. Then Soult’s corps stormed the heights in the centre and split the allied army in two.",
     "illustration": "images/illustrations/cc-austerlitz-1805.webp",
     "sources": [
-      { "title": "Wikipedia — Battle of Austerlitz", "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz" }
+      { "title": "Wikipedia - Battle of Austerlitz", "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz" }
     ],
     "status": "draft"
   }
