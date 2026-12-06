@@ -1,6 +1,6 @@
 # Instructions for Codex and other coding agents
 
-«Historia of Battluria» — a free solo browser game about warfare in the 12th–19th centuries.
+«Historia of Battluria» - a free solo browser game about warfare in the 12th-19th centuries.
 The project is tracked in the owner's Lab repo (`project-20261205-battluria`); this repo holds code and content only.
 
 - **Read `SPEC.md` first.** It is the source of truth for modes, mechanics, scoring, progress, design and tech.
