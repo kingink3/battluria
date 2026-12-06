@@ -627,5 +627,432 @@
       }
     ],
     "status": "draft"
+  },
+  {
+    "id": "ch-courtrai-spurs",
+    "mechanic": "ch",
+    "battle_id": "courtrai-1302",
+    "century": 14,
+    "difficulty": 2,
+    "question": "How many golden spurs (pairs) did the Flemish take from the dead French knights at Courtrai?",
+    "unit": "pairs of spurs",
+    "low": 500,
+    "high": 700,
+    "min": 5,
+    "max": 50000,
+    "context": "Accounts differ, so any answer from 500 to 700 counts as exact. They were hung in a church in Courtrai.",
+    "sources": [
+      {
+        "title": "History of War - Battle of Courtrai",
+        "url": "https://www.historyofwar.org/articles/battles_courtrai.html"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-bosworth-richard-age",
+    "mechanic": "ch",
+    "battle_id": "bosworth-1485",
+    "century": 15,
+    "difficulty": 1,
+    "question": "How old was Richard III when he died at Bosworth?",
+    "unit": "years",
+    "value": 32,
+    "min": 10,
+    "max": 90,
+    "context": "He was the last English king to fall in battle.",
+    "sources": [
+      {
+        "title": "History Hit - Significance of the Battle of Bosworth",
+        "url": "https://www.historyhit.com/the-significance-of-the-battle-of-bosworth/"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-bosworth-plantagenet-years",
+    "mechanic": "ch",
+    "battle_id": "bosworth-1485",
+    "century": 15,
+    "difficulty": 3,
+    "question": "Bosworth ended the Plantagenet dynasty. For how many years had it ruled England?",
+    "unit": "years",
+    "value": 331,
+    "min": 10,
+    "max": 3000,
+    "context": "From Henry II in 1154 to Richard III in 1485.",
+    "sources": [
+      {
+        "title": "History Hit - Significance of the Battle of Bosworth",
+        "url": "https://www.historyhit.com/the-significance-of-the-battle-of-bosworth/"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-otumba-horsemen",
+    "mechanic": "ch",
+    "battle_id": "otumba-1520",
+    "century": 16,
+    "difficulty": 2,
+    "question": "How many horsemen did Cortés have left at Otumba?",
+    "unit": "horsemen",
+    "value": 20,
+    "min": 1,
+    "max": 5000,
+    "context": "About 440 Spaniards in all, plus allies from Tlaxcala.",
+    "sources": [
+      {
+        "title": "Warfare History Network - The Battle of Otumba",
+        "url": "https://warfarehistorynetwork.com/article/when-the-gods-die-the-battle-of-otumba/"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-panipat-carts",
+    "mechanic": "ch",
+    "battle_id": "panipat-1526",
+    "century": 16,
+    "difficulty": 2,
+    "question": "How many carts did Babur tie together in front of his army at Panipat?",
+    "unit": "carts",
+    "value": 700,
+    "min": 5,
+    "max": 50000,
+    "context": "Between the carts stood breastworks for his matchlockmen.",
+    "sources": [
+      {
+        "title": "Wikipedia - First Battle of Panipat",
+        "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-panipat-elephants",
+    "mechanic": "ch",
+    "battle_id": "panipat-1526",
+    "century": 16,
+    "difficulty": 1,
+    "question": "How many war elephants did Ibrahim Lodi bring to Panipat?",
+    "unit": "elephants",
+    "value": 1000,
+    "min": 2,
+    "max": 100000,
+    "context": "The noise of Babur's guns panicked them.",
+    "sources": [
+      {
+        "title": "Wikipedia - First Battle of Panipat",
+        "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-nagashino-gunners",
+    "mechanic": "ch",
+    "battle_id": "nagashino-1575",
+    "century": 16,
+    "difficulty": 2,
+    "question": "How many matchlock gunners did Oda Nobunaga put behind the palisade at Nagashino?",
+    "unit": "gunners",
+    "value": 3000,
+    "min": 10,
+    "max": 500000,
+    "context": "They fired in volleys as the cavalry came up to the fence.",
+    "sources": [
+      {
+        "title": "Britannica - Battle of Nagashino",
+        "url": "https://www.britannica.com/event/Battle-of-Nagashino"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-rocroi-enghien-age",
+    "mechanic": "ch",
+    "battle_id": "rocroi-1643",
+    "century": 17,
+    "difficulty": 1,
+    "question": "How old was the Duke of Enghien when he won at Rocroi?",
+    "unit": "years",
+    "value": 21,
+    "min": 5,
+    "max": 90,
+    "context": "He later became known as the Great Condé.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Rocroi",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-rocroi-tercio-years",
+    "mechanic": "ch",
+    "battle_id": "rocroi-1643",
+    "century": 17,
+    "difficulty": 3,
+    "question": "For roughly how many years had the Spanish tercios dominated European battlefields before Rocroi?",
+    "unit": "years",
+    "value": 120,
+    "min": 2,
+    "max": 2000,
+    "context": "Rocroi is often called the graveyard of their legend.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Rocroi",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-zenta-imperial-dead",
+    "mechanic": "ch",
+    "battle_id": "zenta-1697",
+    "century": 17,
+    "difficulty": 3,
+    "question": "Ottoman losses at Zenta ran to tens of thousands. How many Imperial soldiers were killed?",
+    "unit": "killed",
+    "value": 430,
+    "min": 5,
+    "max": 100000,
+    "context": "Some 1,600 more were wounded, according to the Austria-Forum figures.",
+    "sources": [
+      {
+        "title": "Austria-Forum - Zenta",
+        "url": "https://austria-forum.org/af/AEIOU/Zenta/Zenta_english"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-culloden-dead",
+    "mechanic": "ch",
+    "battle_id": "culloden-1746",
+    "century": 18,
+    "difficulty": 2,
+    "question": "About 1,300 men were killed at Culloden. Roughly how many of them were Jacobites?",
+    "unit": "killed",
+    "value": 1250,
+    "min": 10,
+    "max": 100000,
+    "context": "The battle lasted less than an hour.",
+    "sources": [
+      {
+        "title": "National Trust for Scotland - The Battle of Culloden",
+        "url": "https://www.nts.org.uk/Culloden/PPF/TheBattle/"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-rossbach-minutes",
+    "mechanic": "ch",
+    "battle_id": "rossbach-1757",
+    "century": 18,
+    "difficulty": 1,
+    "question": "How long did the Battle of Rossbach last?",
+    "unit": "minutes",
+    "value": 90,
+    "min": 2,
+    "max": 5000,
+    "context": "Frederick beat an army twice the size of his own.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Rossbach",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-rossbach-prussian-dead",
+    "mechanic": "ch",
+    "battle_id": "rossbach-1757",
+    "century": 18,
+    "difficulty": 3,
+    "question": "How many Prussians were killed at Rossbach?",
+    "unit": "killed",
+    "value": 169,
+    "min": 5,
+    "max": 100000,
+    "context": "The allies lost about 10,000 killed, wounded and captured.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Rossbach",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-nile-french-ships",
+    "mechanic": "ch",
+    "battle_id": "nile-1798",
+    "century": 18,
+    "difficulty": 1,
+    "question": "How many French ships of the line lay at anchor in Aboukir Bay?",
+    "unit": "ships of the line",
+    "value": 13,
+    "min": 2,
+    "max": 500,
+    "context": "Nelson attacked them with fourteen.",
+    "sources": [
+      {
+        "title": "Britannica - Battle of the Nile",
+        "url": "https://www.britannica.com/event/Battle-of-the-Nile"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-nile-orient-guns",
+    "mechanic": "ch",
+    "battle_id": "nile-1798",
+    "century": 18,
+    "difficulty": 2,
+    "question": "How many guns did the French flagship L'Orient carry?",
+    "unit": "guns",
+    "value": 120,
+    "min": 5,
+    "max": 2000,
+    "context": "She blew up at about ten at night.",
+    "sources": [
+      {
+        "title": "Wikipedia - Mediterranean campaign of 1798",
+        "url": "https://en.wikipedia.org/wiki/Mediterranean_campaign_of_1798"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-copenhagen-signal",
+    "mechanic": "ch",
+    "battle_id": "copenhagen-1801",
+    "century": 19,
+    "difficulty": 3,
+    "question": "What number was Parker's signal 'discontinue the action' at Copenhagen?",
+    "unit": "signal number",
+    "value": 39,
+    "min": 1,
+    "max": 500,
+    "context": "Nelson kept signal 16, 'engage the enemy more closely', flying instead.",
+    "sources": [
+      {
+        "title": "The Spectator archive - Making attack decisions (1972)",
+        "url": "https://archive.spectator.co.uk/article/17th-june-1972/17/making-attack-decisions"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-borodino-guard",
+    "mechanic": "ch",
+    "battle_id": "borodino-1812",
+    "century": 19,
+    "difficulty": 2,
+    "question": "How many men were in the Imperial Guard that Napoleon held back at Borodino?",
+    "unit": "men",
+    "value": 20000,
+    "min": 100,
+    "max": 1000000,
+    "context": "About 10,000 other fresh troops were also kept out of the fight.",
+    "sources": [
+      {
+        "title": "Britannica - Battle of Borodino",
+        "url": "https://www.britannica.com/event/Battle-of-Borodino"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-chancellorsville-jackson-men",
+    "mechanic": "ch",
+    "battle_id": "chancellorsville-1863",
+    "century": 19,
+    "difficulty": 2,
+    "question": "How many men did Stonewall Jackson take on his flank march at Chancellorsville?",
+    "unit": "men",
+    "value": 28000,
+    "min": 100,
+    "max": 1000000,
+    "context": "Lee kept only about 15,000 to face Hooker's front.",
+    "sources": [
+      {
+        "title": "History.com - Battle of Chancellorsville",
+        "url": "https://www.history.com/articles/battle-of-chancellorsville"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-chancellorsville-hooker-army",
+    "mechanic": "ch",
+    "battle_id": "chancellorsville-1863",
+    "century": 19,
+    "difficulty": 1,
+    "question": "Lee had about 60,000 men at Chancellorsville. Roughly how many did Hooker have?",
+    "unit": "men",
+    "low": 115000,
+    "high": 130000,
+    "min": 1000,
+    "max": 5000000,
+    "context": "Accounts differ, so any answer from 115,000 to 130,000 counts as exact.",
+    "sources": [
+      {
+        "title": "Britannica - Battle of Chancellorsville",
+        "url": "https://www.britannica.com/event/Battle-of-Chancellorsville"
+      },
+      {
+        "title": "History.com - Battle of Chancellorsville",
+        "url": "https://www.history.com/articles/battle-of-chancellorsville"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-rorkes-drift-vcs",
+    "mechanic": "ch",
+    "battle_id": "rorkes-drift-1879",
+    "century": 19,
+    "difficulty": 1,
+    "question": "How many Victoria Crosses were awarded for the defence of Rorke's Drift?",
+    "unit": "Victoria Crosses",
+    "value": 11,
+    "min": 1,
+    "max": 500,
+    "context": "Five Distinguished Conduct Medals were awarded too.",
+    "sources": [
+      {
+        "title": "National Army Museum - Defence of Rorke's Drift",
+        "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-rorkes-drift-zulus",
+    "mechanic": "ch",
+    "battle_id": "rorkes-drift-1879",
+    "century": 19,
+    "difficulty": 2,
+    "question": "About 150 men held Rorke's Drift. Roughly how many Zulu warriors attacked?",
+    "unit": "warriors",
+    "low": 3000,
+    "high": 4000,
+    "min": 100,
+    "max": 1000000,
+    "context": "Some accounts give 3,000 to 4,000; the National Army Museum says 4,000.",
+    "sources": [
+      {
+        "title": "National Army Museum - Defence of Rorke's Drift",
+        "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
+      }
+    ],
+    "status": "draft"
   }
 ]
