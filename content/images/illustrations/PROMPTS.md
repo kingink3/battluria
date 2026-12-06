@@ -103,3 +103,13 @@ Match the provided engraving references in line density, atmospheric depth, and 
 
 Gettysburg, 1863. Long lines of nineteenth-century infantry advance across open fields toward a low stone wall on a ridge. Cannon smoke drifts across the slope. Use a broad landscape composition from behind the advancing ranks, with split-rail fencing and trampled grass low in the foreground, and the wall readable through gaps in the haze.
 ```
+
+## cc-little-bighorn-1876
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Little Bighorn, 1876. A few cavalrymen stand by their horses on a grassy hill above a winding river valley. A large camp of tipis spreads along the low ground below. Bands of drifting dust and smoke make the scene tense while the river bend, hill and camp stay distinct. Use a broad elevated view and small anonymous figures.
+```
