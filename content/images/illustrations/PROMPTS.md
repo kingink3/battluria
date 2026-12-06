@@ -73,3 +73,13 @@ Naseby, 1645. Cavalry wheels to strike the flank of an infantry block of pikes a
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-vienna-1683
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Vienna, 1683. Heavy cavalry with tall feathered wings mounted on the riders’ backs charges down wooded hills toward a vast tent camp below a walled city with a prominent cathedral spire. Show the riders descending diagonally from a wooded foreground into the broad plain, with rows of tents diminishing toward the walls and the spire clearly visible above them. Depict the wings as narrow curved rows of feathers mounted to rigid frames.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
