@@ -63,3 +63,13 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Austerlitz, 1805. Early nineteenth-century infantry columns climb a misty plateau at sunrise. In a broad landscape, dark ranks emerge through layers of fog and follow the slope toward a crest picked out by pale dawn light. Convey the sunrise with reserve paper and fine radiating lines, entirely in monochrome.
 ```
+
+## cc-montgisard-1177
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Montgisard, 1177. Armoured knights charge down a low hill into a scattered army camp of tents and baggage, with dust in the air. View the slope from the side so the descending horsemen, loose tent rows and dropped baggage are all legible. Let light airborne dust separate the darker horsemen from the far camp. Use a wide view with no central portrait.
+```
