@@ -15,3 +15,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Bannockburn, 1314. In a wide view, a lone mounted knight charges with a lowered lance toward a rider on a small pony holding an axe. A group of spearmen stands behind the pony rider with a dense backdrop of spear shafts. Capture the moment just before contact with both mounted figures clearly separated, their dark silhouettes visible against lighter open ground.
 ```
+
+## cc-agincourt-1415
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th–19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Agincourt, 1415. A line of longbowmen behind sharpened wooden stakes releases arrows across a churned, muddy field. Two woods flank the open field on either side and recede toward the horizon. Let dark foreground stakes and bow silhouettes lead into the lighter distance.
+```
