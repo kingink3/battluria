@@ -17,7 +17,7 @@
     "date_label": "3–4 July 1187",
     "decision": "King Guy marched to save Tiberias.",
     "outcome": "A war council on the night of 2 July decided to leave the springs. Short of water, the army was surrounded near the Horns of Hattin and destroyed. The king was captured, and Jerusalem fell to Saladin that autumn.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-hattin-1187.webp",
     "sources": [
       { "title": "Wikipedia — Battle of Hattin", "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin" }
     ],
@@ -41,7 +41,7 @@
     "date_label": "23–24 June 1314",
     "decision": "Robert the Bruce rode straight at him.",
     "outcome": "At the last moment he swerved past Sir Henry de Bohun’s lance, rose in his stirrups and killed him with one blow of his axe. The English vanguard pulled back; next day the Scots, perhaps 5,000–8,000 against 20,000–25,000, won the battle.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-bannockburn-1314.webp",
     "sources": [
       { "title": "Wikipedia — Henry de Bohun", "url": "https://en.wikipedia.org/wiki/Henry_de_Bohun" },
       { "title": "Wikipedia — Battle of Bannockburn", "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn" }
@@ -66,7 +66,7 @@
     "date_label": "25 October 1415",
     "decision": "Henry V moved his whole line forward.",
     "outcome": "The archers pulled up their sharpened stakes, advanced to extreme bowshot, drove them in again and opened fire. Provoked, the French charged across the mud into the arrows and were crushed. Historians still argue about the numbers, but the French clearly had many more men.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-agincourt-1415.webp",
     "sources": [
       { "title": "Wikipedia — Battle of Agincourt", "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt" }
     ],
@@ -90,7 +90,7 @@
     "date_label": "22 April 1453 (city fell 29 May 1453)",
     "decision": "Mehmed II hauled his ships over a hill.",
     "outcome": "A road of greased logs was laid over the hill behind Galata, and some 70–80 ships were dragged along it into the Golden Horn, behind the chain. The defenders now had to man the harbour walls too. The city fell on 29 May 1453.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-constantinople-1453.webp",
     "sources": [
       { "title": "Charles Stanton, Medieval Maritime Warfare (2015)", "url": null },
       { "title": "Wikipedia — Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople" }
@@ -115,7 +115,7 @@
     "date_label": "7 October 1571",
     "decision": "Don John of Austria had the spurs cut away.",
     "outcome": "A practical fix that also sent a message: there was no going back. The Holy League destroyed most of the Ottoman fleet; Uluch Ali got away with 30–40 galleys.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-lepanto-1571.webp",
     "sources": [
       { "title": "Wikipedia — Battle of Lepanto", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto" }
     ],
@@ -139,7 +139,7 @@
     "date_label": "5 December 1757",
     "decision": "Frederick the Great feinted, then marched behind the hills.",
     "outcome": "A fake attack held the Austrians’ attention on their right while the Prussian army marched south, hidden by the hills, and fell on their left in “oblique order”. Prince Charles took hours to see where the real attack was. The Austrians were routed; Prussia kept Silesia.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-leuthen-1757.webp",
     "sources": [
       { "title": "Wikipedia — Battle of Leuthen", "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen" }
     ],
@@ -163,7 +163,7 @@
     "date_label": "21 October 1805",
     "decision": "Nelson split his fleet into two columns.",
     "outcome": "The columns took heavy fire bow-on as they closed in, then broke through the Franco-Spanish line and fought ship against ship. Not one British ship was lost. Nelson himself was shot by a French marksman and died before the battle ended.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-trafalgar-1805.webp",
     "sources": [
       { "title": "Wikipedia — Battle of Trafalgar", "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar" },
       { "title": "Britannica — Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
@@ -188,7 +188,7 @@
     "date_label": "2 December 1805",
     "decision": "Napoleon gave up the Pratzen Heights and thinned his right.",
     "outcome": "The Allies took the bait: their columns came down off the plateau to attack the weak French right. Then Soult’s corps stormed the heights in the centre and split the allied army in two.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-austerlitz-1805.webp",
     "sources": [
       { "title": "Wikipedia — Battle of Austerlitz", "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz" }
     ],
