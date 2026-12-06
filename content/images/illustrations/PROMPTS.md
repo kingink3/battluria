@@ -95,3 +95,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Mohács, 1526. Compose a wide elevated panorama in broadside view. A broad marsh with crooked dark channels and reeds fills the entire empty foreground. In the right middle distance, a long band of small heavy cavalry silhouettes gallops from right to left toward distant rows of cannon and infantry near the left horizon. A river catches the light in the far distance. Keep the riders small and entirely in the middle distance, with no figure or horse in the foreground. Use long horizontal layers of land and sky, a pale bank of clouds, and several isolated low puffs of smoke over the far left.
 ```
+
+## cc-gravelines-1588
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+
+Gravelines, 1588. At night, several small burning fireships drift across dark water toward a crowded fleet of tall late-16th-century sailing ships at anchor. Set the pale fires and their broken reflections low in the foreground, with anchored galleons, towering rigging, and furled sails filling the right and middle distance. Show fire only as bare paper and fine black lines against a heavily cross-hatched night sky, with the thin illumination catching the edges of nearby hulls. Use a broad view from just above the waterline, with the vessels and dark sea as the subjects.
+```
