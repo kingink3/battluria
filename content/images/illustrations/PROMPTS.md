@@ -31,3 +31,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Constantinople, 1453. Crews haul oared galleys over a hill on visible wooden rollers. Show one prominent hull on the slope and a walled city and harbour behind it, with the distant fortifications and water clearly distinguishable. The contrast of the hull, trampled hillside and serene far harbour is the focus.
 ```
+
+## cc-lepanto-1571
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th–19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Lepanto, 1571. Two opposing lines of low oared galleys meet in banks of smoke on a choppy sea. Distinguish the galleys by their ranks of oars, low hulls, and lateen rig. Show the lines converging through waves and smoke in a broad maritime view with depth.
+```
