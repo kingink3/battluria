@@ -73,3 +73,13 @@ Use the two supplied Battluria engravings as references for the density and scal
 
 Montgisard, 1177. Armoured knights charge down a low hill into a scattered army camp of tents and baggage, with dust in the air. View the slope from the side so the descending horsemen, loose tent rows and dropped baggage are all legible. Let light airborne dust separate the darker horsemen from the far camp. Use a wide view with no central portrait.
 ```
+
+## cc-arsuf-1191
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Arsuf, 1191. A long medieval army column marches beside the sea. Show the shoreline obliquely from above with four distinct bands from left to right: white surf, mounted knights close to the surf, a long continuous infantry wall with shields facing inland, and separate horse archers circling across the dunes farther inland. The dark infantry wall is visibly between the protected knights and the distant horse archers. All marchers recede together diagonally into the distance. Use flowing shoreline curves and light sea haze.
+```
