@@ -19,7 +19,10 @@
     "outcome": "A war council on the night of 2 July decided to leave the springs. Short of water, the army was surrounded near the Horns of Hattin and destroyed. The king was captured, and Jerusalem fell to Saladin that autumn.",
     "illustration": "images/illustrations/cc-hattin-1187.webp",
     "sources": [
-      { "title": "Wikipedia - Battle of Hattin", "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin" }
+      {
+        "title": "Wikipedia - Battle of Hattin",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+      }
     ],
     "status": "draft"
   },
@@ -43,8 +46,14 @@
     "outcome": "At the last moment he swerved past Sir Henry de Bohun’s lance, rose in his stirrups and killed him with one blow of his axe. The English vanguard pulled back; next day the Scots, perhaps 5,000-8,000 against 20,000-25,000, won the battle.",
     "illustration": "images/illustrations/cc-bannockburn-1314.webp",
     "sources": [
-      { "title": "Wikipedia - Henry de Bohun", "url": "https://en.wikipedia.org/wiki/Henry_de_Bohun" },
-      { "title": "Wikipedia - Battle of Bannockburn", "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn" }
+      {
+        "title": "Wikipedia - Henry de Bohun",
+        "url": "https://en.wikipedia.org/wiki/Henry_de_Bohun"
+      },
+      {
+        "title": "Wikipedia - Battle of Bannockburn",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn"
+      }
     ],
     "status": "draft"
   },
@@ -68,7 +77,10 @@
     "outcome": "The archers pulled up their sharpened stakes, advanced to extreme bowshot, drove them in again and opened fire. Provoked, the French charged across the mud into the arrows and were crushed. Historians still argue about the numbers, but the French clearly had many more men.",
     "illustration": "images/illustrations/cc-agincourt-1415.webp",
     "sources": [
-      { "title": "Wikipedia - Battle of Agincourt", "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt" }
+      {
+        "title": "Wikipedia - Battle of Agincourt",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+      }
     ],
     "status": "draft"
   },
@@ -92,8 +104,14 @@
     "outcome": "A road of greased logs was laid over the hill behind Galata, and some 70-80 ships were dragged along it into the Golden Horn, behind the chain. The defenders now had to man the harbour walls too. The city fell on 29 May 1453.",
     "illustration": "images/illustrations/cc-constantinople-1453.webp",
     "sources": [
-      { "title": "Charles Stanton, Medieval Maritime Warfare (2015)", "url": null },
-      { "title": "Wikipedia - Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople" }
+      {
+        "title": "Charles Stanton, Medieval Maritime Warfare (2015)",
+        "url": null
+      },
+      {
+        "title": "Wikipedia - Fall of Constantinople",
+        "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+      }
     ],
     "status": "draft"
   },
@@ -117,7 +135,10 @@
     "outcome": "A practical fix that also sent a message: there was no going back. The Holy League destroyed most of the Ottoman fleet; Uluch Ali got away with 30-40 galleys.",
     "illustration": "images/illustrations/cc-lepanto-1571.webp",
     "sources": [
-      { "title": "Wikipedia - Battle of Lepanto", "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto" }
+      {
+        "title": "Wikipedia - Battle of Lepanto",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+      }
     ],
     "status": "draft"
   },
@@ -141,7 +162,10 @@
     "outcome": "A fake attack held the Austrians’ attention on their right while the Prussian army marched south, hidden by the hills, and fell on their left in “oblique order”. Prince Charles took hours to see where the real attack was. The Austrians were routed; Prussia kept Silesia.",
     "illustration": "images/illustrations/cc-leuthen-1757.webp",
     "sources": [
-      { "title": "Wikipedia - Battle of Leuthen", "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen" }
+      {
+        "title": "Wikipedia - Battle of Leuthen",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen"
+      }
     ],
     "status": "draft"
   },
@@ -165,8 +189,14 @@
     "outcome": "The columns took heavy fire bow-on as they closed in, then broke through the Franco-Spanish line and fought ship against ship. Not one British ship was lost. Nelson himself was shot by a French marksman and died before the battle ended.",
     "illustration": "images/illustrations/cc-trafalgar-1805.webp",
     "sources": [
-      { "title": "Wikipedia - Battle of Trafalgar", "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar" },
-      { "title": "Britannica - Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+      {
+        "title": "Wikipedia - Battle of Trafalgar",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+      },
+      {
+        "title": "Britannica - Battle of Trafalgar",
+        "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
+      }
     ],
     "status": "draft"
   },
@@ -190,7 +220,630 @@
     "outcome": "The Allies took the bait: their columns came down off the plateau to attack the weak French right. Then Soult’s corps stormed the heights in the centre and split the allied army in two.",
     "illustration": "images/illustrations/cc-austerlitz-1805.webp",
     "sources": [
-      { "title": "Wikipedia - Battle of Austerlitz", "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz" }
+      {
+        "title": "Wikipedia - Battle of Austerlitz",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-montgisard-1177",
+    "mechanic": "cc",
+    "battle_id": "montgisard-1177",
+    "century": 12,
+    "difficulty": 2,
+    "eyebrow": "Holy Land · Autumn · 12th century",
+    "situation": "You are a young king, sick since childhood. The sultan crossed your border with an army many times larger, pinned you inside a coastal fortress and marched on toward your capital, sure you are finished. His men now spread out to plunder villages. You have broken out with a few hundred knights, the Templars from Gaza and some foot soldiers.",
+    "options": {
+      "A": "Ride after him and attack his scattered army at once.",
+      "B": "Go back to the coastal fortress and wait for more troops.",
+      "C": "Send envoys to buy a truce before he reaches the capital."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Montgisard",
+    "date_label": "25 November 1177",
+    "decision": "Baldwin IV followed Saladin and attacked his strung-out army near Montgisard.",
+    "outcome": "Saladin's troops were caught by surprise while dispersed. His army broke and was cut down, and Saladin escaped to Egypt with only a fraction of the men he had brought.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Montgisard",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-arsuf-1191",
+    "mechanic": "cc",
+    "battle_id": "arsuf-1191",
+    "century": 12,
+    "difficulty": 2,
+    "eyebrow": "Holy Land coast · September · 12th century",
+    "situation": "Your army marches south along the coast: the sea on one side, a wall of infantry shielding the knights on the other. Since morning enemy horse archers have shot into your rearguard, trying to provoke a charge. The commander of the rear begs you again and again to let his knights attack. Your vanguard has nearly reached the next town.",
+    "options": {
+      "A": "Let the rear knights charge now, before more horses are lost.",
+      "B": "Refuse. Keep marching in order and charge only on your signal.",
+      "C": "Halt the whole column and fortify a camp on the spot."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Arsuf",
+    "date_label": "7 September 1191",
+    "decision": "Richard I refused the Hospitallers' requests and kept the column moving in order.",
+    "outcome": "The Hospitallers finally charged just before the king's signal. Richard turned it into a general charge, regrouped his knights instead of chasing, and drove Saladin's army off. Three days later the crusaders reached Jaffa.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Arsuf",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Arsuf"
+      },
+      {
+        "title": "Britannica - Battle of Arsuf",
+        "url": "https://www.britannica.com/event/Battle-of-Arsuf"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-mohi-1241",
+    "mechanic": "cc",
+    "battle_id": "mohi-1241",
+    "century": 13,
+    "difficulty": 3,
+    "eyebrow": "Hungarian plain · Spring · 13th century",
+    "situation": "You lead the invaders. The enemy king has camped behind a flooded river inside a ring of wagons. His crossbowmen hold the only bridge, and your night attack on it was thrown back with losses. His army is large and famous for its cavalry. You have siege engines and fast horsemen.",
+    "options": {
+      "A": "Keep storming the bridge until the defenders tire.",
+      "B": "Pull back and wait for the king to cross to you.",
+      "C": "Clear the bridge with stone-throwers and send a force across downstream."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Mohi",
+    "date_label": "11 April 1241",
+    "decision": "Batu forced the bridge with catapults while Subutai crossed the Sajó further downstream.",
+    "outcome": "Outflanked, the Hungarians fell back into their wagon camp, which the Mongols bombarded. Those who broke out toward Pest were hunted down by horse archers, and the royal army was destroyed.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Mohi",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi"
+      },
+      {
+        "title": "Britannica - Battle of Mohi",
+        "url": "https://www.britannica.com/event/Battle-of-Mohi"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-stirling-bridge-1297",
+    "mechanic": "cc",
+    "battle_id": "stirling-bridge-1297",
+    "century": 13,
+    "difficulty": 1,
+    "eyebrow": "Scotland · September · 13th century",
+    "situation": "You hold high ground above a loop of a river. The only crossing is a wooden bridge so narrow that two riders can barely pass side by side; beyond it a causeway runs over soft ground. A larger enemy army with heavy cavalry starts to file across toward you.",
+    "options": {
+      "A": "Wait until part of them is across, then charge and seize the bridge end.",
+      "B": "Attack the first men across before they can form up.",
+      "C": "Stay on the high ground and let them attack you uphill."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Stirling Bridge",
+    "date_label": "11 September 1297",
+    "decision": "Wallace and Moray let the English vanguard cross, then attacked.",
+    "outcome": "The Scots took the bridge end. The English already across were trapped in the river loop and cut down, while the rest of the army on the south bank could not help them and withdrew.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Stirling Bridge",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+      },
+      {
+        "title": "Historic Environment Scotland - Battle of Stirling Bridge",
+        "url": "https://portal.historicenvironment.scot/designation/BTL28"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-crecy-1346",
+    "mechanic": "cc",
+    "battle_id": "crecy-1346",
+    "century": 14,
+    "difficulty": 1,
+    "eyebrow": "Northern France · August · 14th century",
+    "situation": "You have marched through enemy country for weeks with a smaller army. The enemy king's much larger host, full of mounted knights, is close behind. You have reached a gentle hillside near a village with woods on one side. Your archers are many; your knights are fewer than his.",
+    "options": {
+      "A": "Charge his knights with your own while they are still arriving.",
+      "B": "Hold the slope, dismount your knights and put archers on the flanks.",
+      "C": "Keep marching north by night and avoid battle."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Crécy",
+    "date_label": "26 August 1346",
+    "decision": "Edward III made a stand on the hillside with men-at-arms on foot and archers on the wings.",
+    "outcome": "The French attacked uphill in waves. Arrow fire broke the charges before they reached the line, and the French army was defeated with heavy losses among its nobles.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Crécy",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy"
+      },
+      {
+        "title": "Britannica - Battle of Crécy",
+        "url": "https://www.britannica.com/event/Battle-of-Crecy"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-grunwald-1410",
+    "mechanic": "cc",
+    "battle_id": "grunwald-1410",
+    "century": 15,
+    "difficulty": 2,
+    "eyebrow": "Prussia · July · 15th century",
+    "situation": "Your army waits in the shade of a forest on a hot July morning. The enemy has drawn up across open fields; his armoured men have stood in the sun for hours. Two heralds ride over with two bare swords, a challenge to stop delaying and fight. Your captains are eager.",
+    "options": {
+      "A": "Attack at once, as the challenge demands.",
+      "B": "Withdraw and look for a better field tomorrow.",
+      "C": "Take the swords, but give the signal only when you are ready."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Grunwald",
+    "date_label": "15 July 1410",
+    "decision": "Jagiełło accepted the swords and started the battle at a moment of his own choosing.",
+    "outcome": "The Lithuanian wing was driven back at first, but the Polish line held. By evening the Grand Master was dead and the Teutonic army was destroyed, most of its leaders killed or captured.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Grunwald",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Grunwald"
+      },
+      {
+        "title": "Wikipedia - Grunwald Swords",
+        "url": "https://en.wikipedia.org/wiki/Grunwald_Swords"
+      },
+      {
+        "title": "University of Łódź - Grunwald Without Legends",
+        "url": "https://www.uni.lodz.pl/en/news/details/grunwald-without-legends-facts-and-myths-about-the-battle-everyone-knows"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-castillon-1453",
+    "mechanic": "cc",
+    "battle_id": "castillon-1453",
+    "century": 15,
+    "difficulty": 2,
+    "eyebrow": "Gascony · July · 15th century",
+    "situation": "You are an old veteran leading a relief army. At dawn you routed an enemy detachment near the town. Now townsmen report a cloud of dust leaving the enemy camp: they say the enemy is fleeing. The camp is fortified, with a ditch and a great many cannon. Your infantry is still on the road behind you.",
+    "options": {
+      "A": "Attack the camp now, before they get away.",
+      "B": "Wait for your infantry and scout the camp first.",
+      "C": "Enter the town and let them break off the siege."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Castillon",
+    "date_label": "17 July 1453",
+    "decision": "Talbot attacked the fortified French camp at once.",
+    "outcome": "The dust came from camp followers being sent away, not a retreat. French guns tore into the attackers, a Breton cavalry charge broke them, and Talbot was killed. The battle ended English rule in Gascony and the Hundred Years' War.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Castillon",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Castillon"
+      },
+      {
+        "title": "Britannica - Battle of Castillon",
+        "url": "https://www.britannica.com/event/Battle-of-Castillon"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-pavia-1525",
+    "mechanic": "cc",
+    "battle_id": "pavia-1525",
+    "century": 16,
+    "difficulty": 2,
+    "eyebrow": "Lombardy · February · 16th century",
+    "situation": "You are the king, besieging a city from a walled hunting park. At dawn the enemy relief army broke through the park wall. Your guns have just hit their column and your heavy cavalry has scattered their horsemen. Now enemy pikemen and handgunners are forming among the trees ahead.",
+    "options": {
+      "A": "Hold the cavalry back and let your guns keep firing.",
+      "B": "Wait for your Swiss and German pikes to come up.",
+      "C": "Lead your knights forward yourself to finish them."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Pavia",
+    "date_label": "24 February 1525",
+    "decision": "Francis I led his heavy cavalry in a charge.",
+    "outcome": "The charge rode across the front of his own guns, so they could not fire, and left his infantry behind. Imperial pikes and arquebuses cut the knights down, the French army was beaten piece by piece, and the king was captured.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Pavia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pavia"
+      },
+      {
+        "title": "Britannica - Battle of Pavia",
+        "url": "https://www.britannica.com/event/Battle-of-Pavia"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-mohacs-1526",
+    "mechanic": "cc",
+    "battle_id": "mohacs-1526",
+    "century": 16,
+    "difficulty": 2,
+    "eyebrow": "Hungary · August · 16th century",
+    "situation": "You are a young king. A far larger invading army has crossed the river with no one to stop it. Your reinforcements from two provinces are still days away. Your nobles want battle now, on a wide marshy plain. Some advisers want to fall back and wait.",
+    "options": {
+      "A": "Fall back toward the capital and gather the reinforcements.",
+      "B": "Give battle on the plain now, without waiting.",
+      "C": "Raid their supply line and avoid a pitched battle."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Mohács",
+    "date_label": "29 August 1526",
+    "decision": "Louis II and his war council chose to fight at Mohács without waiting for reinforcements.",
+    "outcome": "Within a few hours the Hungarian army was destroyed by Suleiman's army. The king died in the flight, and the kingdom split apart after the battle.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Mohács",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mohács"
+      },
+      {
+        "title": "Wikipedia - Louis II of Hungary",
+        "url": "https://en.wikipedia.org/wiki/Louis_II_of_Hungary"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-gravelines-1588",
+    "mechanic": "cc",
+    "battle_id": "gravelines-1588",
+    "century": 16,
+    "difficulty": 1,
+    "eyebrow": "English Channel · August · 16th century",
+    "situation": "You command a fleet shadowing an invasion fleet up the Channel. For a week long-range gunfire has failed to break its tight crescent. Now it lies at anchor in an open roadstead, packed close, waiting for an army to join it. At night the wind and tide run straight toward it.",
+    "options": {
+      "A": "Send burning ships in on the night tide.",
+      "B": "Attack them at anchor in daylight at close range.",
+      "C": "Keep watch and blockade them where they lie."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Gravelines",
+    "date_label": "7-8 August 1588",
+    "decision": "Lord Howard and Drake sent eight fireships into the anchored Armada.",
+    "outcome": "No Spanish ship burned, but captains cut their cables in panic and the formation broke. Next day off Gravelines the English attacked the scattered ships at close range. The Armada was driven north and went home around Scotland and Ireland, losing many ships on the way.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Royal Museums Greenwich - Spanish Armada",
+        "url": "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
+      },
+      {
+        "title": "Wikipedia - Spanish Armada",
+        "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-naseby-1645",
+    "mechanic": "cc",
+    "battle_id": "naseby-1645",
+    "century": 17,
+    "difficulty": 2,
+    "eyebrow": "England · June · 17th century",
+    "situation": "You command the cavalry on the right wing. You have just broken the enemy horse in front of you and they are running. In the centre, the enemy infantry is pushing your own foot back. On the other wing, the enemy's best cavalry has ridden off after your baggage.",
+    "options": {
+      "A": "Chase the beaten horsemen and finish them off.",
+      "B": "Send a few after them and turn the rest on the enemy infantry.",
+      "C": "Ride across to the far wing to save your baggage."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Naseby",
+    "date_label": "14 June 1645",
+    "decision": "Cromwell kept most of his troopers in hand and turned them on the Royalist foot.",
+    "outcome": "Hit from front and flank, the Royalist infantry was destroyed and thousands were captured. When Rupert's cavalry came back it was too late. The king's main army was gone, and with it his hopes of winning the war.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "National Army Museum - Battle of Naseby",
+        "url": "https://www.nam.ac.uk/explore/battle-naseby"
+      },
+      {
+        "title": "Wikipedia - Battle of Naseby",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Naseby"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-vienna-1683",
+    "mechanic": "cc",
+    "battle_id": "vienna-1683",
+    "century": 17,
+    "difficulty": 2,
+    "eyebrow": "Austria · September · 17th century",
+    "situation": "You have besieged a great city for two months. The walls are nearly breached and the garrison is exhausted. Scouts report a large relief army gathering in the wooded hills above your camp. Your army is still bigger, but most of it faces the city walls.",
+    "options": {
+      "A": "Dig lines facing the hills and move troops to hold them.",
+      "B": "Lift the siege and fall back with your guns.",
+      "C": "Press the assault: the city will fall before they arrive."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Vienna",
+    "date_label": "12 September 1683",
+    "decision": "Kara Mustafa kept pressing the siege and did little to fortify his camp against the relief army.",
+    "outcome": "The relief army came down from the Kahlenberg. In the evening the Polish king led a huge cavalry charge into the Ottoman camps, and the besiegers fled. The siege of Vienna was over.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Vienna",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+      },
+      {
+        "title": "Britannica - Siege of Vienna",
+        "url": "https://www.britannica.com/event/Siege-of-Vienna-1683"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-blenheim-1704",
+    "mechanic": "cc",
+    "battle_id": "blenheim-1704",
+    "century": 18,
+    "difficulty": 2,
+    "eyebrow": "Low Countries · Spring · 18th century",
+    "situation": "You command an allied army in the Low Countries. Far away, a French and Bavarian army threatens the Emperor's capital on the Danube. Your Dutch allies want you to stay and guard their border. You could march the whole army hundreds of kilometres across Germany, but you could not tell even your allies where you are going.",
+    "options": {
+      "A": "Secretly march the army to the Danube.",
+      "B": "Stay and defend the Low Countries.",
+      "C": "Invade France across the Moselle to draw them back."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Blenheim",
+    "date_label": "13 August 1704",
+    "decision": "Marlborough marched about 400 km to the Danube in five weeks, hiding his destination.",
+    "outcome": "Joined by Prince Eugene, he attacked the Franco-Bavarian army at Blenheim and won a crushing victory. Vienna was safe, and Bavaria was knocked out of the war.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Blenheim",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Blenheim"
+      },
+      {
+        "title": "National Army Museum - Battle of Blenheim",
+        "url": "https://www.nam.ac.uk/explore/battle-blenheim"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-poltava-1709",
+    "mechanic": "cc",
+    "battle_id": "poltava-1709",
+    "century": 18,
+    "difficulty": 2,
+    "eyebrow": "Ukraine · Summer · 18th century",
+    "situation": "You are the tsar. A smaller but veteran enemy army is besieging a fortress town. Its king is wounded and carried in a litter. Your army is far larger but has lost to these troops before. Both sides know a decisive battle is coming.",
+    "options": {
+      "A": "Attack their siege lines at once while their king is down.",
+      "B": "Dig a fortified camp and a line of redoubts, and let them attack you.",
+      "C": "Keep away and starve them with cavalry raids."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Poltava",
+    "date_label": "8 July 1709",
+    "decision": "Peter I built a fortified camp with a line of redoubts across the approach.",
+    "outcome": "The Swedes attacked at dawn and had to pass the redoubts, which split and slowed their columns. The Russian infantry then came out of the camp and crushed them. Most survivors surrendered days later at Perevolochna.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Poltava",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava"
+      },
+      {
+        "title": "Britannica - Battle of Poltava",
+        "url": "https://www.britannica.com/event/Battle-of-Poltava"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-quebec-1759",
+    "mechanic": "cc",
+    "battle_id": "quebec-1759",
+    "century": 18,
+    "difficulty": 1,
+    "eyebrow": "New France · September · 18th century",
+    "situation": "You have besieged a fortress city on a cliff for nearly three months. A frontal attack on its river lines failed. Autumn is coming and your fleet must leave before the river freezes. Your officers have found a cove upstream where a narrow path climbs the cliff, watched by only a small post.",
+    "options": {
+      "A": "Make one more assault on the main lines below the city.",
+      "B": "Sail home and try again next spring.",
+      "C": "Land at the cove by night and climb the cliff."
+    },
+    "answer": "C",
+    "battle_name": "Battle of the Plains of Abraham",
+    "date_label": "13 September 1759",
+    "decision": "Wolfe landed at Anse-au-Foulon before dawn and formed up on the Plains of Abraham.",
+    "outcome": "Montcalm attacked without waiting for reinforcements. The main fighting lasted about 15 minutes. Both commanders were killed, and Quebec surrendered within days.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "The Canadian Encyclopedia - Battle of the Plains of Abraham",
+        "url": "https://www.thecanadianencyclopedia.ca/en/article/battle-of-the-plains-of-abraham"
+      },
+      {
+        "title": "Wikipedia - Battle of the Plains of Abraham",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-moscow-1812",
+    "mechanic": "cc",
+    "battle_id": "moscow-1812",
+    "century": 19,
+    "difficulty": 2,
+    "eyebrow": "Russia · September · 19th century",
+    "situation": "You command an army that lost tens of thousands in a great battle a week ago. The invader's main army is a day from the old capital. The position chosen before the city is poor. Most of your generals want to fight for the city; giving it up without a fight seems unthinkable.",
+    "options": {
+      "A": "Abandon the city and save the army.",
+      "B": "Fight one more battle in front of the city.",
+      "C": "Ask the invader for an armistice."
+    },
+    "answer": "A",
+    "battle_name": "Council at Fili",
+    "date_label": "13 September 1812",
+    "decision": "At the council of Fili, Kutuzov ordered the army to leave Moscow.",
+    "outcome": "Napoleon entered the next day. Fire wrecked the city, the tsar would not make peace, and after 36 days the French marched out. The retreat that followed ruined the Grande Armée.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Council at Fili",
+        "url": "https://en.wikipedia.org/wiki/Council_at_Fili"
+      },
+      {
+        "title": "Wikipedia - French occupation of Moscow",
+        "url": "https://en.wikipedia.org/wiki/French_occupation_of_Moscow"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-wavre-1815",
+    "mechanic": "cc",
+    "battle_id": "wavre-1815",
+    "century": 19,
+    "difficulty": 1,
+    "eyebrow": "Belgium · June · 19th century",
+    "situation": "You are a marshal with about 33,000 men, ordered to pursue a beaten enemy army. Before noon you hear heavy cannon to the west: your emperor's battle has begun, some 20 km away. One of your generals begs you to march to the guns. Your orders say to follow the enemy north.",
+    "options": {
+      "A": "March to the sound of the guns.",
+      "B": "Follow your orders and keep after the enemy.",
+      "C": "Send one corps to the guns and keep the rest in pursuit."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Wavre (Waterloo campaign)",
+    "date_label": "18 June 1815",
+    "decision": "Grouchy kept to his orders and pressed on toward Wavre.",
+    "outcome": "He beat the Prussian rearguard at Wavre, but the main Prussian army had already marched to Waterloo and joined Wellington. Napoleon lost the battle that evening.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Wavre",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Wavre"
+      },
+      {
+        "title": "Wikipedia - Emmanuel de Grouchy, marquis de Grouchy",
+        "url": "https://en.wikipedia.org/wiki/Emmanuel_de_Grouchy,_marquis_de_Grouchy"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-balaclava-1854",
+    "mechanic": "cc",
+    "battle_id": "balaclava-1854",
+    "century": 19,
+    "difficulty": 1,
+    "eyebrow": "Crimea · October · 19th century",
+    "situation": "You command about 670 light cavalrymen. An order arrives: advance rapidly and prevent the enemy carrying away the guns. From where you stand you cannot see any guns being moved. The only guns in sight are a battery at the far end of a long valley, with more on the slopes on both sides. The officer who brought the order points down the valley.",
+    "options": {
+      "A": "Refuse until headquarters says which guns it means.",
+      "B": "Advance up the slope toward the captured redoubts.",
+      "C": "Obey and charge down the valley."
+    },
+    "answer": "C",
+    "battle_name": "Charge of the Light Brigade",
+    "date_label": "25 October 1854",
+    "decision": "Lord Lucan passed the order on, and Lord Cardigan led the Light Brigade down the valley.",
+    "outcome": "Raglan had meant guns on the heights. The brigade rode into fire from three sides, reached the battery and was driven back. About 260 of its 673 men were killed, wounded or captured.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "National Army Museum - Battle of Balaklava",
+        "url": "https://www.nam.ac.uk/explore/battle-balaklava"
+      },
+      {
+        "title": "Wikipedia - Charge of the Light Brigade",
+        "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-gettysburg-1863",
+    "mechanic": "cc",
+    "battle_id": "gettysburg-1863",
+    "century": 19,
+    "difficulty": 1,
+    "eyebrow": "Pennsylvania · July · 19th century",
+    "situation": "Third day of a great battle. Your attacks on both enemy flanks have failed. Your senior corps commander urges you to move around the enemy and make them attack you. You believe their centre on the ridge is weak, and one of your divisions is fresh.",
+    "options": {
+      "A": "Shell their centre, then attack it with a mass of infantry.",
+      "B": "Move around their flank and dig in between them and the capital.",
+      "C": "Retreat now, while the army is still strong."
+    },
+    "answer": "A",
+    "battle_name": "Pickett's Charge, Gettysburg",
+    "date_label": "3 July 1863",
+    "decision": "Lee ordered a massed frontal assault on the Union centre.",
+    "outcome": "About 12,500 men crossed open fields under artillery and rifle fire. A few broke in at a stone wall but could not hold it, and more than half became casualties. Lee retreated after the battle.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "American Battlefield Trust - Pickett's Charge",
+        "url": "https://www.battlefields.org/learn/articles/picketts-charge"
+      },
+      {
+        "title": "Wikipedia - Pickett's Charge",
+        "url": "https://en.wikipedia.org/wiki/Pickett's_Charge"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-little-bighorn-1876",
+    "mechanic": "cc",
+    "battle_id": "little-bighorn-1876",
+    "century": 19,
+    "difficulty": 2,
+    "eyebrow": "Montana · June · 19th century",
+    "situation": "You lead a cavalry regiment of about 600. You have found a large village in a river valley and fear it will scatter if it sees you. Your scouts warn it is very big, but you do not know how many warriors are there. Another column is still a day or more away.",
+    "options": {
+      "A": "Wait for the other column and attack together.",
+      "B": "Attack at once, splitting the regiment to strike from several sides.",
+      "C": "Keep the regiment together and attack the village head-on."
+    },
+    "answer": "B",
+    "battle_name": "Battle of the Little Bighorn",
+    "date_label": "25-26 June 1876",
+    "decision": "Custer split the 7th Cavalry into three battalions and attacked at once.",
+    "outcome": "Reno's attack was driven back across the river and Benteen joined him on the bluffs. Custer's own five companies were wiped out. In all, 268 soldiers, scouts and civilians died.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "National Park Service - Little Bighorn",
+        "url": "https://www.nps.gov/libi/learn/historyculture/battle-story.htm"
+      },
+      {
+        "title": "Wikipedia - Battle of the Little Bighorn",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn"
+      }
     ],
     "status": "draft"
   }

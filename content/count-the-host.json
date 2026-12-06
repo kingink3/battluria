@@ -12,7 +12,10 @@
     "max": 200,
     "context": "He faced 33 French and Spanish ships of the line - and lost none of his own.",
     "sources": [
-      { "title": "Britannica - Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+      {
+        "title": "Britannica - Battle of Trafalgar",
+        "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
+      }
     ],
     "status": "draft"
   },
@@ -29,7 +32,10 @@
     "max": 200,
     "context": "18 French and 15 Spanish, under Admiral Villeneuve.",
     "sources": [
-      { "title": "Britannica - Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+      {
+        "title": "Britannica - Battle of Trafalgar",
+        "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
+      }
     ],
     "status": "draft"
   },
@@ -47,7 +53,10 @@
     "max": 500,
     "context": "Accounts differ, so any answer from 70 to 80 counts as exact.",
     "sources": [
-      { "title": "Charles Stanton, Medieval Maritime Warfare (2015)", "url": null }
+      {
+        "title": "Charles Stanton, Medieval Maritime Warfare (2015)",
+        "url": null
+      }
     ],
     "status": "draft"
   },
@@ -65,7 +74,557 @@
     "max": 300,
     "context": "Accounts differ, so any answer from 30 to 40 counts as exact.",
     "sources": [
-      { "title": "Britannica - Battle of Lepanto", "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571" }
+      {
+        "title": "Britannica - Battle of Lepanto",
+        "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-montgisard-king-age",
+    "mechanic": "ch",
+    "battle_id": "montgisard-1177",
+    "century": 12,
+    "difficulty": 1,
+    "question": "How old was the leper king Baldwin IV when he beat Saladin at Montgisard?",
+    "unit": "years",
+    "value": 16,
+    "min": 5,
+    "max": 80,
+    "context": "He had ruled without a regent for little more than a year.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Montgisard",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-montgisard-knights",
+    "mechanic": "ch",
+    "battle_id": "montgisard-1177",
+    "century": 12,
+    "difficulty": 2,
+    "question": "According to William of Tyre, how many knights rode out with Baldwin IV before Montgisard?",
+    "unit": "knights",
+    "value": 375,
+    "min": 10,
+    "max": 20000,
+    "context": "The Templars from Gaza and foot soldiers joined later; Saladin's army was many times larger.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Montgisard",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-arsuf-days-to-jaffa",
+    "mechanic": "ch",
+    "battle_id": "arsuf-1191",
+    "century": 12,
+    "difficulty": 2,
+    "question": "How many days after the battle of Arsuf did Richard's army reach Jaffa?",
+    "unit": "days",
+    "value": 3,
+    "min": 1,
+    "max": 60,
+    "context": "Richard needed the port before any attempt on Jerusalem.",
+    "sources": [
+      {
+        "title": "A History of the Crusades, vol. 2, ch. II (University of Wisconsin)",
+        "url": "https://search.library.wisc.edu/digital/A6YRA3XHH2ASDG8R/text/A4CBZSL5NHAYDJ8F"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-stirling-bridge-abreast",
+    "mechanic": "ch",
+    "battle_id": "stirling-bridge-1297",
+    "century": 13,
+    "difficulty": 1,
+    "question": "How many horsemen could ride side by side over Stirling Bridge?",
+    "unit": "horsemen",
+    "value": 2,
+    "min": 1,
+    "max": 50,
+    "context": "A chronicler wrote that even two could scarcely ride side by side.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Stirling Bridge",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-stirling-bridge-ford",
+    "mechanic": "ch",
+    "battle_id": "stirling-bridge-1297",
+    "century": 13,
+    "difficulty": 3,
+    "question": "A knight offered to lead the English over a ford upstream instead. How many horsemen could cross there at once?",
+    "unit": "horsemen",
+    "low": 60,
+    "high": 100,
+    "min": 2,
+    "max": 2000,
+    "context": "Accounts differ, so any answer from 60 to 100 counts as exact. The offer was refused.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Stirling Bridge",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-crecy-black-prince-age",
+    "mechanic": "ch",
+    "battle_id": "crecy-1346",
+    "century": 14,
+    "difficulty": 1,
+    "question": "How old was Edward the Black Prince when he fought at Crécy?",
+    "unit": "years",
+    "value": 16,
+    "min": 5,
+    "max": 80,
+    "context": "He had been knighted on landing in France a few weeks before.",
+    "sources": [
+      {
+        "title": "British Battles - Battle of Crécy",
+        "url": "https://britishbattles.com/battle-of-crecy"
+      },
+      {
+        "title": "Wikipedia - Battle of Crécy",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-grunwald-swords",
+    "mechanic": "ch",
+    "battle_id": "grunwald-1410",
+    "century": 15,
+    "difficulty": 1,
+    "question": "How many bare swords did the Grand Master's heralds bring to Jagiełło and Vytautas?",
+    "unit": "swords",
+    "value": 2,
+    "min": 1,
+    "max": 100,
+    "context": "They became the 'Grunwald Swords' and were kept as Polish treasures.",
+    "sources": [
+      {
+        "title": "Wikipedia - Grunwald Swords",
+        "url": "https://en.wikipedia.org/wiki/Grunwald_Swords"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-castillon-talbot-age",
+    "mechanic": "ch",
+    "battle_id": "castillon-1453",
+    "century": 15,
+    "difficulty": 2,
+    "question": "Roughly how old was John Talbot when he died at Castillon?",
+    "unit": "years",
+    "low": 65,
+    "high": 66,
+    "min": 15,
+    "max": 100,
+    "context": "Born around 1387, so any answer from 65 to 66 counts as exact.",
+    "sources": [
+      {
+        "title": "Warfare History Network - Castillon",
+        "url": "https://warfarehistorynetwork.com/article/castillon-last-battle-of-the-hundred-years-war/"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-castillon-cannon",
+    "mechanic": "ch",
+    "battle_id": "castillon-1453",
+    "century": 15,
+    "difficulty": 3,
+    "question": "Jean Bureau's fortified camp at Castillon is said to have held how many guns?",
+    "unit": "guns",
+    "value": 300,
+    "min": 5,
+    "max": 5000,
+    "context": "The figure comes from contemporary accounts; if true, the guns stood almost wheel to wheel.",
+    "sources": [
+      {
+        "title": "Wikipedia - Gascon campaign of 1450-1453",
+        "url": "https://en.wikipedia.org/wiki/Gascon_campaign_of_1450-1453"
+      },
+      {
+        "title": "Longbow Archers - Castillon 1453",
+        "url": "https://www.longbow-archers.com/historycastillon.html"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-mohacs-king-age",
+    "mechanic": "ch",
+    "battle_id": "mohacs-1526",
+    "century": 16,
+    "difficulty": 1,
+    "question": "How old was King Louis II of Hungary when he died at Mohács?",
+    "unit": "years",
+    "value": 20,
+    "min": 5,
+    "max": 80,
+    "context": "His death ended the Jagiellonian line in Hungary and Bohemia.",
+    "sources": [
+      {
+        "title": "Wikipedia - Louis II of Hungary",
+        "url": "https://en.wikipedia.org/wiki/Louis_II_of_Hungary"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-armada-fireships",
+    "mechanic": "ch",
+    "battle_id": "gravelines-1588",
+    "century": 16,
+    "difficulty": 1,
+    "question": "How many fireships did the English send into the Armada off Calais?",
+    "unit": "fireships",
+    "value": 8,
+    "min": 1,
+    "max": 200,
+    "context": "Some Spanish letters counted seven, but most accounts say eight.",
+    "sources": [
+      {
+        "title": "Royal Museums Greenwich - Spanish Armada",
+        "url": "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-armada-ships-home",
+    "mechanic": "ch",
+    "battle_id": "gravelines-1588",
+    "century": 16,
+    "difficulty": 3,
+    "question": "About how many Armada ships made it back to Spain?",
+    "unit": "ships",
+    "low": 60,
+    "high": 70,
+    "min": 2,
+    "max": 1000,
+    "context": "Counts differ, so any answer from 60 to 70 counts as exact. Royal Museums Greenwich gives 65 of about 150.",
+    "sources": [
+      {
+        "title": "Royal Museums Greenwich - Spanish Armada",
+        "url": "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-naseby-new-model",
+    "mechanic": "ch",
+    "battle_id": "naseby-1645",
+    "century": 17,
+    "difficulty": 2,
+    "question": "How many men did the New Model Army bring to Naseby?",
+    "unit": "men",
+    "value": 14000,
+    "min": 500,
+    "max": 200000,
+    "context": "The king had only about half as many.",
+    "sources": [
+      {
+        "title": "Newcastle University - The Battle of Naseby",
+        "url": "https://britishcivilwars.ncl.ac.uk/weapons-warfare/battles-sieges/the-battle-of-naseby/"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-vienna-siege-days",
+    "mechanic": "ch",
+    "battle_id": "vienna-1683",
+    "century": 17,
+    "difficulty": 2,
+    "question": "For about how many days did the Ottomans besiege Vienna in 1683?",
+    "unit": "days",
+    "low": 57,
+    "high": 60,
+    "min": 2,
+    "max": 1000,
+    "context": "The siege began in mid-July; any answer from 57 to 60 counts as exact.",
+    "sources": [
+      {
+        "title": "Britannica - Siege of Vienna",
+        "url": "https://www.britannica.com/event/Siege-of-Vienna-1683"
+      },
+      {
+        "title": "Wikipedia - Battle of Vienna",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-vienna-cavalry-charge",
+    "mechanic": "ch",
+    "battle_id": "vienna-1683",
+    "century": 17,
+    "difficulty": 2,
+    "question": "How many horsemen are said to have taken part in Sobieski's great charge at Vienna?",
+    "unit": "horsemen",
+    "value": 18000,
+    "min": 100,
+    "max": 500000,
+    "context": "Often called the largest cavalry charge in history; the winged hussars led it.",
+    "sources": [
+      {
+        "title": "Weapons and Warfare - The relief of Vienna",
+        "url": "https://weaponsandwarfare.com/?p=20418"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-blenheim-march-km",
+    "mechanic": "ch",
+    "battle_id": "blenheim-1704",
+    "century": 18,
+    "difficulty": 2,
+    "question": "How far did Marlborough march his army to reach the Danube in 1704?",
+    "unit": "km",
+    "value": 400,
+    "min": 10,
+    "max": 10000,
+    "context": "About 250 miles, in five weeks.",
+    "sources": [
+      {
+        "title": "National Army Museum - Battle of Blenheim",
+        "url": "https://www.nam.ac.uk/explore/battle-blenheim"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-poltava-swedes",
+    "mechanic": "ch",
+    "battle_id": "poltava-1709",
+    "century": 18,
+    "difficulty": 2,
+    "question": "Roughly how many Swedish soldiers fought at Poltava?",
+    "unit": "soldiers",
+    "low": 16500,
+    "high": 17000,
+    "min": 500,
+    "max": 500000,
+    "context": "Accounts differ, so any answer from 16,500 to 17,000 counts as exact. Peter had several times more.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Poltava",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poltava"
+      },
+      {
+        "title": "Britannica - Battle of Poltava",
+        "url": "https://www.britannica.com/event/Battle-of-Poltava"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-quebec-cliff",
+    "mechanic": "ch",
+    "battle_id": "quebec-1759",
+    "century": 18,
+    "difficulty": 2,
+    "question": "How high is the cliff Wolfe's men climbed at Anse-au-Foulon?",
+    "unit": "metres",
+    "value": 53,
+    "min": 2,
+    "max": 1000,
+    "context": "They climbed it by night along a narrow path.",
+    "sources": [
+      {
+        "title": "The Canadian Encyclopedia - Battle of the Plains of Abraham",
+        "url": "https://www.thecanadianencyclopedia.ca/en/article/battle-of-the-plains-of-abraham"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-quebec-minutes",
+    "mechanic": "ch",
+    "battle_id": "quebec-1759",
+    "century": 18,
+    "difficulty": 1,
+    "question": "How many minutes did the main fighting on the Plains of Abraham last?",
+    "unit": "minutes",
+    "value": 15,
+    "min": 1,
+    "max": 1440,
+    "context": "Short enough to kill both commanders and decide Canada.",
+    "sources": [
+      {
+        "title": "American Battlefield Trust - The Battle of Quebec",
+        "url": "https://www.battlefields.org/learn/articles/conquering-continent-battle-quebec"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-moscow-occupation-days",
+    "mechanic": "ch",
+    "battle_id": "moscow-1812",
+    "century": 19,
+    "difficulty": 2,
+    "question": "How many days did Napoleon's army occupy Moscow?",
+    "unit": "days",
+    "value": 36,
+    "min": 1,
+    "max": 1000,
+    "context": "From 14 September to 19 October 1812.",
+    "sources": [
+      {
+        "title": "Wikipedia - French occupation of Moscow",
+        "url": "https://en.wikipedia.org/wiki/French_occupation_of_Moscow"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-grouchy-men",
+    "mechanic": "ch",
+    "battle_id": "wavre-1815",
+    "century": 19,
+    "difficulty": 2,
+    "question": "How many men did Marshal Grouchy have while Napoleon fought at Waterloo?",
+    "unit": "men",
+    "low": 32000,
+    "high": 33000,
+    "min": 500,
+    "max": 500000,
+    "context": "Accounts differ, so any answer from 32,000 to 33,000 counts as exact. He also had 80 guns.",
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Wavre",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Wavre"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-grouchy-distance",
+    "mechanic": "ch",
+    "battle_id": "wavre-1815",
+    "century": 19,
+    "difficulty": 3,
+    "question": "How far was Grouchy from the Battle of Waterloo when he heard its guns?",
+    "unit": "km",
+    "value": 23,
+    "min": 1,
+    "max": 1000,
+    "context": "A local notary told his staff exactly where the sound came from.",
+    "sources": [
+      {
+        "title": "Wikipedia - Waterloo campaign: Ligny through Wavre to Waterloo",
+        "url": "https://en.wikipedia.org/wiki/Waterloo_campaign:_Ligny_through_Wavre_to_Waterloo"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-light-brigade-mounted",
+    "mechanic": "ch",
+    "battle_id": "balaclava-1854",
+    "century": 19,
+    "difficulty": 3,
+    "question": "When the Light Brigade formed up again after the charge, how many men were still mounted?",
+    "unit": "men",
+    "value": 195,
+    "min": 2,
+    "max": 5000,
+    "context": "About 670 had ridden down the valley some 25 minutes earlier.",
+    "sources": [
+      {
+        "title": "BBC History Magazine - The Charge of the Light Brigade",
+        "url": "https://www.pressreader.com/uk/bbc-history-magazine/20161201/281573765298569"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-light-brigade-men",
+    "mechanic": "ch",
+    "battle_id": "balaclava-1854",
+    "century": 19,
+    "difficulty": 1,
+    "question": "How many men rode in the Charge of the Light Brigade?",
+    "unit": "men",
+    "low": 600,
+    "high": 673,
+    "min": 10,
+    "max": 50000,
+    "context": "Counts differ, so any answer from 600 to 673 counts as exact. Tennyson's poem says 'six hundred'.",
+    "sources": [
+      {
+        "title": "National Army Museum - Battle of Balaklava",
+        "url": "https://www.nam.ac.uk/explore/battle-balaklava"
+      },
+      {
+        "title": "Wikipedia - Charge of the Light Brigade",
+        "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-picketts-charge-men",
+    "mechanic": "ch",
+    "battle_id": "gettysburg-1863",
+    "century": 19,
+    "difficulty": 2,
+    "question": "About how many Confederate infantrymen advanced in Pickett's Charge?",
+    "unit": "men",
+    "value": 12500,
+    "min": 100,
+    "max": 1000000,
+    "context": "More than half of them were killed, wounded or captured.",
+    "sources": [
+      {
+        "title": "American Battlefield Trust - Pickett's Charge",
+        "url": "https://www.battlefields.org/learn/articles/picketts-charge"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "ch-little-bighorn-dead",
+    "mechanic": "ch",
+    "battle_id": "little-bighorn-1876",
+    "century": 19,
+    "difficulty": 2,
+    "question": "How many soldiers, scouts and civilians of the 7th Cavalry's force died at the Little Bighorn?",
+    "unit": "dead",
+    "value": 268,
+    "min": 5,
+    "max": 50000,
+    "context": "About 210 of them fell with Custer's own five companies.",
+    "sources": [
+      {
+        "title": "National Park Service - Battle chronology",
+        "url": "https://home.nps.gov/libi/learn/a-chronology-of-the-battle-of-the-little-bighorn.htm"
+      }
     ],
     "status": "draft"
   }
