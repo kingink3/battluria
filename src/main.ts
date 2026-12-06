@@ -1,12 +1,12 @@
 import { cards, includesDrafts } from "virtual:battluria-content";
-import { mechanicNames, type CommanderCard, type HostCard, type Letter } from "./cards";
+import { mechanicNames, type CommanderCard, type HostCard } from "./cards";
 import { drawSurvival, groupCards, planRun, type Draw } from "./deck";
 import { button, element, list, number, paragraph } from "./dom";
 import { loadProgress, newProgress, recordAnswer, saveProgress, type Progress } from "./progress";
 import { scoreCentury, scoreCommander, scoreHost } from "./scoring";
 import { loadTelegram } from "./telegram";
 import {
-  allCredits, battleCollection, battleEntry, eraGain, question, records, reveal, timeline, type Guess,
+  allCredits, battleCollection, battleEntry, eraGain, question, records, reveal, timeline, type CommanderGuess, type Guess,
 } from "./views";
 import "./style.css";
 
@@ -84,7 +84,7 @@ function home(): void {
 function start(mode: Mode): void {
   const queue = mode === "Run" ? planRun(deck, progress) : [];
   if (!queue) {
-    screen(mode, [paragraph("The available cards cannot make a 10-card Run without repeating a battle in consecutive turns.")]);
+    screen(mode, [paragraph("The available cards cannot make a 10-card Run in this edition.")]);
     return;
   }
   next({
@@ -119,10 +119,6 @@ function next(session: Session): void {
     summary(session, true);
     return;
   }
-  progress.seen = draw.state.seen;
-  progress.lastBattle = draw.state.lastBattle;
-  saveProgress(progress);
-
   const panel = question(draw.card, guess => answer(session, draw, guess));
   screen(mechanicNames[draw.card.mechanic], [status(session, position), panel]);
 }
@@ -131,11 +127,18 @@ function answer(session: Session, draw: Draw, guess: Guess): void {
   const card = draw.card;
   let points: number;
   switch (card.mechanic) {
-    case "cc": points = scoreCommander(guess as Letter, card.answer); break;
+    case "cc": {
+      const call = guess as CommanderGuess;
+      points = scoreCommander(call.letter, card.answer, call.hindsight, card.hindsight.answer);
+      break;
+    }
     case "ch": points = scoreHost(Number(guess), card); break;
     case "wc": points = scoreCentury(Number(guess), card.year_low, card.year_high); break;
   }
 
+  // A card counts as seen once it is answered, so a closed tab does not burn it.
+  progress.seen = draw.state.seen;
+  progress.lastBattle = draw.state.lastBattle;
   const result = recordAnswer(progress, card, points);
   session.rounds++;
   session.points += points;

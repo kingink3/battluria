@@ -2,10 +2,16 @@ import { describe, expect, it } from "vitest";
 import { missThreshold, scoreCentury, scoreCommander, scoreHost } from "../src/scoring";
 
 describe("Commander’s Call", () => {
-  it("awards 100 for the right letter and 0 for a miss", () => {
-    expect(scoreCommander("B", "B")).toBe(100);
-    expect(scoreCommander("A", "B")).toBe(0);
-    expect(missThreshold.cc).toBe(100);
+  it("awards 70 for the commander's decision and 30 for judging the outcome", () => {
+    expect(scoreCommander("B", "B", "no", "no")).toBe(100);
+    expect(scoreCommander("B", "B", "yes", "no")).toBe(70);
+    expect(scoreCommander("A", "B", "no", "no")).toBe(30);
+    expect(scoreCommander("A", "B", "yes", "no")).toBe(0);
+  });
+
+  it("misses only when the decision itself is wrong", () => {
+    expect(scoreCommander("B", "B", "yes", "no")).toBeGreaterThanOrEqual(missThreshold.cc);
+    expect(scoreCommander("A", "B", "no", "no")).toBeLessThan(missThreshold.cc);
   });
 });
 

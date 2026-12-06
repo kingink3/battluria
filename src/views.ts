@@ -1,11 +1,13 @@
 import {
   centuries, mechanics, mechanicNames, type Card, type Century, type CommanderCard,
-  type HostCard, type Letter, type Source,
+  type HostCard, type Letter, type Source, type YesNo,
 } from "./cards";
 import { button, element, link, list, number, ordinalCentury, paragraph } from "./dom";
 import type { Progress } from "./progress";
+import { centuryScale, commanderPoints, hostScale } from "./scoring";
 
-export type Guess = Letter | number;
+export type CommanderGuess = { letter: Letter; hindsight: YesNo };
+export type Guess = CommanderGuess | number;
 
 export function sources(items: Source[], heading: "h2" | "h3" = "h3"): HTMLElement {
   const section = element("section", undefined, "sources");
@@ -72,75 +74,110 @@ export function records(progress: Progress): HTMLElement {
 
 function guessForm(card: HostCard | Extract<Card, { mechanic: "wc" }>, onAnswer: (guess: number) => void) {
   const host = card.mechanic === "ch";
-  const min = host ? card.min : 1100;
-  const max = host ? card.max : 1900;
-  const defaultValue = host ? Math.min(max, Math.max(min, Math.round(Math.sqrt(min * max)))) : 1500;
+  const min = host ? hostScale.min : centuryScale.min;
+  const max = host ? hostScale.max : centuryScale.max;
 
   const form = element("form", undefined, "guess-form");
   const inputLabel = element("label", host ? "Your estimate · " + card.unit : "Your year");
   const input = element("input");
   input.type = "number";
-  input.inputMode = host ? "decimal" : "numeric";
+  input.inputMode = "numeric";
   input.min = String(min);
   input.max = String(max);
-  input.step = host ? "any" : "5";
-  input.value = String(defaultValue);
+  input.step = host ? "1" : String(centuryScale.step);
+  // No starting value: a preset number would hand out points for pressing Submit.
+  input.value = "";
+  input.placeholder = host ? "Type a number" : "Type a year";
   input.required = true;
   inputLabel.append(input);
 
-  const slider = element("input");
+  const slider = element("input", undefined, "untouched");
   slider.type = "range";
   slider.id = "guess-slider";
   slider.min = host ? "0" : String(min);
   slider.max = host ? "1000" : String(max);
-  slider.step = host ? "1" : "5";
+  slider.step = host ? "1" : String(centuryScale.step);
+  slider.value = host ? "500" : String((min + max) / 2);
   slider.setAttribute("aria-label", host ? "Estimate on a logarithmic scale" : "Year");
+  slider.setAttribute("aria-valuetext", "No answer yet");
+
+  const submit = element("button", "Submit answer", "primary");
+  submit.disabled = true;
+  const sync = () => { submit.disabled = !(input.value !== "" && input.validity.valid); };
 
   const sliderValue = (guess: number) => host
     ? Math.round(1000 * Math.log(guess / min) / Math.log(max / min)) : guess;
 
   function syncSlider(guess: number) {
+    slider.classList.remove("untouched");
     slider.value = String(sliderValue(guess));
     slider.setAttribute("aria-valuetext", number.format(guess) + (host ? " " + card.unit : ""));
   }
-  syncSlider(defaultValue);
   input.addEventListener("input", () => {
-    if (input.validity.valid) syncSlider(input.valueAsNumber);
+    if (input.value !== "" && input.validity.valid) syncSlider(input.valueAsNumber);
+    sync();
   });
   slider.addEventListener("input", () => {
+    slider.classList.remove("untouched");
     const position = slider.valueAsNumber;
     let guess = position;
     if (host) {
       const scaled = min * Math.exp(Math.log(max / min) * position / 1000);
       guess = position === 0 ? min : position === 1000 ? max
-        : Math.min(max, Math.max(min, Number(scaled.toPrecision(3))));
+        : Math.min(max, Math.max(min, Math.round(Number(scaled.toPrecision(2)))));
     }
     input.value = String(guess);
     slider.setAttribute("aria-valuetext", number.format(guess) + (host ? " " + card.unit : ""));
+    sync();
   });
 
   const ends = element("div", undefined, "scale-ends");
   ends.append(element("span", number.format(min)), element("span", number.format(max)));
-  const submit = element("button", "Submit answer", "primary");
   form.append(inputLabel, slider, ends, submit);
   form.addEventListener("submit", event => {
     event.preventDefault();
-    onAnswer(input.valueAsNumber);
+    if (!submit.disabled) onAnswer(input.valueAsNumber);
   });
   return form;
+}
+
+function commanderSteps(card: CommanderCard, panel: HTMLElement, onAnswer: (guess: Guess) => void): void {
+  panel.append(paragraph(card.eyebrow, "eyebrow"), paragraph(card.situation));
+  panel.append(element("h2", "What did the commander do?", "step-title"));
+  const options = element("div", undefined, "option-list");
+  for (const letter of ["A", "B", "C"] as const) {
+    const option = button(card.options[letter], () => hindsightStep(letter));
+    option.prepend(element("span", letter, "option-letter"), " ");
+    options.append(option);
+  }
+  panel.append(options);
+
+  function hindsightStep(letter: Letter) {
+    const right = letter === card.answer;
+    const verdict = (right ? "Right call" : "Not what happened") + " · "
+      + (right ? commanderPoints.decision : 0) + " / " + commanderPoints.decision + " points";
+    const step = element("div", undefined, "hindsight-step");
+    step.append(
+      paragraph(verdict, "result"),
+      paragraph("Your answer · " + letter + ". " + card.options[letter]),
+      paragraph("What happened · " + card.answer + ". " + card.decision),
+      element("h2", "Was it the right call?", "step-title"),
+      paragraph(card.hindsight.question, "hindsight-question"),
+    );
+    const choices = element("div", undefined, "option-list hindsight-options");
+    for (const [answer, label] of [["yes", "Yes"], ["no", "No"]] as const) {
+      choices.append(button(label, () => onAnswer({ letter, hindsight: answer })));
+    }
+    step.append(choices);
+    panel.replaceChildren(step);
+    step.querySelector("button")?.focus();
+  }
 }
 
 export function question(card: Card, onAnswer: (guess: Guess) => void): HTMLElement {
   const panel = element("section", undefined, "panel question");
   if (card.mechanic === "cc") {
-    panel.append(paragraph(card.eyebrow, "eyebrow"), paragraph(card.situation));
-    const options = element("div", undefined, "option-list");
-    for (const letter of ["A", "B", "C"] as const) {
-      const option = button(card.options[letter], () => onAnswer(letter));
-      option.prepend(element("span", letter, "option-letter"), " ");
-      options.append(option);
-    }
-    panel.append(options);
+    commanderSteps(card, panel, onAnswer);
   } else {
     if (card.mechanic === "ch") {
       panel.append(element("h2", card.question));
@@ -171,8 +208,11 @@ export function reveal(card: Card, guess: Guess, points: number, correct: boolea
   section.append(paragraph((correct ? "Hit" : "Miss") + " · " + points + " / 100 points", "result"));
   switch (card.mechanic) {
     case "cc": {
+      const call = guess as CommanderGuess;
+      const yesNo = (value: YesNo) => value === "yes" ? "Yes" : "No";
       section.append(element("h2", card.battle_name), paragraph(card.date_label));
-      section.append(paragraph("Your answer · " + guess), paragraph("Correct answer · " + card.answer + ". " + card.decision));
+      section.append(paragraph("Your answer · " + call.letter), paragraph("What happened · " + card.answer + ". " + card.decision));
+      section.append(paragraph(card.hindsight.question + " · You said " + yesNo(call.hindsight) + " · Answer: " + yesNo(card.hindsight.answer)));
       section.append(paragraph(card.outcome), illustration(card));
       break;
     }

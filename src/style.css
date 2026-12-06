@@ -336,3 +336,23 @@ dialog::backdrop { background: rgb(17 17 17 / 60%); }
     to { clip-path: inset(0); transform: translateX(0); }
   }
 }
+
+/* An even engraved rule with a diamond thumb: no filled part that could suggest a preset value. */
+input[type="range"] { -webkit-appearance: none; appearance: none; background: transparent; }
+input[type="range"]::-webkit-slider-runnable-track { height: 3px; background: var(--ink); }
+input[type="range"]::-moz-range-track { height: 3px; background: var(--ink); }
+input[type="range"]::-moz-range-progress { background: transparent; }
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 22px; height: 22px; margin-top: -9.5px;
+  background: var(--paper); border: 2px solid var(--ink); transform: rotate(45deg);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 18px; height: 18px; border-radius: 0; background: var(--paper); border: 2px solid var(--ink); transform: rotate(45deg);
+}
+input[type="range"]:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+/* No preset answer: hide the thumb until the player touches the slider or types a number. */
+input[type="range"].untouched::-webkit-slider-thumb { opacity: 0; }
+input[type="range"].untouched::-moz-range-thumb { opacity: 0; }
+.step-title { margin-block: 1rem 0.4rem; }
+.hindsight-question { font-weight: 600; }
+.hindsight-options { grid-template-columns: 1fr 1fr; }
