@@ -26,9 +26,13 @@
       {
         "title": "Wikipedia - Battle of Hattin",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin"
+      },
+      {
+        "title": "Medievalists.net - The Battle of Hattin",
+        "url": "https://www.medievalists.net/?p=97154"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-bannockburn-1314",
@@ -51,7 +55,7 @@
     "battle_name": "Battle of Bannockburn",
     "date_label": "23-24 June 1314",
     "decision": "Robert the Bruce rode straight at him.",
-    "outcome": "At the last moment he swerved past Sir Henry de Bohun’s lance, rose in his stirrups and killed him with one blow of his axe. The English vanguard pulled back; next day the Scots, perhaps 5,000-8,000 against 20,000-25,000, won the battle.",
+    "outcome": "At the last moment he swerved past Sir Henry de Bohun’s lance, rose in his stirrups and killed him with one blow of his axe. The English vanguard pulled back; next day the much smaller Scottish army won the battle.",
     "illustration": "images/illustrations/cc-bannockburn-1314.webp",
     "sources": [
       {
@@ -61,9 +65,13 @@
       {
         "title": "Wikipedia - Battle of Bannockburn",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn"
+      },
+      {
+        "title": "Historic Environment Scotland - Three things about the Battle of Bannockburn",
+        "url": "https://blog.historicenvironment.scot/2025/06/three-things-about-the-battle-of-bannockburn/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-agincourt-1415",
@@ -92,9 +100,13 @@
       {
         "title": "Wikipedia - Battle of Agincourt",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Agincourt"
+      },
+      {
+        "title": "Britannica - Battle of Agincourt",
+        "url": "https://www.britannica.com/event/Battle-of-Agincourt"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-constantinople-1453",
@@ -127,9 +139,13 @@
       {
         "title": "Wikipedia - Fall of Constantinople",
         "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+      },
+      {
+        "title": "World History Encyclopedia - 1453: The Fall of Constantinople",
+        "url": "https://www.worldhistory.org/article/1180/the-fall-of-constantinople-in-1453/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-lepanto-1571",
@@ -158,9 +174,13 @@
       {
         "title": "Wikipedia - Battle of Lepanto",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto"
+      },
+      {
+        "title": "Britannica - Battle of Lepanto",
+        "url": "https://www.britannica.com/event/Battle-of-Lepanto"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-leuthen-1757",
@@ -189,9 +209,13 @@
       {
         "title": "Wikipedia - Battle of Leuthen",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Leuthen"
+      },
+      {
+        "title": "Warfare History Network - The Battle of Leuthen",
+        "url": "https://warfarehistorynetwork.com/article/the-battle-of-leuthen-covered-in-glory/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-trafalgar-1805",
@@ -226,7 +250,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-austerlitz-1805",
@@ -255,9 +279,13 @@
       {
         "title": "Wikipedia - Battle of Austerlitz",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+      },
+      {
+        "title": "Britannica - Battle of Austerlitz",
+        "url": "https://www.britannica.com/event/Battle-of-Austerlitz"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-montgisard-1177",
@@ -286,9 +314,13 @@
       {
         "title": "Wikipedia - Battle of Montgisard",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      },
+      {
+        "title": "Warhistory.org - Montgisard",
+        "url": "https://warhistory.org/2020/04/07/montgisard/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-arsuf-1191",
@@ -323,7 +355,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Arsuf"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-mohi-1241",
@@ -336,7 +368,7 @@
     "options": {
       "A": "Keep storming the bridge with fresh troops until the defenders tire.",
       "B": "Pull back and wait for the king to cross to you.",
-      "C": "Smash the bridge guard with stone-throwers; cross downstream too."
+      "C": "Smash the bridge guard with stone-throwers; cross elsewhere too."
     },
     "answer": "C",
     "hindsight": {
@@ -345,8 +377,8 @@
     },
     "battle_name": "Battle of Mohi",
     "date_label": "11 April 1241",
-    "decision": "Batu forced the bridge with catapults while Subutai crossed the Sajó further downstream.",
-    "outcome": "Outflanked, the Hungarians fell back into their wagon camp, which the Mongols bombarded. Those who broke out toward Pest were hunted down by horse archers, and the royal army was destroyed.",
+    "decision": "Batu forced the bridge with catapults while Subutai crossed the Sajó at another point.",
+    "outcome": "Outflanked, the Hungarians fell back into their wagon camp, which the Mongols bombarded. Those who broke out toward Pest were hunted down by horse archers, and the royal army was shattered.",
     "illustration": "images/illustrations/cc-mohi-1241.webp",
     "sources": [
       {
@@ -358,7 +390,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Mohi"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-stirling-bridge-1297",
@@ -393,7 +425,7 @@
         "url": "https://portal.historicenvironment.scot/designation/BTL28"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-crecy-1346",
@@ -405,7 +437,7 @@
     "situation": "You have marched through enemy country for weeks with a smaller army. The enemy king's much larger host, full of mounted knights, is close behind. You have reached a gentle hillside near a village with woods on one side. Your archers are many; your knights are fewer than his.",
     "options": {
       "A": "Charge his knights with your own while they are still arriving.",
-      "B": "Hold the slope, dismount your knights and put archers on the flanks.",
+      "B": "Hold the slope and fight on foot, knights and archers together.",
       "C": "Keep marching north by night and avoid battle."
     },
     "answer": "B",
@@ -415,7 +447,7 @@
     },
     "battle_name": "Battle of Crécy",
     "date_label": "26 August 1346",
-    "decision": "Edward III made a stand on the hillside with men-at-arms on foot and archers on the wings.",
+    "decision": "Edward III made a stand on the hillside his men-at-arms fighting on foot alongside the archers.",
     "outcome": "The French attacked uphill in waves. Arrow fire broke up charge after charge; the few that reached the line were beaten off on foot, and the French army was defeated with heavy losses among its nobles.",
     "illustration": "images/illustrations/cc-crecy-1346.webp",
     "sources": [
@@ -426,9 +458,13 @@
       {
         "title": "Britannica - Battle of Crécy",
         "url": "https://www.britannica.com/event/Battle-of-Crecy"
+      },
+      {
+        "title": "British Battles - Battle of Crécy",
+        "url": "https://britishbattles.com/battle-of-crecy"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-grunwald-1410",
@@ -467,7 +503,7 @@
         "url": "https://www.uni.lodz.pl/en/news/details/grunwald-without-legends-facts-and-myths-about-the-battle-everyone-knows"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-castillon-1453",
@@ -500,9 +536,13 @@
       {
         "title": "Britannica - Battle of Castillon",
         "url": "https://www.britannica.com/event/Battle-of-Castillon"
+      },
+      {
+        "title": "Longbow Archers - Castillon",
+        "url": "https://www.longbow-archers.com/historycastillon.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-pavia-1525",
@@ -537,7 +577,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Pavia"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-mohacs-1526",
@@ -570,9 +610,13 @@
       {
         "title": "Wikipedia - Louis II of Hungary",
         "url": "https://en.wikipedia.org/wiki/Louis_II_of_Hungary"
+      },
+      {
+        "title": "The Past - The Battle of Mohács, 29 August 1526",
+        "url": "https://the-past.com/military-history/130/feature/the-end-of-everything-the-battle-of-mohacs-29-august-1526/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-gravelines-1588",
@@ -607,7 +651,7 @@
         "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-naseby-1645",
@@ -642,7 +686,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Naseby"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-vienna-1683",
@@ -677,7 +721,7 @@
         "url": "https://www.britannica.com/event/Siege-of-Vienna-1683"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-blenheim-1704",
@@ -712,7 +756,7 @@
         "url": "https://www.nam.ac.uk/explore/battle-blenheim"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-poltava-1709",
@@ -745,9 +789,13 @@
       {
         "title": "Britannica - Battle of Poltava",
         "url": "https://www.britannica.com/event/Battle-of-Poltava"
+      },
+      {
+        "title": "Weapons and Warfare - Poltava",
+        "url": "https://weaponsandwarfare.com/?p=3853"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-quebec-1759",
@@ -782,7 +830,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-moscow-1812",
@@ -815,9 +863,13 @@
       {
         "title": "Wikipedia - French occupation of Moscow",
         "url": "https://en.wikipedia.org/wiki/French_occupation_of_Moscow"
+      },
+      {
+        "title": "History.com - Napoleon enters Moscow",
+        "url": "https://www.history.com/this-day-in-history/september-14/napoleon-enters-moscow"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-wavre-1815",
@@ -850,9 +902,13 @@
       {
         "title": "Wikipedia - Emmanuel de Grouchy, marquis de Grouchy",
         "url": "https://en.wikipedia.org/wiki/Emmanuel_de_Grouchy,_marquis_de_Grouchy"
+      },
+      {
+        "title": "War History Online - The Battle of Wavre",
+        "url": "https://www.warhistoryonline.com/napoleon/battle-wavre-ten-miles.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-balaclava-1854",
@@ -887,7 +943,7 @@
         "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-gettysburg-1863",
@@ -910,7 +966,7 @@
     "battle_name": "Pickett's Charge, Gettysburg",
     "date_label": "3 July 1863",
     "decision": "Lee ordered a massed frontal assault on the Union centre.",
-    "outcome": "Long lines of infantry crossed open fields under artillery and rifle fire. A few broke in at a stone wall but could not hold it, and more than half became casualties. Lee retreated after the battle.",
+    "outcome": "Long lines of infantry crossed open fields under artillery and rifle fire. A few broke in at a stone wall but could not hold it, and about half became casualties. Lee retreated after the battle.",
     "illustration": "images/illustrations/cc-gettysburg-1863.webp",
     "sources": [
       {
@@ -922,7 +978,7 @@
         "url": "https://en.wikipedia.org/wiki/Pickett's_Charge"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-little-bighorn-1876",
@@ -944,7 +1000,7 @@
     },
     "battle_name": "Battle of the Little Bighorn",
     "date_label": "25-26 June 1876",
-    "decision": "Custer split the 7th Cavalry into three battalions and attacked at once.",
+    "decision": "Custer split the 7th Cavalry into separate detachments and attacked without waiting.",
     "outcome": "Reno's attack was driven back across the river and Benteen joined him on the bluffs. Custer's own five companies were wiped out.",
     "illustration": "images/illustrations/cc-little-bighorn-1876.webp",
     "sources": [
@@ -957,7 +1013,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-las-navas-de-tolosa-1212",
@@ -992,7 +1048,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Las-Navas-de-Tolosa"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-courtrai-1302",
@@ -1025,9 +1081,13 @@
       {
         "title": "Britannica - Battle of the Golden Spurs",
         "url": "https://www.britannica.com/event/Battle-of-the-Golden-Spurs"
+      },
+      {
+        "title": "History of War - Battle of Courtrai",
+        "url": "https://www.historyofwar.org/articles/battles_courtrai.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-nicopolis-1396",
@@ -1062,7 +1122,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-bosworth-1485",
@@ -1097,7 +1157,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-otumba-1520",
@@ -1106,7 +1166,7 @@
     "century": 16,
     "difficulty": 3,
     "eyebrow": "Valley of Mexico · July · 16th century",
-    "situation": "A week ago your army barely escaped from the capital. Now a few hundred tired soldiers, your few remaining horsemen and your allies are surrounded on an open plain by a vast army. In the distance you can see its commander, with a tall standard on his back. In this land, when the commander falls, the battle ends.",
+    "situation": "A week ago your army barely escaped from the capital. Now a few hundred tired soldiers, your few remaining horsemen and your allies are surrounded on an open plain by a vast army. In the distance you can see its commander, marked by a tall feathered standard. In this land, when the commander falls, the battle ends.",
     "options": {
       "A": "Ride with your horsemen straight at the commander.",
       "B": "Form a tight square and fight your way slowly to the hills.",
@@ -1130,9 +1190,13 @@
       {
         "title": "Wikipedia - La Noche Triste",
         "url": "https://en.wikipedia.org/wiki/La_Noche_Triste"
+      },
+      {
+        "title": "Warfare History Network - The Battle of Otumba",
+        "url": "https://warfarehistorynetwork.com/article/when-the-gods-die-the-battle-of-otumba/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-panipat-1526",
@@ -1141,7 +1205,7 @@
     "century": 16,
     "difficulty": 2,
     "eyebrow": "North India · April · 16th century",
-    "situation": "You have about twelve thousand men, horse archers and a few cannon. The sultan facing you has many times more men and great numbers of war elephants. You are camped on a flat plain beside a town. Your gunners need time to reload, and elephants can trample any line.",
+    "situation": "You have a small army of horse archers, matchlockmen and a few cannon. The sultan facing you has many times more men and great numbers of war elephants. You are camped on a flat plain beside a town. Your gunners need time to reload, and elephants can trample any line.",
     "options": {
       "A": "Charge first, before the elephants and their men are ready.",
       "B": "Chain carts into a wall for your guns; horse archers on the flanks.",
@@ -1167,7 +1231,7 @@
         "url": "https://www.britannica.com/topic/Battles-of-Panipat"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-nagashino-1575",
@@ -1180,7 +1244,7 @@
     "options": {
       "A": "Meet their cavalry with your own on the open plain.",
       "B": "Stay up on the hills and wait for them to give up the siege.",
-      "C": "Build a fence behind the stream and mass the gunners behind it."
+      "C": "Build a long fence of stakes and mass the gunners behind it."
     },
     "answer": "C",
     "hindsight": {
@@ -1189,8 +1253,8 @@
     },
     "battle_name": "Battle of Nagashino",
     "date_label": "28 June 1575",
-    "decision": "Oda Nobunaga built a palisade behind the stream and placed his gunners behind it in ranks.",
-    "outcome": "The Takeda cavalry charged, was slowed by the stream and met by volley fire at the fence. The fighting lasted into the afternoon before the Takeda broke, and Oda's rise to unify Japan looked certain.",
+    "decision": "Oda Nobunaga built a long fence of stakes facing the plain and placed his gunners behind it in ranks.",
+    "outcome": "The Takeda cavalry charged, and was met by volley fire at the fence. The fighting lasted into the afternoon before the Takeda broke, and Oda's rise to unify Japan looked certain.",
     "illustration": null,
     "sources": [
       {
@@ -1202,7 +1266,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-rocroi-1643",
@@ -1237,7 +1301,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Rocroi"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-zenta-1697",
@@ -1270,9 +1334,13 @@
       {
         "title": "Britannica - Battle of Zenta",
         "url": "https://www.britannica.com/event/Battle-of-Zenta"
+      },
+      {
+        "title": "Austria-Forum - Zenta",
+        "url": "https://austria-forum.org/af/AEIOU/Zenta/Zenta_english"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-culloden-1746",
@@ -1305,9 +1373,13 @@
       {
         "title": "Wikipedia - Battle of Culloden",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden"
+      },
+      {
+        "title": "National Trust for Scotland - Culloden: the battle",
+        "url": "https://www.nts.org.uk/Culloden/PPF/TheBattle/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-rossbach-1757",
@@ -1340,9 +1412,13 @@
       {
         "title": "British Battles - Battle of Rossbach",
         "url": "https://britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-rossbach"
+      },
+      {
+        "title": "Warhistory.org - Rossbach",
+        "url": "https://warhistory.org/2019/02/07/rossbach/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-nile-1798",
@@ -1377,7 +1453,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-copenhagen-1801",
@@ -1400,7 +1476,7 @@
     "battle_name": "Battle of Copenhagen",
     "date_label": "2 April 1801",
     "decision": "Nelson kept his signal for close action flying and ignored Parker's order.",
-    "outcome": "His captains followed him, and by mid-afternoon the Danish line was nearly beaten; a truce followed. The famous story says he put the telescope to his blind eye and did not see the signal.",
+    "outcome": "His captains followed him, and by mid-afternoon the Danish line was nearly beaten; a truce followed. A famous story, probably a legend, says he put the telescope to his blind eye and did not see the signal.",
     "illustration": null,
     "sources": [
       {
@@ -1412,7 +1488,7 @@
         "url": "https://en.wikipedia.org/wiki/Turning_a_blind_eye"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-borodino-1812",
@@ -1445,9 +1521,13 @@
       {
         "title": "Wikipedia - Battle of Borodino",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino"
+      },
+      {
+        "title": "Britannica - Battle of Borodino (print)",
+        "url": "https://www.britannica.com/print/article/74349"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-chancellorsville-1863",
@@ -1482,7 +1562,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Chancellorsville"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "cc-rorkes-drift-1879",
@@ -1517,6 +1597,6 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Rorke's_Drift"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   }
 ]

@@ -41,7 +41,15 @@ try {
         audited.add(name);
       }
       if (audited.size === 3) break;
-      await page.click(".option-list button:first-child, .guess-form button[type='submit'], .guess-form button:not([type])");
+      if (await page.$(".guess-form")) {
+        // No preset answer: type one so Submit is enabled.
+        await page.type(".guess-form input[type='number']", name.includes("Century") ? "1500" : "1000");
+        await page.click(".guess-form button.primary");
+      } else {
+        await page.click(".option-list button:first-child");
+        await page.waitForSelector(".hindsight-options button");
+        await page.click(".hindsight-options button:first-child");
+      }
       await page.waitForSelector(".reveal");
       if (round < 10) await page.click("main > button.primary");
     }

@@ -15,7 +15,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-trafalgar-allied-ships",
@@ -33,7 +33,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-constantinople-ships-overland",
@@ -43,16 +43,20 @@
     "difficulty": 2,
     "question": "In 1453 the Ottomans dragged ships over a hill into the Golden Horn. Roughly how many ships?",
     "unit": "ships",
-    "low": 70,
+    "low": 67,
     "high": 80,
-    "context": "Accounts differ, so any answer from 70 to 80 counts as exact.",
+    "context": "Accounts differ, so any answer from 67 to 80 counts as exact.",
     "sources": [
       {
         "title": "Charles Stanton, Medieval Maritime Warfare (2015)",
         "url": null
+      },
+      {
+        "title": "World History Encyclopedia - 1453: The Fall of Constantinople",
+        "url": "https://www.worldhistory.org/article/1180/the-fall-of-constantinople-in-1453/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-lepanto-escaped-galleys",
@@ -71,7 +75,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-montgisard-king-age",
@@ -87,9 +91,13 @@
       {
         "title": "Wikipedia - Battle of Montgisard",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      },
+      {
+        "title": "Warhistory.org - Montgisard",
+        "url": "https://warhistory.org/2020/04/07/montgisard/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-montgisard-knights",
@@ -105,9 +113,13 @@
       {
         "title": "Wikipedia - Battle of Montgisard",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      },
+      {
+        "title": "Medievalists.net - Montgisard",
+        "url": "https://www.medievalists.net/?p=107404"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-stirling-bridge-ford",
@@ -115,18 +127,21 @@
     "battle_id": "stirling-bridge-1297",
     "century": 13,
     "difficulty": 3,
-    "question": "A knight offered to lead the English over a ford upstream instead. How many horsemen could cross there at once?",
-    "unit": "horsemen",
-    "low": 60,
-    "high": 100,
-    "context": "Accounts differ, so any answer from 60 to 100 counts as exact. The offer was refused.",
+    "question": "A knight offered to lead the English over a ford upstream instead. How many men abreast could cross there?",
+    "unit": "men abreast",
+    "context": "The war council turned the offer down as too risky.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Stirling Bridge",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+      },
+      {
+        "title": "Historic Environment Scotland - Battle of Stirling Bridge",
+        "url": "https://portal.historicenvironment.scot/designation/BTL28"
       }
     ],
-    "status": "draft"
+    "status": "checked",
+    "value": 60
   },
   {
     "id": "ch-crecy-black-prince-age",
@@ -148,7 +163,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-castillon-talbot-age",
@@ -158,9 +173,9 @@
     "difficulty": 2,
     "question": "Roughly how old was John Talbot when he died at Castillon?",
     "unit": "years",
-    "low": 65,
-    "high": 66,
-    "context": "Born around 1387, so any answer from 65 to 66 counts as exact.",
+    "low": 63,
+    "high": 69,
+    "context": "His birth year is uncertain, around 1384-1390, so any answer from 63 to 69 counts as exact.",
     "sources": [
       {
         "title": "Warfare History Network - Castillon",
@@ -189,7 +204,7 @@
         "url": "https://www.longbow-archers.com/historycastillon.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-mohacs-king-age",
@@ -226,7 +241,7 @@
         "url": "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-naseby-new-model",
@@ -236,15 +251,20 @@
     "difficulty": 2,
     "question": "How many men did the New Model Army bring to Naseby?",
     "unit": "men",
-    "value": 14000,
-    "context": "The king had only about half as many.",
+    "context": "Estimates differ, so any answer from 12,000 to 14,000 counts as exact. The king had far fewer.",
     "sources": [
       {
         "title": "Newcastle University - The Battle of Naseby",
         "url": "https://britishcivilwars.ncl.ac.uk/weapons-warfare/battles-sieges/the-battle-of-naseby/"
+      },
+      {
+        "title": "National Army Museum - Battle of Naseby",
+        "url": "https://www.nam.ac.uk/explore/battle-naseby"
       }
     ],
-    "status": "draft"
+    "status": "checked",
+    "low": 12000,
+    "high": 14000
   },
   {
     "id": "ch-vienna-siege-days",
@@ -267,7 +287,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-vienna-cavalry-charge",
@@ -303,7 +323,7 @@
         "url": "https://www.nam.ac.uk/explore/battle-blenheim"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-poltava-swedes",
@@ -344,7 +364,7 @@
         "url": "https://www.thecanadianencyclopedia.ca/en/article/battle-of-the-plains-of-abraham"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-quebec-minutes",
@@ -362,7 +382,7 @@
         "url": "https://www.battlefields.org/learn/articles/conquering-continent-battle-quebec"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-moscow-occupation-days",
@@ -372,15 +392,16 @@
     "difficulty": 2,
     "question": "How many days did Napoleon's army occupy Moscow?",
     "unit": "days",
-    "value": 36,
-    "context": "From 14 September to 19 October 1812.",
+    "context": "From 14 September to 19 October 1812: 35 or 36 days, depending on how you count.",
     "sources": [
       {
         "title": "Wikipedia - French occupation of Moscow",
         "url": "https://en.wikipedia.org/wiki/French_occupation_of_Moscow"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "low": 35,
+    "high": 36
   },
   {
     "id": "ch-grouchy-men",
@@ -397,9 +418,13 @@
       {
         "title": "Wikipedia - Battle of Wavre",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Wavre"
+      },
+      {
+        "title": "War History Online - The Battle of Wavre",
+        "url": "https://www.warhistoryonline.com/napoleon/battle-wavre-ten-miles.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-grouchy-distance",
@@ -435,7 +460,7 @@
         "url": "https://www.pressreader.com/uk/bbc-history-magazine/20161201/281573765298569"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-light-brigade-men",
@@ -458,7 +483,7 @@
         "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-picketts-charge-men",
@@ -476,7 +501,7 @@
         "url": "https://www.battlefields.org/learn/articles/picketts-charge"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-little-bighorn-dead",
@@ -494,7 +519,7 @@
         "url": "https://home.nps.gov/libi/learn/a-chronology-of-the-battle-of-the-little-bighorn.htm"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-courtrai-spurs",
@@ -531,7 +556,7 @@
         "url": "https://www.historyhit.com/the-significance-of-the-battle-of-bosworth/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-bosworth-plantagenet-years",
@@ -549,7 +574,7 @@
         "url": "https://www.historyhit.com/the-significance-of-the-battle-of-bosworth/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-otumba-horsemen",
@@ -567,7 +592,7 @@
         "url": "https://warfarehistorynetwork.com/article/when-the-gods-die-the-battle-of-otumba/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-panipat-carts",
@@ -583,9 +608,13 @@
       {
         "title": "Wikipedia - First Battle of Panipat",
         "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      },
+      {
+        "title": "Britannica - Battles of Panipat",
+        "url": "https://www.britannica.com/topic/Battles-of-Panipat"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-panipat-elephants",
@@ -601,9 +630,13 @@
       {
         "title": "Wikipedia - First Battle of Panipat",
         "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      },
+      {
+        "title": "Britannica - Battles of Panipat",
+        "url": "https://www.britannica.com/topic/Battles-of-Panipat"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-nagashino-gunners",
@@ -621,7 +654,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Nagashino"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rocroi-enghien-age",
@@ -633,24 +666,6 @@
     "unit": "years",
     "value": 21,
     "context": "He later became known as the Great Condé.",
-    "sources": [
-      {
-        "title": "Wikipedia - Battle of Rocroi",
-        "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi"
-      }
-    ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-rocroi-tercio-years",
-    "mechanic": "ch",
-    "battle_id": "rocroi-1643",
-    "century": 17,
-    "difficulty": 3,
-    "question": "For roughly how many years had the Spanish tercios dominated European battlefields before Rocroi?",
-    "unit": "years",
-    "value": 120,
-    "context": "Rocroi is often called the graveyard of their legend.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Rocroi",
@@ -675,7 +690,7 @@
         "url": "https://austria-forum.org/af/AEIOU/Zenta/Zenta_english"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-culloden-dead",
@@ -693,7 +708,7 @@
         "url": "https://www.nts.org.uk/Culloden/PPF/TheBattle/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rossbach-minutes",
@@ -709,9 +724,13 @@
       {
         "title": "Wikipedia - Battle of Rossbach",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      },
+      {
+        "title": "Warhistory.org - Rossbach",
+        "url": "https://warhistory.org/2019/02/07/rossbach/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rossbach-prussian-dead",
@@ -727,9 +746,13 @@
       {
         "title": "Wikipedia - Battle of Rossbach",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      },
+      {
+        "title": "Warfare History Network - The Battle of Leuthen",
+        "url": "https://warfarehistorynetwork.com/article/the-battle-of-leuthen-covered-in-glory/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-nile-french-ships",
@@ -747,7 +770,7 @@
         "url": "https://www.britannica.com/event/Battle-of-the-Nile"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-nile-orient-guns",
@@ -763,9 +786,13 @@
       {
         "title": "Wikipedia - Mediterranean campaign of 1798",
         "url": "https://en.wikipedia.org/wiki/Mediterranean_campaign_of_1798"
+      },
+      {
+        "title": "Britannica - Battle of the Nile",
+        "url": "https://www.britannica.com/event/Battle-of-the-Nile"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-borodino-guard",
@@ -781,9 +808,13 @@
       {
         "title": "Britannica - Battle of Borodino",
         "url": "https://www.britannica.com/event/Battle-of-Borodino"
+      },
+      {
+        "title": "Britannica - Battle of Borodino (print)",
+        "url": "https://www.britannica.com/print/article/74349"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-chancellorsville-jackson-men",
@@ -801,7 +832,7 @@
         "url": "https://www.history.com/articles/battle-of-chancellorsville"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-chancellorsville-hooker-army",
@@ -812,8 +843,8 @@
     "question": "Lee had about 60,000 men at Chancellorsville. Roughly how many did Hooker have?",
     "unit": "men",
     "low": 115000,
-    "high": 130000,
-    "context": "Accounts differ, so any answer from 115,000 to 130,000 counts as exact.",
+    "high": 134000,
+    "context": "Accounts differ, so any answer from 115,000 to 134,000 counts as exact.",
     "sources": [
       {
         "title": "Britannica - Battle of Chancellorsville",
@@ -824,7 +855,7 @@
         "url": "https://www.history.com/articles/battle-of-chancellorsville"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rorkes-drift-vcs",
@@ -842,7 +873,7 @@
         "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rorkes-drift-zulus",
@@ -861,6 +892,6 @@
         "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   }
 ]
