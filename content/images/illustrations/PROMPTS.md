@@ -71,3 +71,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Grunwald, 1410. Two mounted heralds at the edge of a forest present two bare swords, one in each herald's hand, to a mounted king. Frame the three anonymous medieval figures in profile or from behind. Beyond them, a great army waits in an open field under harsh summer light, its distant ranks fading into heat haze.
 ```
+
+## cc-castillon-1453
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+
+Castillon, 1453. A fortified field camp stands beyond a foreground ditch, with a long row of low wheeled cannon firing amid thick smoke. Small anonymous soldiers advance over rough ground outside the camp, seen from a distant oblique viewpoint. Let the white gun smoke billow across the middle distance and reveal the earthen ramparts and palisade in gaps.
+```
