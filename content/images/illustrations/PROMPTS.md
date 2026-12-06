@@ -93,3 +93,13 @@ Use the two supplied Battluria engravings as references for the density and scal
 
 Mohi, 1241. Two wooden medieval siege engines on a grassy riverbank hurl stones toward a narrow stone bridge. Show the upright timber frames on the near bank at left, the narrow arched masonry bridge spanning the river at center, and a clearly circular ring of wagons on the open plain on the far bank. Use a gently elevated, wide oblique view so all three elements are legible. A few stones arc over the water, with haze farther across the plain.
 ```
+
+## cc-stirling-bridge-1297
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Stirling Bridge, 1297. A narrow medieval wooden bridge on timber pilings crosses a broad, looping river. The bridge is only wide enough for horsemen to cross two abreast, with no third file. Anonymous spearmen wait together on a grassy hill beyond the bridge; a small stone castle sits on a high rocky crag in the distance. Use a wide, slightly elevated view along the looping river, keeping the timber construction and the two ranks of mounted men readable. Overcast light and etched reflections in the water.
+```
