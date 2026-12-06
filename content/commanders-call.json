@@ -710,7 +710,7 @@
     "date_label": "13 September 1812",
     "decision": "At the council of Fili, Kutuzov ordered the army to leave Moscow.",
     "outcome": "Napoleon entered the next day. Fire wrecked the city, the tsar would not make peace, and after 36 days the French marched out. The retreat that followed ruined the Grande Armée.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-moscow-1812.webp",
     "sources": [
       {
         "title": "Wikipedia - Council at Fili",
@@ -741,7 +741,7 @@
     "date_label": "18 June 1815",
     "decision": "Grouchy kept to his orders and pressed on toward Wavre.",
     "outcome": "He beat the Prussian rearguard at Wavre, but the main Prussian army had already marched to Waterloo and joined Wellington. Napoleon lost the battle that evening.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-wavre-1815.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of Wavre",
@@ -772,7 +772,7 @@
     "date_label": "25 October 1854",
     "decision": "Lord Lucan passed the order on, and Lord Cardigan led the Light Brigade down the valley.",
     "outcome": "Raglan had meant guns on the heights. The brigade rode into fire from three sides, reached the battery and was driven back. About 260 of its 673 men were killed, wounded or captured.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-balaclava-1854.webp",
     "sources": [
       {
         "title": "National Army Museum - Battle of Balaklava",
@@ -803,7 +803,7 @@
     "date_label": "3 July 1863",
     "decision": "Lee ordered a massed frontal assault on the Union centre.",
     "outcome": "About 12,500 men crossed open fields under artillery and rifle fire. A few broke in at a stone wall but could not hold it, and more than half became casualties. Lee retreated after the battle.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-gettysburg-1863.webp",
     "sources": [
       {
         "title": "American Battlefield Trust - Pickett's Charge",
@@ -834,7 +834,7 @@
     "date_label": "25-26 June 1876",
     "decision": "Custer split the 7th Cavalry into three battalions and attacked at once.",
     "outcome": "Reno's attack was driven back across the river and Benteen joined him on the bluffs. Custer's own five companies were wiped out. In all, 268 soldiers, scouts and civilians died.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-little-bighorn-1876.webp",
     "sources": [
       {
         "title": "National Park Service - Little Bighorn",

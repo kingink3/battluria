@@ -65,6 +65,7 @@ Austerlitz, 1805. Early nineteenth-century infantry columns climb a misty platea
 ```
 
 ## cc-montgisard-1177
+## cc-moscow-1812
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -75,6 +76,12 @@ Montgisard, 1177. Armoured knights charge down a low hill into a scattered army 
 ```
 
 ## cc-arsuf-1191
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes and a long fortress wall stand out in silhouette against pale flame and rolling smoke. Let the smoke drift out over the river and render broken firelight reflections with sparse etched lines. Keep the city and the river legible at card size.
+```
+
+## cc-wavre-1815
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -85,6 +92,12 @@ Arsuf, 1191. A long medieval army column marches beside the sea. Show the shorel
 ```
 
 ## cc-mohi-1241
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Wavre, 1815. Mounted officers on a muddy road have halted and turn in their saddles toward distant smoke on the horizon. A marching column follows behind them, receding through wheel ruts, puddles and low trees. Use a wide view from behind and slightly to the side, with small anonymous faces and the pale plume clearly separated from the sky.
+```
+
+## cc-balaclava-1854
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -95,6 +108,12 @@ Mohi, 1241. Two wooden medieval siege engines on a grassy riverbank hurl stones 
 ```
 
 ## cc-stirling-bridge-1297
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Balaclava, 1854. In a panoramic historical battle scene, light cavalry charge down a long open valley between hills. Puffs of cannon smoke mark the two slopes and the distant far end. Show the riders from behind and to one side, with the hollow of the valley and long, overlapping ranks giving the image depth.
+```
+
+## cc-gettysburg-1863
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -105,6 +124,12 @@ Stirling Bridge, 1297. A narrow medieval wooden bridge on timber pilings crosses
 ```
 
 ## cc-crecy-1346
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Gettysburg, 1863. Long lines of nineteenth-century infantry advance across open fields toward a low stone wall on a ridge. Cannon smoke drifts across the slope. Use a broad landscape composition from behind the advancing ranks, with split-rail fencing and trampled grass low in the foreground, and the wall readable through gaps in the haze.
+```
+
+## cc-little-bighorn-1876
 
 ```text
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
@@ -150,4 +175,7 @@ Mohács, 1526. Compose a wide elevated panorama in broadside view. A broad marsh
 Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
 
 Gravelines, 1588. At night, several small burning fireships drift across dark water toward a crowded fleet of tall late-16th-century sailing ships at anchor. Set the pale fires and their broken reflections low in the foreground, with anchored galleons, towering rigging, and furled sails filling the right and middle distance. Show fire only as bare paper and fine black lines against a heavily cross-hatched night sky, with the thin illumination catching the edges of nearby hulls. Use a broad view from just above the waterline, with the vessels and dark sea as the subjects.
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Little Bighorn, 1876. A few cavalrymen stand by their horses on a grassy hill above a winding river valley. A large camp of tipis spreads along the low ground below. Bands of drifting dust and smoke make the scene tense while the river bend, hill and camp stay distinct. Use a broad elevated view and small anonymous figures.
 ```
