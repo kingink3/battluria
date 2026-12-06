@@ -93,3 +93,13 @@ Blenheim, 1704. A long column of soldiers marches through a winding river valley
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-poltava-1709
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Poltava, 1709. A line of low earthen redoubts stands on a broad plain, with infantry columns pushing between them under fire and a fortified camp behind. In a wide elevated view, use separate patches of pale gun smoke to show the depth of the scene while keeping the earthen shapes, infantry formations and distant camp legible. Focus on terrain and anonymous groups.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
