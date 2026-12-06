@@ -846,5 +846,501 @@
       }
     ],
     "status": "draft"
+  },
+  {
+    "id": "cc-las-navas-de-tolosa-1212",
+    "mechanic": "cc",
+    "battle_id": "las-navas-de-tolosa-1212",
+    "century": 13,
+    "difficulty": 3,
+    "eyebrow": "Iberia · July · 13th century",
+    "situation": "Three Christian kings lead a joint army south. The caliph's huge army waits beyond a mountain range, and the one road through the pass is held by his troops. Supplies are running low. A local shepherd says he knows another way over the mountains that the enemy does not watch.",
+    "options": {
+      "A": "Force the guarded pass before the food runs out.",
+      "B": "Turn back and try again next year with a bigger army.",
+      "C": "Follow the shepherd over the mountains by the hidden track."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Las Navas de Tolosa",
+    "date_label": "16 July 1212",
+    "decision": "Alfonso VIII and his allies took the hidden route over the Sierra Morena.",
+    "outcome": "The army came down onto the plain beside the caliph's camp. Days later the Christian kings attacked and broke the Almohad army, a turning point of the Reconquista.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Las Navas de Tolosa",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa"
+      },
+      {
+        "title": "Britannica - Battle of Las Navas de Tolosa",
+        "url": "https://www.britannica.com/event/Battle-of-Las-Navas-de-Tolosa"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-courtrai-1302",
+    "mechanic": "cc",
+    "battle_id": "courtrai-1302",
+    "century": 14,
+    "difficulty": 2,
+    "eyebrow": "Flanders · July · 14th century",
+    "situation": "You lead the king's army of knights against rebel townsmen: weavers, butchers, militia on foot. They stand on soft ground behind streams and freshly dug ditches. Your crossbowmen are doing well, but an older lord warns you not to underestimate them. A hundred horses, you think, are worth a thousand men.",
+    "options": {
+      "A": "Send the knights across the streams to finish them at once.",
+      "B": "Keep shooting with the crossbows and wait for them to break.",
+      "C": "March around the marsh and attack from firmer ground."
+    },
+    "answer": "A",
+    "battle_name": "Battle of the Golden Spurs (Courtrai)",
+    "date_label": "11 July 1302",
+    "decision": "Robert of Artois pulled back his foot soldiers and sent the knights charging across the ditches.",
+    "outcome": "The horses floundered in the streams and soft ground. The Flemish militia closed in and pulled the knights down; Robert of Artois and hundreds of nobles died. The townsmen hung the knights' golden spurs in a church.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of the Golden Spurs",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Golden_Spurs"
+      },
+      {
+        "title": "Britannica - Battle of the Golden Spurs",
+        "url": "https://www.britannica.com/event/Battle-of-the-Golden-Spurs"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-nicopolis-1396",
+    "mechanic": "cc",
+    "battle_id": "nicopolis-1396",
+    "century": 14,
+    "difficulty": 2,
+    "eyebrow": "Danube · September · 14th century",
+    "situation": "A crusade of French and Burgundian knights has joined the Hungarian king against the sultan. The sultan's army has arrived faster than anyone expected. The king, who knows these enemies, wants his light troops to go first and the heavy knights to strike second. The French lords call that an insult: the first charge is theirs by right.",
+    "options": {
+      "A": "Let the Hungarian light troops open, as the king asks.",
+      "B": "Give the French knights the first charge.",
+      "C": "Stay in the siege lines and let the sultan attack."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Nicopolis",
+    "date_label": "25 September 1396",
+    "decision": "The French knights insisted on leading the attack, and the king gave way.",
+    "outcome": "The knights charged ahead of the main army into Ottoman infantry behind sharpened stakes, then were hit by the sultan's reserve cavalry. Most were killed or captured, and the crusade was destroyed.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Britannica - Battle of Nicopolis",
+        "url": "https://www.britannica.com/event/Battle-of-Nicopolis"
+      },
+      {
+        "title": "Wikipedia - Battle of Nicopolis",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-bosworth-1485",
+    "mechanic": "cc",
+    "battle_id": "bosworth-1485",
+    "century": 15,
+    "difficulty": 2,
+    "eyebrow": "England · August · 15th century",
+    "situation": "You are the king, on a hill with the larger army. The rebel claimant's smaller force is fighting below. A powerful family with thousands of men watches from the side and has not chosen a side. Then you see the claimant himself, close by and lightly guarded.",
+    "options": {
+      "A": "Hold the hill and wait to see where the watching family goes.",
+      "B": "Pull back and gather loyal lords for another day.",
+      "C": "Charge with your household knights and kill the claimant."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Bosworth Field",
+    "date_label": "22 August 1485",
+    "decision": "Richard III led his household cavalry in a charge straight at Henry Tudor.",
+    "outcome": "Richard cut down Henry's standard-bearer and got close. Then Sir William Stanley's men attacked his flank, cut him off and killed him. He was the last English king to die in battle.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "World History Encyclopedia - Battle of Bosworth",
+        "url": "https://www.worldhistory.org/Battle_of_Bosworth/"
+      },
+      {
+        "title": "Wikipedia - Battle of Bosworth Field",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-otumba-1520",
+    "mechanic": "cc",
+    "battle_id": "otumba-1520",
+    "century": 16,
+    "difficulty": 3,
+    "eyebrow": "Valley of Mexico · July · 16th century",
+    "situation": "A week ago your army barely escaped from the capital. Now a few hundred tired soldiers, about twenty horsemen and your allies are surrounded on an open plain by a vast army. In the distance you can see its commander, with a tall standard on his back. In this land, when the commander falls, the battle ends.",
+    "options": {
+      "A": "Ride with your horsemen straight for the commander and his standard.",
+      "B": "Form a tight square and fight your way slowly to the hills.",
+      "C": "Send envoys to ask for safe passage."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Otumba",
+    "date_label": "7 July 1520",
+    "decision": "Hernán Cortés and a few riders charged at the Aztec commander and his standard.",
+    "outcome": "The commander was killed and his standard taken. Without it the Aztec army lost its direction and scattered, and Cortés reached his allies in Tlaxcala to rebuild his army.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Otumba",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Otumba"
+      },
+      {
+        "title": "Wikipedia - La Noche Triste",
+        "url": "https://en.wikipedia.org/wiki/La_Noche_Triste"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-panipat-1526",
+    "mechanic": "cc",
+    "battle_id": "panipat-1526",
+    "century": 16,
+    "difficulty": 2,
+    "eyebrow": "North India · April · 16th century",
+    "situation": "You have about twelve thousand men, horse archers and a few cannon. The sultan facing you has many times more men and a thousand war elephants. You are camped on a flat plain beside a town. Your gunners need time to reload, and elephants can trample any line.",
+    "options": {
+      "A": "Charge first, before the elephants are ready.",
+      "B": "Chain carts into a wall for your guns; send horse archers round the flanks.",
+      "C": "Retreat to the hills where elephants cannot follow."
+    },
+    "answer": "B",
+    "battle_name": "First Battle of Panipat",
+    "date_label": "21 April 1526",
+    "decision": "Babur chained some seven hundred carts into a barrier, with gaps for his matchlockmen and guns.",
+    "outcome": "The sultan's army crowded against the carts while guns fired from the front and horse archers struck its flanks and rear. The noise panicked the elephants, Ibrahim Lodi was killed, and Mughal rule in India began.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - First Battle of Panipat",
+        "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      },
+      {
+        "title": "Britannica - Battles of Panipat",
+        "url": "https://www.britannica.com/topic/Battles-of-Panipat"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-nagashino-1575",
+    "mechanic": "cc",
+    "battle_id": "nagashino-1575",
+    "century": 16,
+    "difficulty": 2,
+    "eyebrow": "Japan · Summer · 16th century",
+    "situation": "You come to relieve a besieged castle. The enemy clan has the most feared cavalry in the land; it smashed your ally's army two years ago. You have thousands of matchlock gunners, but they are slow to reload. Between you lies a narrow plain and a small stream.",
+    "options": {
+      "A": "Meet their cavalry with your own on the open plain.",
+      "B": "Stay on the hills and wait for them to give up the siege.",
+      "C": "Build a fence behind the stream and put the gunners behind it in ranks."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Nagashino",
+    "date_label": "28 June 1575",
+    "decision": "Oda Nobunaga built a palisade behind the stream and placed about three thousand gunners behind it.",
+    "outcome": "The Takeda cavalry charged, was slowed by the stream and met by volley fire at the fence. The fighting lasted into the afternoon before the Takeda broke, and Oda's rise to unify Japan looked certain.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Britannica - Battle of Nagashino",
+        "url": "https://www.britannica.com/event/Battle-of-Nagashino"
+      },
+      {
+        "title": "Wikipedia - Battle of Nagashino",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-rocroi-1643",
+    "mechanic": "cc",
+    "battle_id": "rocroi-1643",
+    "century": 17,
+    "difficulty": 2,
+    "eyebrow": "Ardennes · May · 17th century",
+    "situation": "You are twenty-one and command the king's army. At dawn your cavalry on the right has scattered the enemy horse in front of it. Your left wing has been beaten, and in the centre the enemy's famous infantry squares still stand unbroken.",
+    "options": {
+      "A": "Chase the beaten horsemen off the field.",
+      "B": "Swing your cavalry behind the enemy centre to hit their other wing.",
+      "C": "Stop, regroup and wait for your infantry to attack first."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Rocroi",
+    "date_label": "19 May 1643",
+    "decision": "The Duke of Enghien swept his cavalry behind the Spanish lines.",
+    "outcome": "The French horse dispersed the rest of the Spanish cavalry, and the famous infantry squares were left alone in the centre. After hours of fighting they gave way, and Rocroi ended the legend that the tercios could not be beaten.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Rocroi",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi"
+      },
+      {
+        "title": "Britannica - Battle of Rocroi",
+        "url": "https://www.britannica.com/event/Battle-of-Rocroi"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-zenta-1697",
+    "mechanic": "cc",
+    "battle_id": "zenta-1697",
+    "century": 17,
+    "difficulty": 2,
+    "eyebrow": "Hungary · September · 17th century",
+    "situation": "You have chased the sultan's army for weeks without bringing it to battle. Now a captured officer tells you it is crossing a river on a single bridge. The sultan and part of the army are already across; the rest is still on your side. Only a few hours of daylight are left.",
+    "options": {
+      "A": "Attack at once while the army is split by the river.",
+      "B": "Wait for morning and attack with everything rested.",
+      "C": "Shadow them and strike their supply columns later."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Zenta",
+    "date_label": "11 September 1697",
+    "decision": "Prince Eugene of Savoy attacked the Ottoman army while it was halfway across the Tisza.",
+    "outcome": "The troops left on the near bank were trapped against the river. The grand vizier was killed, the sultan watched from the far bank and then fled, and the Ottoman army was scattered for very light losses.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Zenta",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Zenta"
+      },
+      {
+        "title": "Britannica - Battle of Zenta",
+        "url": "https://www.britannica.com/event/Battle-of-Zenta"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-culloden-1746",
+    "mechanic": "cc",
+    "battle_id": "culloden-1746",
+    "century": 18,
+    "difficulty": 2,
+    "eyebrow": "Scottish Highlands · April · 18th century",
+    "situation": "You are the prince leading the rising. Your men are hungry and exhausted after a failed night march. The government army has more cannon and cavalry. Your best general wants to fall back into the hills and fight on rough ground. Your adjutant says: stand here, on the open moor.",
+    "options": {
+      "A": "Fall back into the hills, as your best general advises.",
+      "B": "Break up into small bands and fight from the glens.",
+      "C": "Stand and fight on the open moor."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Culloden",
+    "date_label": "16 April 1746",
+    "decision": "Charles Edward Stuart chose to give battle on Drummossie Moor.",
+    "outcome": "Government cannon tore into the waiting Highlanders before they charged across the boggy ground. The battle was over in less than an hour, and the rising was crushed.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "National Army Museum - Battle of Culloden",
+        "url": "https://www.nam.ac.uk/explore/battle-culloden"
+      },
+      {
+        "title": "Wikipedia - Battle of Culloden",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-rossbach-1757",
+    "mechanic": "cc",
+    "battle_id": "rossbach-1757",
+    "century": 18,
+    "difficulty": 2,
+    "eyebrow": "Saxony · November · 18th century",
+    "situation": "Your army is half the size of the French and imperial force in front of you. This morning they began a long march around your flank to cut you off. From your camp you can see their columns stretched out on the road. A ridge runs between you and them.",
+    "options": {
+      "A": "Stay in camp and receive their attack.",
+      "B": "Slip behind the ridge out of sight and hit their columns on the march.",
+      "C": "Retreat before they close the circle."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Rossbach",
+    "date_label": "5 November 1757",
+    "decision": "Frederick the Great moved his army behind the ridge, hidden from the enemy.",
+    "outcome": "The allies thought the Prussians were retreating. Then guns opened from the hill and the Prussian cavalry came over the ridge into their marching columns. The battle took about ninety minutes and cost Frederick a few hundred men.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Wikipedia - Battle of Rossbach",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      },
+      {
+        "title": "British Battles - Battle of Rossbach",
+        "url": "https://britishbattles.com/frederick-the-great-wars/seven-years-war/battle-of-rossbach"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-nile-1798",
+    "mechanic": "cc",
+    "battle_id": "nile-1798",
+    "century": 18,
+    "difficulty": 2,
+    "eyebrow": "Egypt · August · 18th century",
+    "situation": "After weeks of searching you have found the enemy fleet, anchored in a line across a bay, protected by shoals. The sun is setting. You have no good charts of the bay, and night fighting is chaos. Your captains know your mind.",
+    "options": {
+      "A": "Attack now, at sunset, and let the captains find their way in.",
+      "B": "Blockade the bay overnight and attack at first light.",
+      "C": "Send to the main fleet for more ships before attacking."
+    },
+    "answer": "A",
+    "battle_name": "Battle of the Nile",
+    "date_label": "1 August 1798",
+    "decision": "Nelson attacked at once, and Captain Foley led the way around the head of the French line.",
+    "outcome": "Several British ships sailed inside the anchored line and fired into the unprepared side. The French flagship L'Orient blew up, and almost the whole French fleet was destroyed or captured, leaving Bonaparte stranded in Egypt.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Britannica - Battle of the Nile",
+        "url": "https://www.britannica.com/event/Battle-of-the-Nile"
+      },
+      {
+        "title": "Wikipedia - Battle of the Nile",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Nile"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-copenhagen-1801",
+    "mechanic": "cc",
+    "battle_id": "copenhagen-1801",
+    "century": 19,
+    "difficulty": 1,
+    "eyebrow": "Denmark · April · 19th century",
+    "situation": "You lead the attack on a line of enemy ships and floating batteries. The fight is hard and some of your ships have run aground. From far away your cautious commander-in-chief hoists the signal: discontinue the action. Your own signal says: engage the enemy more closely.",
+    "options": {
+      "A": "Obey and pull back while you still can.",
+      "B": "Repeat the signal, but stay with the grounded ships.",
+      "C": "Keep your own signal flying and fight on."
+    },
+    "answer": "C",
+    "battle_name": "Battle of Copenhagen",
+    "date_label": "2 April 1801",
+    "decision": "Nelson kept his signal for close action flying and ignored Parker's order.",
+    "outcome": "His captains followed him, and by mid-afternoon the Danish line was nearly beaten; a truce followed. The famous story says he put the telescope to his blind eye and did not see the signal.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "History Today - Nelson's Victory at Copenhagen",
+        "url": "https://www.historytoday.com/archive/nelsons-victory-copenhagen"
+      },
+      {
+        "title": "Wikipedia - Turning a blind eye",
+        "url": "https://en.wikipedia.org/wiki/Turning_a_blind_eye"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-borodino-1812",
+    "mechanic": "cc",
+    "battle_id": "borodino-1812",
+    "century": 19,
+    "difficulty": 2,
+    "eyebrow": "Russia · September · 19th century",
+    "situation": "The bloodiest day of the campaign. After hours of slaughter the enemy's forts are taken, and gaps open in their line. Your marshals beg you to send in your elite reserve, twenty thousand men who have not fired a shot. You are hundreds of leagues from home.",
+    "options": {
+      "A": "Send in the elite reserve and finish the enemy army.",
+      "B": "Keep the reserve back; you may need it later.",
+      "C": "Call off the attack and fortify for the night."
+    },
+    "answer": "B",
+    "battle_name": "Battle of Borodino",
+    "date_label": "7 September 1812",
+    "decision": "Napoleon refused to commit the Imperial Guard.",
+    "outcome": "The next day the Russian army withdrew in good order. Napoleon held the field and marched on to Moscow, but the army he had failed to destroy came back to haunt his retreat.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "Britannica - Battle of Borodino",
+        "url": "https://www.britannica.com/event/Battle-of-Borodino"
+      },
+      {
+        "title": "Wikipedia - Battle of Borodino",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-chancellorsville-1863",
+    "mechanic": "cc",
+    "battle_id": "chancellorsville-1863",
+    "century": 19,
+    "difficulty": 2,
+    "eyebrow": "Virginia · May · 19th century",
+    "situation": "An enemy army twice your size has slipped around your flank into the forest. You have already left part of your army behind to watch the river. Scouts report that the enemy's right flank hangs in the air, with nothing guarding it.",
+    "options": {
+      "A": "Split again: send most of the army on a hidden march to hit that flank.",
+      "B": "Pull back south and join the rest of your army.",
+      "C": "Dig in where you are and let him attack."
+    },
+    "answer": "A",
+    "battle_name": "Battle of Chancellorsville",
+    "date_label": "30 April - 6 May 1863",
+    "decision": "Lee divided his army again and sent Stonewall Jackson around the Union right.",
+    "outcome": "Jackson's men came out of the woods in the evening and rolled up the Union flank. Hooker's army withdrew across the river, but Jackson was mortally wounded by his own soldiers that night.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "American Battlefield Trust - Chancellorsville",
+        "url": "https://www.battlefields.org/learn/articles/chancellorsville"
+      },
+      {
+        "title": "Britannica - Battle of Chancellorsville",
+        "url": "https://www.britannica.com/event/Battle-of-Chancellorsville"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "cc-rorkes-drift-1879",
+    "mechanic": "cc",
+    "battle_id": "rorkes-drift-1879",
+    "century": 19,
+    "difficulty": 1,
+    "eyebrow": "Natal border · January · 19th century",
+    "situation": "You command a small supply post with a field hospital. News arrives: the main camp nearby has been overrun, and thousands of warriors are coming. You have about 150 men, some of them sick, and a storehouse full of sacks and biscuit boxes.",
+    "options": {
+      "A": "Load the wagons and fall back across open country.",
+      "B": "Stay, and build walls from the sacks and boxes.",
+      "C": "Leave the sick behind and march out fast."
+    },
+    "answer": "B",
+    "battle_name": "Defence of Rorke's Drift",
+    "date_label": "22-23 January 1879",
+    "decision": "Chard and Bromhead, persuaded by Commissary Dalton, stayed and fortified the post.",
+    "outcome": "Behind walls of mealie bags and biscuit boxes the garrison held off about four thousand Zulu warriors through the night. Seventeen defenders died, and eleven Victoria Crosses were awarded.",
+    "illustration": null,
+    "sources": [
+      {
+        "title": "National Army Museum - Defence of Rorke's Drift",
+        "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
+      },
+      {
+        "title": "Wikipedia - Battle of Rorke's Drift",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Rorke's_Drift"
+      }
+    ],
+    "status": "draft"
   }
 ]
