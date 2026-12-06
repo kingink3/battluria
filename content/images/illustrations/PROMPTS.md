@@ -39,3 +39,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Lepanto, 1571. Two opposing lines of low oared galleys meet in banks of smoke on a choppy sea. Distinguish the galleys by their ranks of oars, low hulls, and lateen rig. Show the lines converging through waves and smoke in a broad maritime view with depth.
 ```
+
+## cc-leuthen-1757
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th–19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Leuthen, 1757. Lines of eighteenth-century infantry march across a broad snowy plain past low rounded hills. The overlapping bands of marching figures and upright muskets create dark rhythms against nearly open white snow, and wind lifts flurries along the ground.
+```
