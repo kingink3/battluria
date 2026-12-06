@@ -63,3 +63,13 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Austerlitz, 1805. Early nineteenth-century infantry columns climb a misty plateau at sunrise. In a broad landscape, dark ranks emerge through layers of fog and follow the slope toward a crest picked out by pale dawn light. Convey the sunrise with reserve paper and fine radiating lines, entirely in monochrome.
 ```
+
+## cc-moscow-1812
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
+
+Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes and a long fortress wall stand out in silhouette against pale flame and rolling smoke. Let the smoke drift out over the river and render broken firelight reflections with sparse etched lines. Keep the city and the river legible at card size.
+```
