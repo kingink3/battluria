@@ -13,4 +13,4 @@ The project is tracked in the owner's Lab repo (`project-20261205-battluria`); t
   backend, payments, or domain purchases.
 - Before finishing: `npm ci && npm run validate && npm test && npm run build` must pass
   (once these scripts exist). Say in the PR what you checked and at which screen sizes.
-- UI and content language: English. PR descriptions may be in English.
+- UI and content language: English. Use only the short hyphen `-` in all player-facing text, never `—` or `–`. PR descriptions may be in English.

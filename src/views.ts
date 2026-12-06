@@ -63,7 +63,7 @@ export function records(progress: Progress): HTMLElement {
   ]));
   const stats = mechanics.map(mechanic => {
     const { answered, correct } = progress.stats[mechanic];
-    const accuracy = answered ? Math.round(correct / answered * 100) + "%" : "—";
+    const accuracy = answered ? Math.round(correct / answered * 100) + "%" : "-";
     return mechanicNames[mechanic] + " · " + accuracy;
   });
   section.append(element("h3", "Accuracy"), list(stats));
@@ -163,7 +163,7 @@ export function question(card: Card, onAnswer: (guess: Guess) => void): HTMLElem
 export function hostAnswer(card: HostCard): string {
   return "value" in card
     ? number.format(card.value) + " " + card.unit
-    : number.format(card.low) + "–" + number.format(card.high) + " " + card.unit;
+    : number.format(card.low) + "-" + number.format(card.high) + " " + card.unit;
 }
 
 export function reveal(card: Card, guess: Guess, points: number, correct: boolean): HTMLElement {

@@ -10,9 +10,9 @@
     "value": 27,
     "min": 5,
     "max": 200,
-    "context": "He faced 33 French and Spanish ships of the line — and lost none of his own.",
+    "context": "He faced 33 French and Spanish ships of the line - and lost none of his own.",
     "sources": [
-      { "title": "Britannica — Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+      { "title": "Britannica - Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
     ],
     "status": "draft"
   },
@@ -29,7 +29,7 @@
     "max": 200,
     "context": "18 French and 15 Spanish, under Admiral Villeneuve.",
     "sources": [
-      { "title": "Britannica — Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
+      { "title": "Britannica - Battle of Trafalgar", "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history" }
     ],
     "status": "draft"
   },
@@ -65,7 +65,7 @@
     "max": 300,
     "context": "Accounts differ, so any answer from 30 to 40 counts as exact.",
     "sources": [
-      { "title": "Britannica — Battle of Lepanto", "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571" }
+      { "title": "Britannica - Battle of Lepanto", "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571" }
     ],
     "status": "draft"
   }
