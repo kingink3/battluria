@@ -20,7 +20,7 @@ npm run preview
 
 - `npm run dev` starts Vite with drafts, including the seed cards.
 - `npm run validate` checks the three JSON decks, image files, numeric ranges and CC answer balance.
-- `npm test` runs the Vitest scoring, selection and content validation tests.
+- `npm test` runs the Vitest scoring, selection, content validation and Telegram detection tests.
 - `npm run build` type-checks and builds the checked cards into `dist/`. All seed cards are drafts,
   so this edition currently opens with an empty deck.
 - `npm run preview` builds and serves a playable draft edition from `dist-preview/`.
@@ -43,6 +43,19 @@ For a future custom subdomain, enter it under **Settings → Pages → Custom do
 add a DNS **CNAME** record pointing that subdomain to `kingink3.github.io`. After DNS validation,
 enable **Enforce HTTPS**. The Actions publishing source uses the repository setting for the
 domain. See [GitHub’s custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+
+## Telegram Mini App
+
+1. Open [@BotFather](https://t.me/BotFather) and pick a bot, or create one with `/newbot`.
+2. Send `/newapp`, choose the bot and follow the prompts. Use the HTTPS GitHub Pages URL
+   (`https://kingink3.github.io/battluria/`, or the configured Pages domain) as the Web App URL.
+   The app's short name gives you a direct launch link at `https://t.me/<bot_username>/<short_name>`.
+3. To launch the game from the bot chat, open **Bot Settings > Menu Button** in BotFather
+   or send `/setmenubutton`. Choose the bot, enter the same Pages URL and set a label such as
+   **Play Battluria**.
+
+Both launch methods use the existing Pages build. The Pages workflow tests Telegram startup,
+Back navigation and safe areas in Chromium with a mocked Telegram SDK.
 
 ## Content layout
 

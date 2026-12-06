@@ -64,6 +64,54 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 Austerlitz, 1805. Early nineteenth-century infantry columns climb a misty plateau at sunrise. In a broad landscape, dark ranks emerge through layers of fog and follow the slope toward a crest picked out by pale dawn light. Convey the sunrise with reserve paper and fine radiating lines, entirely in monochrome.
 ```
 
+## cc-montgisard-1177
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Montgisard, 1177. Armoured knights charge down a low hill into a scattered army camp of tents and baggage, with dust in the air. View the slope from the side so the descending horsemen, loose tent rows and dropped baggage are all legible. Let light airborne dust separate the darker horsemen from the far camp. Use a wide view with no central portrait.
+```
+
+## cc-arsuf-1191
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Arsuf, 1191. A long medieval army column marches beside the sea. Show the shoreline obliquely from above with four distinct bands from left to right: white surf, mounted knights close to the surf, a long continuous infantry wall with shields facing inland, and separate horse archers circling across the dunes farther inland. The dark infantry wall is visibly between the protected knights and the distant horse archers. All marchers recede together diagonally into the distance. Use flowing shoreline curves and light sea haze.
+```
+
+## cc-mohi-1241
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Mohi, 1241. Two wooden medieval siege engines on a grassy riverbank hurl stones toward a narrow stone bridge. Show the upright timber frames on the near bank at left, the narrow arched masonry bridge spanning the river at center, and a clearly circular ring of wagons on the open plain on the far bank. Use a gently elevated, wide oblique view so all three elements are legible. A few stones arc over the water, with haze farther across the plain.
+```
+
+## cc-stirling-bridge-1297
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Stirling Bridge, 1297. A narrow medieval wooden bridge on timber pilings crosses a broad, looping river. The bridge is only wide enough for horsemen to cross two abreast, with no third file. Anonymous spearmen wait together on a grassy hill beyond the bridge; a small stone castle sits on a high rocky crag in the distance. Use a wide, slightly elevated view along the looping river, keeping the timber construction and the two ranks of mounted men readable. Overcast light and etched reflections in the water.
+```
+
+## cc-crecy-1346
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Crécy, 1346. On a gentle slope at dusk a compact center of knights fights on foot, with ranks of longbow archers clearly visible on both wings. Armoured mounted knights charge uphill from the lower foreground toward them. A single small wooden windmill is silhouetted on the ridge against a strip of fading light. Use a broad, slightly elevated view from below and off to the side, with the defenders' three groups readable across the slope and the cavalry ascending toward them. Express dusk using dense hatching and pale openings in the sky.
 ## cc-grunwald-1410
 
 ```text
