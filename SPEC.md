@@ -111,7 +111,7 @@ Audience for v1: **history enthusiasts** (know Agincourt and Trafalgar, are not 
 
 Spread across centuries: aim for at least 15 cards per century, 12th-19th. Answer letters in CC must be balanced: no letter above 40%.
 
-Content is written by Claude in batches with 1-2 sources per card and spot-checked by Igor. **Codex does not write historical content.** For the build, use the seed files (8 CC cards, 4 CH cards) and placeholders for the rest.
+Content is written by Claude in batches with 1-2 sources per card and fact-checked by Claude against at least one non-Wikipedia source; Igor may spot-check. **Codex does not write historical content.** For the build, use the seed files (8 CC cards, 4 CH cards) and placeholders for the rest.
 
 ### 6.2 Files and schema
 
