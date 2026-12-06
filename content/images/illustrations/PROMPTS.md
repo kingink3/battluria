@@ -87,3 +87,11 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 
 Pavia, 1525. Heavy cavalry charges through a walled park among widely spaced trees toward distant pikemen and handgunners partially obscured in smoke. Show the mass of horsemen in three-quarter rear view across the left and middle foreground, the stone park wall glimpsed through the trees, and silhouettes of foot soldiers on the far right. Keep the impression of rushing movement and smoke, with no close-up combat or weapon detail.
 ```
+
+## cc-mohacs-1526
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+
+Mohács, 1526. Compose a wide elevated panorama in broadside view. A broad marsh with crooked dark channels and reeds fills the entire empty foreground. In the right middle distance, a long band of small heavy cavalry silhouettes gallops from right to left toward distant rows of cannon and infantry near the left horizon. A river catches the light in the far distance. Keep the riders small and entirely in the middle distance, with no figure or horse in the foreground. Use long horizontal layers of land and sky, a pale bank of clouds, and several isolated low puffs of smoke over the far left.
+```
