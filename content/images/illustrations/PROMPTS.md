@@ -83,3 +83,13 @@ Use the two supplied Battluria engravings as references for the density and scal
 
 Arsuf, 1191. A long medieval army column marches beside the sea. Show the shoreline obliquely from above with four distinct bands from left to right: white surf, mounted knights close to the surf, a long continuous infantry wall with shields facing inland, and separate horse archers circling across the dunes farther inland. The dark infantry wall is visibly between the protected knights and the distant horse archers. All marchers recede together diagonally into the distance. Use flowing shoreline curves and light sea haze.
 ```
+
+## cc-mohi-1241
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
+
+Mohi, 1241. Two wooden medieval siege engines on a grassy riverbank hurl stones toward a narrow stone bridge. Show the upright timber frames on the near bank at left, the narrow arched masonry bridge spanning the river at center, and a clearly circular ring of wagons on the open plain on the far bank. Use a gently elevated, wide oblique view so all three elements are legible. A few stones arc over the water, with haze farther across the plain.
+```
