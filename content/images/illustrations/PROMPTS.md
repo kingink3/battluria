@@ -79,7 +79,7 @@ Montgisard, 1177. Armoured knights charge down a low hill into a scattered army 
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
 Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes and a long fortress wall stand out in silhouette against pale flame and rolling smoke. Let the smoke drift out over the river and render broken firelight reflections with sparse etched lines. Keep the city and the river legible at card size.
-```
+
 ## cc-arsuf-1191
 
 ```text
@@ -197,9 +197,12 @@ Mohács, 1526. A broad marshy plain beside a river, seen from a slightly raised 
 ## cc-gravelines-1588
 
 ```text
-Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the delicate line density, atmospheric depth and open highlights of the attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognizable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
 
-Gravelines, 1588. At night, several small burning fireships drift across dark water toward a crowded fleet of tall late-16th-century sailing ships at anchor. Set the pale fires and their broken reflections low in the foreground, with anchored galleons, towering rigging, and furled sails filling the right and middle distance. Show fire only as bare paper and fine black lines against a heavily cross-hatched night sky, with the thin illumination catching the edges of nearby hulls. Use a broad view from just above the waterline, with the vessels and dark sea as the subjects.
+Gravelines, 1588. A nocturnal view across dark water. On the left and across the middle, seven small late-16th-century sailing ships drift in a staggered line with the wind and tide toward a crowded fleet of tall galleons at anchor on the right. Draw each burning vessel as a seaworthy wooden sailing ship with a deep hull, one or two tall masts, yards, shrouds and torn sailcloth. Flames climb the rigging and surround the yards high above the decks. Keep the burning ships large enough to identify as sailing vessels. Several galleons are still anchored with sails furled. On nearer galleons crews cut anchor cables at the bows and shake out their topsails as the ships start to turn away. Keep the distant masts clear through the smoke. Use open paper for fire and broken white reflections on the sea, against fine black cross-hatching in the night sky.
+```
+
+```text
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
 Little Bighorn, 1876. A few cavalrymen stand by their horses on a grassy hill above a winding river valley. A large camp of tipis spreads along the low ground below. Bands of drifting dust and smoke make the scene tense while the river bend, hill and camp stay distinct. Use a broad elevated view and small anonymous figures.
