@@ -22,6 +22,16 @@
 
 body { margin: 0; }
 
+.telegram-mini-app {
+  /* The browser and Telegram device insets can cover the same cutout. */
+  --safe-top: calc(max(env(safe-area-inset-top, 0px), var(--tg-safe-area-inset-top, 0px)) + var(--tg-content-safe-area-inset-top, 0px));
+  --safe-right: calc(max(env(safe-area-inset-right, 0px), var(--tg-safe-area-inset-right, 0px)) + var(--tg-content-safe-area-inset-right, 0px));
+  --safe-bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px)) + var(--tg-content-safe-area-inset-bottom, 0px));
+  --safe-left: calc(max(env(safe-area-inset-left, 0px), var(--tg-safe-area-inset-left, 0px)) + var(--tg-content-safe-area-inset-left, 0px));
+}
+
+.telegram-mini-app body { padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left); }
+
 #app {
   width: min(100%, 51rem);
   margin-inline: auto;
@@ -304,6 +314,13 @@ dialog {
 }
 
 dialog::backdrop { background: rgb(17 17 17 / 60%); }
+.telegram-mini-app dialog {
+  inset: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+  max-width: calc(100% - var(--safe-left) - var(--safe-right) - 2rem);
+  max-height: calc(100% - var(--safe-top) - var(--safe-bottom) - 2rem);
+  overflow: auto;
+}
+
 .dialog-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block-start: 0.75rem; }
 
 @media (min-width: 36rem) {
