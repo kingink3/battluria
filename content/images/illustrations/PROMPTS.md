@@ -83,3 +83,13 @@ Vienna, 1683. Heavy cavalry with tall feathered wings mounted on the riders’ b
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-blenheim-1704
+
+```text
+Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
+
+Blenheim, 1704. A long column of soldiers marches through a winding river valley between hills, with horse-drawn wagons and cannon moving alongside. Use an elevated view with a column winding from the foreground toward a small church tower in the distance. Keep the river, the road and the hills distinct through the density and direction of the hatching.
+
+Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
+```
