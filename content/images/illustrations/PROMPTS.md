@@ -210,3 +210,9 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-copenhagen-1801
+
+```text
+Create a single landscape 3:2 (1536 × 1024) illustration for the Battle of Copenhagen, 1801. Use the attached engravings as style references for the density of fine linework, the atmospheric depth, and the balance of dark ink and open paper. Render as a 17th- to 19th-century copperplate engraving, with fine line hatching and cross-hatching, black ink on near-white paper, completely monochrome. Ships of the line exchange fire with moored floating batteries in a harbour. Show tall square-rigged wooden ships in the foreground and distinct low floating batteries with furled or absent sails nearer the shore. Cannon smoke drifts between the lines while the spires of Copenhagen remain clear against the distant sky. Use a wide view with etched ripples, rigging and clouds. Evocative historical book illustration, anonymous distant figures, no recognisable portraits of real commanders, no injuries, no text or lettering, no logos, no border.
+```
