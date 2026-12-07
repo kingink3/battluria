@@ -210,3 +210,11 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-otumba-1520
+
+```text
+Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal screen of an illustrated history game. Render it as a 17th- to 19th-century copperplate book engraving. Use fine incised hatching and cross-hatching, black ink on off-white paper, and strictly monochromatic values. Match the attached Battluria engravings in line density, atmospheric depth, contrast and open highlights. Use the references for style only. Evocative historical illustration with anonymous figures. No identifiable portraits of real commanders, injury detail, gore, borders, text, readable lettering on flags, logos or signatures.
+
+Otumba, 1520. A broad view of an open central Mexican plain. A handful of mounted riders charge across the middle ground through a vast crowd of warriors toward a tall feathered standard rising above the crowd. Use the standard as a clear visual focal point, with distant hills, pale dust and a finely hatched sky. Render the horses and individual figures at a believable scale, with crisp foreground linework and increasingly faint figures toward the horizon.
+```
