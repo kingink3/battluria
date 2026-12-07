@@ -226,3 +226,11 @@ Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page 
 
 Culloden, 1746. On a broad, cold, boggy moor, Highland clansmen in period coats, bonnets and tartan plaids charge from the near left across uneven ground broken by puddles and reed tufts. Show their forward movement mostly from behind and from the side. Across the middle distance, a long steady line of 18th-century infantry stands in formation, partly veiled by pale clouds of field cannon smoke. Keep the open ground between the groups legible and the horizon low under a grey, windswept sky. Work at landscape scale with anonymous figures.
 ```
+
+## cc-rossbach-1757
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Rossbach, 1757. From a slightly elevated side view, a mass of mid-18th-century cavalry pours over a low grassy ridge and down its gentle slope. Below them, long parallel marching columns of infantry and a few baggage wagons follow the same road across the open countryside. Put the ridgeline and road on opposing diagonals so the descending horsemen and extended columns read as separate masses within one landscape. Light dust hangs over the road, with distant fields and low hills fading through fine hatching. Use small anonymous faces and no close-up fighting.
+```
