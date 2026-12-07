@@ -211,6 +211,29 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
 
+## cc-copenhagen-1801
+
+```text
+Create a single landscape 3:2 (1536 × 1024) illustration for the Battle of Copenhagen, 1801. Use the attached engravings as style references for the density of fine linework, the atmospheric depth, and the balance of dark ink and open paper. Render as a 17th- to 19th-century copperplate engraving, with fine line hatching and cross-hatching, black ink on near-white paper, completely monochrome. Ships of the line exchange fire with moored floating batteries in a harbour. Show tall square-rigged wooden ships in the foreground and distinct low floating batteries with furled or absent sails nearer the shore. Cannon smoke drifts between the lines while the spires of Copenhagen remain clear against the distant sky. Use a wide view with etched ripples, rigging and clouds. Evocative historical book illustration, anonymous distant figures, no recognisable portraits of real commanders, no injuries, no text or lettering, no logos, no border.
+```
+
+## cc-borodino-1812
+
+```text
+Create a single landscape 3:2 (1536 × 1024) illustration for the Battle of Borodino, 1812. Use the attached engravings as style references for the density of fine linework, the atmospheric depth, and the balance of dark ink and open paper. Render as a 17th- to 19th-century copperplate engraving, with fine line hatching and cross-hatching, black ink on near-white paper, completely monochrome. In the middle distance, an earthwork redoubt and a few period cannon appear in breaks in thick drifting smoke. Across the lower foreground, ranks of anonymous reserve infantry stand still, seen from the rear at a slight angle, in dark coats and tall shakos. Their muskets are visibly at rest. Show uneven grass and churned earth. Keep the earthwork readable below the smoke and keep the still silhouettes of the reserve distinct. Evocative historical book illustration, no recognisable portraits of real commanders, no injuries, no text or lettering, no logos, no border.
+```
+
+## cc-chancellorsville-1863
+
+```text
+Create a single landscape 3:2 (1536 × 1024) illustration for the Battle of Chancellorsville, 1863. Use the attached engravings as style references for the density of fine linework, the atmospheric depth, and the balance of dark ink and open paper. Render as a 17th- to 19th-century copperplate engraving, with fine line hatching and cross-hatching, black ink on near-white paper, completely monochrome. On a Virginia dirt road in the late afternoon, anonymous American Civil War infantry in period caps and uniforms burst from the edge of a dense forest into view. On the open side of the road, soldiers seated around two small campfires turn toward the commotion, with some starting to rise. Keep the road, forest edge, and groups spatially distinct, with small flames etched as open paper and soft campfire smoke against tall dark trunks. Give the forest texture through fine engraved lines and the figures readable silhouettes. Evocative historical book illustration, no recognisable portraits of real commanders, no injuries, no text or lettering, no logos, no border.
+```
+
+## cc-rorkes-drift-1879
+
+```text
+Create a single landscape 3:2 (1536 × 1024) illustration for Rorke's Drift, 1879. Use the attached engravings as style references for the density of fine linework, the atmospheric depth, and the balance of dark ink and open paper. Render as a 17th- to 19th-century copperplate engraving, with fine line hatching and cross-hatching, black ink on near-white paper, completely monochrome. At dusk show a small rural mission station with exactly two distinct low thatched buildings and rough walls of large stacked sacks and wooden provision boxes enclosing the yard. A few small anonymous period defenders with rifles stand behind the sacks. Use a broad exterior view that keeps the buildings and improvised enclosure legible, with distant hills under a thin pale strip of evening sky. Etch the thatch, sacks and grasses in fine lines. Evocative historical book illustration, no recognisable portraits of real commanders, no injuries, no text or lettering, no logos, no border.
+
 ## cc-zenta-1697
 
 ```text
