@@ -210,3 +210,27 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-las-navas-de-tolosa-1212
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, using very fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. The Battle of Las Navas de Tolosa, 1212. Viewed from high in a narrow, steep-sided rocky mountain gorge, a shepherd on foot with a plain walking staff leads a long medieval army down a winding track. The shepherd and the first soldiers are on the lower stretch of the same downhill trail, with the rest of the column visibly following behind. Beyond the mouth of the gorge a vast tent camp spreads across the open plain far below. Use dark deeply etched near rocks and progressively lighter fine marks toward the plain. Keep the figures anonymous and the scene evocative. No recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
+```
+
+## cc-courtrai-1302
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, with fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the two attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. Courtrai, 1302. Show armored knights and their mounts floundering in a muddy ditch along a shallow stream. A horse struggling up the slippery bank and a mounted knight trying to steady another horse show the confusion in the foreground. Across the ditch, Flemish townsmen on foot close in from firm ground with pikes and long wooden clubs tipped with iron spikes. Use a wide three-quarter view, with the stream, wet ground, and both groups clearly separated by engraved textures. Anonymous figures, evocative treatment, no visible injuries or gore, no recognizable portraits of real commanders, no text, no readable lettering on flags, no logos, no signature, no border.
+```
+
+## cc-nicopolis-1396
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, with fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the two attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. Nicopolis, 1396. Seen in a wide side view on a steep grassy hillside, armored late-medieval knights on horseback surge from the lower left uphill toward a line of sharpened wooden stakes that runs across the slope. A clear row of archers stands on the higher ground immediately behind the stakes; their silhouettes are distinct against the sky. Keep the rising ground, charging horsemen, stakes, and archer line distinct. Use scattered pale dust and areas of open paper between the darker figures. Evocative historical scene with anonymous figures, no recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
+```
+
+## cc-bosworth-1485
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, with fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the two attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. Bosworth, 1485. From a wide, elevated three-quarter view, show a king in a closed late-medieval helmet with a slim coronet and a few armored knights galloping down a grassy hill from the left toward a raised banner on the plain below. A separate larger body of mounted men sweeps in from the right flank in the middle distance. Set the two groups on visibly different trajectories and keep the exposed banner clearly between them in the open valley. Fine curved hatching should describe the slope, and pale dust should separate the two groups. Evocative historical scene with anonymous figures, no recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
+```
