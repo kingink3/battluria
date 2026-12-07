@@ -1,0 +1,269 @@
+{
+  "note": "Which Century? batch 2, selected by Claude 2026-12-07 from the Cleveland Museum of Art Open Access API (cc0=1, has_image=1) to fill the 12th, 13th, 14th and 19th centuries, which batch 1 (arms and armour) barely covers. object_type is the player-facing label and image alt text, so it never names a date, person or event. Dates must be re-read from the API: year_low = creation_date_earliest, year_high = creation_date_latest; skip an object if that range is wider than 50 years or the licence is not CC0.",
+  "objects": [
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1978.40",
+      "object_url": "https://clevelandart.org/art/1978.40",
+      "object_type": "Carved ivory plaque",
+      "difficulty": 3,
+      "expected_date": "c. 1100-1120"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1980.1",
+      "object_url": "https://clevelandart.org/art/1980.1",
+      "object_type": "Crucifix figure",
+      "difficulty": 2,
+      "expected_date": "c. 1130-1140"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1944.320",
+      "object_url": "https://clevelandart.org/art/1944.320",
+      "object_type": "Altar cross with stand",
+      "difficulty": 2,
+      "expected_date": "1140-1150"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1926.555",
+      "object_url": "https://clevelandart.org/art/1926.555",
+      "object_type": "Incense burner and stand",
+      "difficulty": 3,
+      "expected_date": "1150-1175"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1928.861",
+      "object_url": "https://clevelandart.org/art/1928.861",
+      "object_type": "Pair of stone guardian griffins",
+      "difficulty": 2,
+      "expected_date": "1150-1175"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1926.428",
+      "object_url": "https://clevelandart.org/art/1926.428",
+      "object_type": "Enamelled pendant",
+      "difficulty": 3,
+      "expected_date": "c. 1160-1170"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1930.739",
+      "object_url": "https://clevelandart.org/art/1930.739",
+      "object_type": "Arm-shaped reliquary",
+      "difficulty": 2,
+      "expected_date": "c. 1190"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1923.1051",
+      "object_url": "https://clevelandart.org/art/1923.1051",
+      "object_type": "Enamelled cross",
+      "difficulty": 2,
+      "expected_date": "c. 1190"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1972.167",
+      "object_url": "https://clevelandart.org/art/1972.167",
+      "object_type": "Lion-shaped water vessel",
+      "difficulty": 2,
+      "expected_date": "1200-1250"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1952.89",
+      "object_url": "https://clevelandart.org/art/1952.89",
+      "object_type": "Reliquary cross with panel",
+      "difficulty": 3,
+      "expected_date": "c. 1214"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1995.5",
+      "object_url": "https://clevelandart.org/art/1995.5",
+      "object_type": "Painted crucifix with scenes",
+      "difficulty": 2,
+      "expected_date": "c. 1230-40"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1978.56.2",
+      "object_url": "https://clevelandart.org/art/1978.56.2",
+      "object_type": "Stone head from a cathedral portal",
+      "difficulty": 3,
+      "expected_date": "c. 1235-1240"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2011.53",
+      "object_url": "https://clevelandart.org/art/2011.53",
+      "object_type": "Leaf from a Latin Bible",
+      "difficulty": 2,
+      "expected_date": "c. 1230-40"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2014.392",
+      "object_url": "https://clevelandart.org/art/2014.392",
+      "object_type": "Carved Virgin and Child",
+      "difficulty": 3,
+      "expected_date": "late 1200s"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1985.82",
+      "object_url": "https://clevelandart.org/art/1985.82",
+      "object_type": "Leaf from a psalter",
+      "difficulty": 3,
+      "expected_date": "c. 1270-1290"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1959.272",
+      "object_url": "https://clevelandart.org/art/1959.272",
+      "object_type": "Bifolium from a Bible",
+      "difficulty": 2,
+      "expected_date": "c. 1290"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1924.859",
+      "object_url": "https://clevelandart.org/art/1924.859",
+      "object_type": "Table fountain",
+      "difficulty": 2,
+      "expected_date": "c. 1320-40"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1940.1200",
+      "object_url": "https://clevelandart.org/art/1940.1200",
+      "object_type": "Ivory mirror case",
+      "difficulty": 2,
+      "expected_date": "1325-50"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1978.39",
+      "object_url": "https://clevelandart.org/art/1978.39",
+      "object_type": "Three ivory casket panels",
+      "difficulty": 2,
+      "expected_date": "c. 1330-50"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1953.637",
+      "object_url": "https://clevelandart.org/art/1953.637",
+      "object_type": "Initial from a law book",
+      "difficulty": 3,
+      "expected_date": "c. 1330"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1954.387",
+      "object_url": "https://clevelandart.org/art/1954.387",
+      "object_type": "Carved angel",
+      "difficulty": 3,
+      "expected_date": "c. 1350"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1962.287",
+      "object_url": "https://clevelandart.org/art/1962.287",
+      "object_type": "Illuminated missal",
+      "difficulty": 2,
+      "expected_date": "c. 1375"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1930.742",
+      "object_url": "https://clevelandart.org/art/1930.742",
+      "object_type": "Woman's belt",
+      "difficulty": 3,
+      "expected_date": "c. 1375-1400"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1964.454",
+      "object_url": "https://clevelandart.org/art/1964.454",
+      "object_type": "Painted panel with a kneeling monk",
+      "difficulty": 3,
+      "expected_date": "1389-95"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1968.242",
+      "object_url": "https://clevelandart.org/art/1968.242",
+      "object_type": "Silver covered tureen on stand",
+      "difficulty": 2,
+      "expected_date": "1812"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1943.181",
+      "object_url": "https://clevelandart.org/art/1943.181",
+      "object_type": "Silver wine ewer",
+      "difficulty": 2,
+      "expected_date": "1815"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1980.183",
+      "object_url": "https://clevelandart.org/art/1980.183",
+      "object_type": "Silver ewer",
+      "difficulty": 3,
+      "expected_date": "c. 1817"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1985.72",
+      "object_url": "https://clevelandart.org/art/1985.72",
+      "object_type": "Sideboard",
+      "difficulty": 2,
+      "expected_date": "c. 1855"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1997.58",
+      "object_url": "https://clevelandart.org/art/1997.58",
+      "object_type": "Fire screen",
+      "difficulty": 2,
+      "expected_date": "c. 1878-80"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1985.69",
+      "object_url": "https://clevelandart.org/art/1985.69",
+      "object_type": "Enamelled wall charger",
+      "difficulty": 3,
+      "expected_date": "1879"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1966.436",
+      "object_url": "https://clevelandart.org/art/1966.436",
+      "object_type": "Jewelled egg with surprises",
+      "difficulty": 1,
+      "expected_date": "c. 1885-90"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2017.208",
+      "object_url": "https://clevelandart.org/art/2017.208",
+      "object_type": "Ceramic vase",
+      "difficulty": 3,
+      "expected_date": "1889"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1990.91",
+      "object_url": "https://clevelandart.org/art/1990.91",
+      "object_type": "Armchair",
+      "difficulty": 2,
+      "expected_date": "c. 1891-93"
+    }
+  ]
+}
