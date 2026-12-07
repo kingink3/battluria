@@ -210,3 +210,11 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-zenta-1697
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Zenta, 1697. At sunset, show a broad river from an elevated viewpoint on the near bank. A continuous wooden pontoon bridge, visibly resting on a regular row of small boats, runs diagonally from the lower middle toward the far shore. A dense crowd of late-17th-century soldiers and several horse-drawn wooden wagons fills the narrow deck. An attacking army surges into the open near-bank foreground from one side. Leave open water beside the bridge and use pale reflected sunset light and layered silhouettes to distinguish the bridge, crowd and banks clearly. Show the commotion at landscape scale.
+```
