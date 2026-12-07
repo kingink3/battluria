@@ -233,4 +233,89 @@ Create a single landscape 3:2 (1536 × 1024) illustration for the Battle of Chan
 
 ```text
 Create a single landscape 3:2 (1536 × 1024) illustration for Rorke's Drift, 1879. Use the attached engravings as style references for the density of fine linework, the atmospheric depth, and the balance of dark ink and open paper. Render as a 17th- to 19th-century copperplate engraving, with fine line hatching and cross-hatching, black ink on near-white paper, completely monochrome. At dusk show a small rural mission station with exactly two distinct low thatched buildings and rough walls of large stacked sacks and wooden provision boxes enclosing the yard. A few small anonymous period defenders with rifles stand behind the sacks. Use a broad exterior view that keeps the buildings and improvised enclosure legible, with distant hills under a thin pale strip of evening sky. Etch the thatch, sacks and grasses in fine lines. Evocative historical book illustration, no recognisable portraits of real commanders, no injuries, no text or lettering, no logos, no border.
+
+## cc-zenta-1697
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Zenta, 1697. At sunset, show a broad river from an elevated viewpoint on the near bank. A continuous wooden pontoon bridge, visibly resting on a regular row of small boats, runs diagonally from the lower middle toward the far shore. A dense crowd of late-17th-century soldiers and several horse-drawn wooden wagons fills the narrow deck. An attacking army surges into the open near-bank foreground from one side. Leave open water beside the bridge and use pale reflected sunset light and layered silhouettes to distinguish the bridge, crowd and banks clearly. Show the commotion at landscape scale.
+```
+
+## cc-culloden-1746
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Culloden, 1746. On a broad, cold, boggy moor, Highland clansmen in period coats, bonnets and tartan plaids charge from the near left across uneven ground broken by puddles and reed tufts. Show their forward movement mostly from behind and from the side. Across the middle distance, a long steady line of 18th-century infantry stands in formation, partly veiled by pale clouds of field cannon smoke. Keep the open ground between the groups legible and the horizon low under a grey, windswept sky. Work at landscape scale with anonymous figures.
+```
+
+## cc-rossbach-1757
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Rossbach, 1757. From a slightly elevated side view, a mass of mid-18th-century cavalry pours over a low grassy ridge and down its gentle slope. Below them, long parallel marching columns of infantry and a few baggage wagons follow the same road across the open countryside. Put the ridgeline and road on opposing diagonals so the descending horsemen and extended columns read as separate masses within one landscape. Light dust hangs over the road, with distant fields and low hills fading through fine hatching. Use small anonymous faces and no close-up fighting.
+```
+
+## cc-nile-1798
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Battle of the Nile, 1798. Wooden ships of the line lie at anchor across a wide sheltered bay at night, with bare yards and furled sails on the intact ships. From a viewpoint low across the dark water, show one warship in the middle distance breaking into a huge luminous blast amid rolling smoke, still identifiable as a ship. The explosion silhouettes the nearer anchored ships and their fine rigging, and its reflected light breaks into long ripples across the foreground. Keep a low distant shore under the dark sky. Render the brightest blast and reflections as open paper, with the night cut into dense black hatching. Use a broad view with no close-up figures.
+
+## cc-otumba-1520
+
+```text
+Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal screen of an illustrated history game. Render it as a 17th- to 19th-century copperplate book engraving. Use fine incised hatching and cross-hatching, black ink on off-white paper, and strictly monochromatic values. Match the attached Battluria engravings in line density, atmospheric depth, contrast and open highlights. Use the references for style only. Evocative historical illustration with anonymous figures. No identifiable portraits of real commanders, injury detail, gore, borders, text, readable lettering on flags, logos or signatures.
+
+Otumba, 1520. A broad view of an open central Mexican plain. A handful of mounted riders charge across the middle ground through a vast crowd of warriors toward a tall feathered standard rising above the crowd. Use the standard as a clear visual focal point, with distant hills, pale dust and a finely hatched sky. Render the horses and individual figures at a believable scale, with crisp foreground linework and increasingly faint figures toward the horizon.
+```
+
+## cc-panipat-1526
+
+```text
+Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal screen of an illustrated history game. Render it as a 17th- to 19th-century copperplate book engraving. Use fine incised hatching and cross-hatching, black ink on off-white paper, and strictly monochromatic values. Match the attached Battluria engravings in line density, atmospheric depth, contrast and open highlights. Use the references for style only. Evocative historical illustration with anonymous figures. No identifiable portraits of real commanders, injury detail, gore, borders, text, readable lettering on flags, logos or signatures.
+
+Panipat, 1526. A broad view across a flat northern Indian plain. In the foreground, a line of wooden carts linked with plainly visible chains stretches across the field, with period cannon in gaps between the carts. War elephants charge through pale gun smoke in the middle ground, their outlines visible through the drifting banks. Contrast crisp foreground wheels and chains with the soft smoke and sparse distant horizon. Keep the carts, cannon and elephants easy to distinguish.
+```
+
+## cc-nagashino-1575
+
+```text
+Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal screen of an illustrated history game. Render it as a 17th- to 19th-century copperplate book engraving. Use fine incised hatching and cross-hatching, black ink on off-white paper, and strictly monochromatic values. Match the attached Battluria engravings in line density, atmospheric depth, contrast and open highlights. Use the references for style only. Evocative historical illustration with anonymous figures. No identifiable portraits of real commanders, injury detail, gore, borders, text, readable lettering on flags, logos or signatures.
+
+Nagashino, 1575. A wide view of a Japanese valley with a small stream and a low zigzag wooden palisade. Rows of anonymous matchlock gunners fire from behind the palisade, with thin wisps of pale powder smoke. Across the open ground, mounted warriors charge through the shallow water, their horses splashing at the ford. Make the stream, riders, palisade and rank of gunners distinct at a glance. Use fine contour lines on the grassy banks and soften distant trees and hills with light hatching.
+```
+
+## cc-rocroi-1643
+
+```text
+Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal screen of an illustrated history game. Render it as a 17th- to 19th-century copperplate book engraving. Use fine incised hatching and cross-hatching, black ink on off-white paper, and strictly monochromatic values. Match the attached Battluria engravings in line density, atmospheric depth, contrast and open highlights. Use the references for style only. Evocative historical illustration with anonymous figures. No identifiable portraits of real commanders, injury detail, gore, borders, text, readable lettering on flags, logos or signatures.
+
+Rocroi, 1643. A slightly elevated wide view of an open plain. Dense seventeenth-century infantry squares hold together beneath a forest of upright pikes, with musketeers along the visible edges. Cavalry sweeps around behind the infantry across a clearly visible strip of open ground, throwing up pale dust. Make the contrast between the compact infantry blocks and the curve of moving cavalry easy to read. Leave open paper in patches of the sky and drifting dust so the distant horsemen and pikes remain distinct.
+
+## cc-las-navas-de-tolosa-1212
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, using very fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. The Battle of Las Navas de Tolosa, 1212. Viewed from high in a narrow, steep-sided rocky mountain gorge, a shepherd on foot with a plain walking staff leads a long medieval army down a winding track. The shepherd and the first soldiers are on the lower stretch of the same downhill trail, with the rest of the column visibly following behind. Beyond the mouth of the gorge a vast tent camp spreads across the open plain far below. Use dark deeply etched near rocks and progressively lighter fine marks toward the plain. Keep the figures anonymous and the scene evocative. No recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
+```
+
+## cc-courtrai-1302
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, with fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the two attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. Courtrai, 1302. Show armored knights and their mounts floundering in a muddy ditch along a shallow stream. A horse struggling up the slippery bank and a mounted knight trying to steady another horse show the confusion in the foreground. Across the ditch, Flemish townsmen on foot close in from firm ground with pikes and long wooden clubs tipped with iron spikes. Use a wide three-quarter view, with the stream, wet ground, and both groups clearly separated by engraved textures. Anonymous figures, evocative treatment, no visible injuries or gore, no recognizable portraits of real commanders, no text, no readable lettering on flags, no logos, no signature, no border.
+```
+
+## cc-nicopolis-1396
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, with fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the two attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. Nicopolis, 1396. Seen in a wide side view on a steep grassy hillside, armored late-medieval knights on horseback surge from the lower left uphill toward a line of sharpened wooden stakes that runs across the slope. A clear row of archers stands on the higher ground immediately behind the stakes; their silhouettes are distinct against the sky. Keep the rising ground, charging horsemen, stakes, and archer line distinct. Use scattered pale dust and areas of open paper between the darker figures. Evocative historical scene with anonymous figures, no recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
+```
+
+## cc-bosworth-1485
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, with fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the two attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. Bosworth, 1485. From a wide, elevated three-quarter view, show a king in a closed late-medieval helmet with a slim coronet and a few armored knights galloping down a grassy hill from the left toward a raised banner on the plain below. A separate larger body of mounted men sweeps in from the right flank in the middle distance. Set the two groups on visibly different trajectories and keep the exposed banner clearly between them in the open valley. Fine curved hatching should describe the slope, and pale dust should separate the two groups. Evocative historical scene with anonymous figures, no recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
 ```
