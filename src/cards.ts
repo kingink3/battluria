@@ -4,6 +4,7 @@ export const centuries = [12, 13, 14, 15, 16, 17, 18, 19] as const;
 export type Mechanic = typeof mechanics[number];
 export type Century = typeof centuries[number];
 export type Letter = "A" | "B" | "C";
+export type YesNo = "yes" | "no";
 export type Source = { title: string; url: string | null };
 
 interface CardBase {
@@ -22,6 +23,8 @@ export interface CommanderCard extends CardBase {
   situation: string;
   options: Record<Letter, string>;
   answer: Letter;
+  /** Second step, asked after the decision is revealed and before the outcome. */
+  hindsight: { question: string; answer: YesNo };
   battle_name: string;
   date_label: string;
   decision: string;
@@ -39,8 +42,6 @@ export type HostCard = CardBase & HostAnswer & {
   mechanic: "ch";
   question: string;
   unit: string;
-  min: number;
-  max: number;
   context: string;
 };
 

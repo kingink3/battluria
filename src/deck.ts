@@ -2,12 +2,20 @@ import { mechanics, type Card, type Mechanic } from "./cards";
 
 export type Deck = Record<Mechanic, Card[]>;
 export type Seen = Record<Mechanic, string[]>;
-export type DrawState = { seen: Seen; lastBattle: string | null };
+/** `unlocked` lists battles whose Commander's Call has been played; a battle's Count the Host cards wait for it. */
+export type DrawState = { seen: Seen; lastBattle: string | null; unlocked: string[] };
 export type Draw = { card: Card; state: DrawState };
 const runCounts: Record<Mechanic, number> = { cc: 4, ch: 3, wc: 3 };
+/** Last Stand draws Commander's Call less often: a wrong call there is a sure miss. */
+const survivalWeights: Record<Mechanic, number> = { cc: 1, ch: 2, wc: 2 };
+const attempts = 200;
 
 export function emptySeen(): Seen {
   return { cc: [], ch: [], wc: [] };
+}
+
+export function emptyDrawState(): DrawState {
+  return { seen: emptySeen(), lastBattle: null, unlocked: [] };
 }
 
 export function groupCards(cards: readonly Card[]): Deck {
@@ -27,10 +35,28 @@ function shuffled<T>(items: readonly T[], random: () => number): T[] {
   return result;
 }
 
-function availableDraws(deck: Deck, state: DrawState, mechanic: Mechanic, maxDifficulty: number): Draw[] {
-  const pool = deck[mechanic].filter(card => card.difficulty <= maxDifficulty);
+function weightedPick<T>(items: readonly T[], weight: (item: T) => number, random: () => number): T | undefined {
+  const total = items.reduce((sum, item) => sum + weight(item), 0);
+  let target = random() * total;
+  for (const item of items) {
+    target -= weight(item);
+    if (target < 0) return item;
+  }
+  return items[items.length - 1];
+}
+
+/** A Count the Host card about a battle is hidden until that battle's Commander's Call has been played. */
+export function isOpen(card: Card, state: DrawState): boolean {
+  return card.mechanic !== "ch" || card.battle_id === null || state.unlocked.includes(card.battle_id);
+}
+
+export function availableDraws(
+  deck: Deck, state: DrawState, mechanic: Mechanic, maxDifficulty: number, allowRefill = true,
+): Draw[] {
+  const pool = deck[mechanic].filter(card => card.difficulty <= maxDifficulty && isOpen(card, state));
   const seen = new Set(state.seen[mechanic]);
   const unseen = pool.filter(card => !seen.has(card.id));
+  if (!unseen.length && !allowRefill) return [];
 
   // Refill only the eligible cards of this mechanic. Keep history for gated cards.
   const candidates = unseen.length ? unseen : pool;
@@ -42,6 +68,8 @@ function availableDraws(deck: Deck, state: DrawState, mechanic: Mechanic, maxDif
     state: {
       seen: { ...state.seen, [mechanic]: [...retained, card.id] },
       lastBattle: card.battle_id,
+      unlocked: card.mechanic === "cc" && !state.unlocked.includes(card.battle_id)
+        ? [...state.unlocked, card.battle_id] : state.unlocked,
     },
   }));
 }
@@ -53,33 +81,50 @@ export function survivalDifficulty(position: number): number {
 }
 
 export function drawSurvival(deck: Deck, state: DrawState, position: number, random = Math.random): Draw | undefined {
-  const difficulty = survivalDifficulty(position);
-  for (const mechanic of shuffled(mechanics, random)) {
-    const choices = availableDraws(deck, state, mechanic, difficulty);
-    if (choices.length) return choices[Math.floor(random() * choices.length)];
+  const tier = survivalDifficulty(position);
+  for (const allowRefill of [false, true]) {
+    const options = mechanics
+      .map(mechanic => ({ mechanic, draws: availableDraws(deck, state, mechanic, tier, allowRefill) }))
+      .filter(option => option.draws.length);
+    const chosen = weightedPick(options, option => survivalWeights[option.mechanic], random);
+    // Cards of the current tier come up three times as often as easier ones.
+    if (chosen) return weightedPick(chosen.draws, draw => draw.card.difficulty === tier ? 3 : 1, random);
   }
+}
+
+function attemptRun(deck: Deck, start: DrawState, allowRefill: boolean, random: () => number): Draw[] | undefined {
+  const remaining = { ...runCounts };
+  const draws: Draw[] = [];
+  let state = start;
+  while (mechanics.some(mechanic => remaining[mechanic] > 0)) {
+    let draw: Draw | undefined;
+    for (const mechanic of shuffled(mechanics.filter(mechanic => remaining[mechanic] > 0), random)) {
+      let choices = availableDraws(deck, state, mechanic, 3, allowRefill);
+      if (mechanic === "cc" && remaining.ch > 0) {
+        // Favour battles that still have Count the Host cards, so the Run can deal its three.
+        const factBattles = new Set(deck.ch.filter(card => !state.seen.ch.includes(card.id)).map(card => card.battle_id));
+        const useful = choices.filter(draw => factBattles.has(draw.card.battle_id));
+        if (useful.length) choices = useful;
+      }
+      if (!choices.length) continue;
+      draw = choices[Math.floor(random() * choices.length)];
+      remaining[mechanic]--;
+      break;
+    }
+    if (!draw) return;
+    draws.push(draw);
+    state = draw.state;
+  }
+  return draws;
 }
 
 export function planRun(deck: Deck, state: DrawState, random = Math.random): Draw[] | undefined {
   if (mechanics.some(mechanic => deck[mechanic].length === 0)) return;
-
-  // Plan ahead so a conflicting final battle cannot strand an otherwise valid run.
-  function complete(current: DrawState, remaining: Record<Mechanic, number>): Draw[] | undefined {
-    if (mechanics.every(mechanic => remaining[mechanic] === 0)) return [];
-
-    for (const mechanic of shuffled(mechanics, random)) {
-      if (remaining[mechanic] === 0) continue;
-      const nextRemaining = { ...remaining, [mechanic]: remaining[mechanic] - 1 };
-      const interchangeable = new Set<string | null>();
-      for (const draw of shuffled(availableDraws(deck, current, mechanic, 3), random)) {
-        const battle = draw.card.battle_id;
-        if (interchangeable.has(battle)) continue;
-        interchangeable.add(battle);
-        const tail = complete(draw.state, nextRemaining);
-        if (tail) return [draw, ...tail];
-      }
+  // Prefer runs without repeats; repeat seen cards only if no fresh run can be dealt.
+  for (const allowRefill of [false, true]) {
+    for (let attempt = 0; attempt < attempts; attempt++) {
+      const run = attemptRun(deck, state, allowRefill, random);
+      if (run) return run;
     }
   }
-
-  return complete(state, runCounts);
 }

@@ -119,6 +119,27 @@
             "C"
           ]
         },
+        "hindsight": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "question": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "answer": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          "required": [
+            "question",
+            "answer"
+          ]
+        },
         "battle_name": {
           "type": "string",
           "minLength": 1
@@ -183,6 +204,7 @@
         "situation",
         "options",
         "answer",
+        "hindsight",
         "battle_name",
         "date_label",
         "decision",
@@ -244,24 +266,19 @@
           "minLength": 1
         },
         "value": {
-          "type": "number",
-          "exclusiveMinimum": 0
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 1000000
         },
         "low": {
-          "type": "number",
-          "exclusiveMinimum": 0
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 1000000
         },
         "high": {
-          "type": "number",
-          "exclusiveMinimum": 0
-        },
-        "min": {
-          "type": "number",
-          "exclusiveMinimum": 0
-        },
-        "max": {
-          "type": "number",
-          "exclusiveMinimum": 0
+          "type": "integer",
+          "minimum": 10,
+          "maximum": 1000000
         },
         "context": {
           "type": "string",
@@ -278,8 +295,6 @@
         "status",
         "question",
         "unit",
-        "min",
-        "max",
         "context"
       ],
       "oneOf": [

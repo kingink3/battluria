@@ -21,8 +21,8 @@ npm run preview
 - `npm run dev` starts Vite with drafts, including the seed cards.
 - `npm run validate` checks the three JSON decks, image files, numeric ranges and CC answer balance.
 - `npm test` runs the Vitest scoring, selection, content validation and Telegram detection tests.
-- `npm run build` type-checks and builds the checked cards into `dist/`. All seed cards are drafts,
-  so this edition currently opens with an empty deck.
+- `npm run build` type-checks and builds the checked cards into `dist/`. Which Century? has only
+  draft placeholders so far, so this edition offers Last Stand but not Run until real museum objects arrive.
 - `npm run preview` builds and serves a playable draft edition from `dist-preview/`.
   Use `npx vite preview` after `npm run build` to inspect the checked-only build.
 - `npm run build -- --include-drafts` produces the draft edition without starting a server.
@@ -77,7 +77,10 @@ A museum object card needs the museum's URL, date interval, image and CC0 or pub
 licence. The three schematic images shipped here are original CC0-1.0 development placeholders.
 Those cards have `placeholder: true`, `status: "draft"`, synthetic dates, and null museum metadata.
 
-The game remembers which cards have been shown per mechanic. In Last Stand, exhaustion is
+A battle's Count the Host cards are dealt only after its Commander's Call has been played, and
+`npm run validate` rejects a Count the Host answer that its Commander's Call already gives away.
+
+The game remembers which cards have been answered per mechanic. In Last Stand, exhaustion is
 measured within the cards eligible at the current difficulty cap. The starter deck has fewer
 than ten difficulty 1 cards, so eligible cards can cycle before the first difficulty increase.
 The two modes never put the same battle in consecutive turns.

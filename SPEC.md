@@ -31,14 +31,16 @@ Audience for v1: **history enthusiasts** (know Agincourt and Trafalgar, are not 
 
 ### 3.2 Last Stand (“Survival”)
 - Endless cards from all three mechanics, mixed at random.
-- Player has **3 lives**. A card is a **miss** when it scores below its miss threshold (see §4). Each miss costs a life.
-- Score = number of cards survived (also show total points).
-- Difficulty ramp: cards are drawn by `difficulty` field - cards 1-10 from difficulty 1, 11-25 from 1-2, 26+ from 1-3 (all difficulty levels are still within the enthusiast audience).
+- Player has **3 lives**. A card is a **miss** when it scores below 50 (see §4). Each miss costs a life.
+- Score = cards survived: every card answered while at least one life remains, so a miss that does not cost the last life still counts. Total points are shown too.
+- Difficulty ramp: cards are drawn by `difficulty` field - cards 1-10 from difficulty 1, 11-25 from 1-2, 26+ from 1-3. Within the allowed pool a card of the current tier is three times as likely as an easier one (all difficulty levels are still within the enthusiast audience).
+- Mechanic weights: Commander's Call 1, Count the Host 2, Which Century 2 (a wrong commander's decision is a sure miss, so it comes up less often).
 - End screen: cards survived, best Survival, unlocks.
 
 ### 3.3 Card selection rules (both modes)
-- Never repeat a card until the player has seen every card of that mechanic (track `seen` per mechanic; reset per mechanic when exhausted).
+- Never repeat a card until the player has seen every eligible card of that mechanic (track `seen` per mechanic; reset per mechanic when exhausted). A card counts as seen once it is answered.
 - Never show two cards about the same battle in a row.
+- A Count the Host card about a battle is dealt only after that battle's Commander's Call has been played (the battle is unlocked, or its CC came earlier in the same Run). CH cards with `battle_id: null` are always eligible.
 
 ---
 
@@ -47,11 +49,14 @@ Audience for v1: **history enthusiasts** (know Agincourt and Trafalgar, are not 
 ### 4.1 Commander’s Call (CC)
 - Screen: eyebrow with region · season · century (e.g. “Holy Land · Summer · 12th century”). The battle name is **hidden**.
 - Situation text (≤ 420 characters) + three options A/B/C (≤ 80 characters each).
-- Player taps an option → reveal screen: battle name and date, correct letter, one-line decision, outcome paragraph, sources (as links), illustration.
-- Scoring: correct = 100, wrong = 0. Miss threshold: < 100 (i.e. any wrong answer is a miss).
+- Step 1, "What did the commander do?": the player taps an option. The screen then shows whether it matched, the historical letter and the one-line decision.
+- Step 2, "Was it the right call?": a yes/no question from the card's `hindsight` field about how the decision turned out (e.g. "Did the army reach Tiberias?"). It is asked before the outcome is shown.
+- Reveal screen: battle name and date, both answers, outcome paragraph, sources (as links), illustration.
+- Scoring: 70 for the historical decision + 30 for the hindsight answer. Miss threshold: < 50 (i.e. a wrong decision is a miss, a wrong hindsight answer alone is not).
 
 ### 4.2 Count the Host (“How many were there?”) (CH)
-- Screen: question, unit (e.g. “ships of the line”, “days”, “km”), a numeric input with a slider. Slider is logarithmic between `min` and `max` from the card.
+- Screen: question, unit (e.g. “ships of the line”, “days”, “km”), a numeric input with a slider. The slider is logarithmic on one shared scale, 1-1,000,000, for every card, so its ends never hint at the answer.
+- No preset answer: the input starts empty, the slider thumb is hidden until touched, and Submit stays disabled until there is a valid number. The same applies to Which Century.
 - Answer is either an exact number (`value`) or a historians’ range (`low`-`high`).
 - Scoring:
   - Let target interval T = [low, high] (for exact, low = high = value).
@@ -84,7 +89,7 @@ Audience for v1: **history enthusiasts** (know Agincourt and Trafalgar, are not 
 
 ### 5.3 Timeline of Eras
 - Eight segments: 12th … 19th century.
-- Every card has a `century` field. Each correct answer (CC = 100, CH/WC ≥ 50) adds one mark to that century.
+- Every card has a `century` field. Each correct answer (any card scoring ≥ 50) adds one mark to that century.
 - A segment is **forged** at 10 marks (show it filled). Partial fill is shown proportionally.
 - Shown on the home screen as a horizontal engraved band.
 
@@ -106,7 +111,7 @@ Audience for v1: **history enthusiasts** (know Agincourt and Trafalgar, are not 
 
 Spread across centuries: aim for at least 15 cards per century, 12th-19th. Answer letters in CC must be balanced: no letter above 40%.
 
-Content is written by Claude in batches with 1-2 sources per card and spot-checked by Igor. **Codex does not write historical content.** For the build, use the seed files (8 CC cards, 4 CH cards) and placeholders for the rest.
+Content is written by Claude in batches with 1-2 sources per card and fact-checked by Claude against at least one non-Wikipedia source; Igor may spot-check. **Codex does not write historical content.** For the build, use the seed files (8 CC cards, 4 CH cards) and placeholders for the rest.
 
 ### 6.2 Files and schema
 
@@ -135,9 +140,15 @@ Shared fields on every card:
 }
 ```
 
-Commander’s Call extra fields: `eyebrow`, `situation`, `options` {A,B,C}, `answer`, `battle_name`, `date_label`, `decision`, `outcome`, `illustration` (path or null).
+Commander’s Call extra fields: `eyebrow`, `situation`, `options` {A,B,C}, `answer`, `hindsight` {`question`, `answer`: yes | no}, `battle_name`, `date_label`, `decision`, `outcome`, `illustration` (path or null).
 
-Count the Host extra fields: `question`, `unit`, `value` or `low`+`high`, `min`, `max`, `context`.
+Count the Host extra fields: `question`, `unit`, `value` or `low`+`high` (whole numbers, 10-1,000,000), `context`.
+
+Content rules for writers:
+- A card's numbers must not appear in its battle's Commander's Call (situation, options, decision, outcome, hindsight), as digits or words. Avoid near-giveaways too ("hundreds of", "twice your size").
+- Count the Host answers are real estimates: at least 10, no codes or serial numbers.
+- Commander's Call options should be of similar length. Where an adviser appears in the situation, the commander does not always go against the advice.
+- A card is `checked` only when its key facts are confirmed by at least one source other than Wikipedia.
 
 Which Century extra fields: `object_type`, `image`, `title`, `museum`, `object_url`, `date_label`, `year_low`, `year_high`, `licence`.
 
@@ -146,8 +157,10 @@ Fails the build if:
 - a card breaks the JSON Schema, or ids are not unique;
 - a card has no source (CC, CH) or no `object_url` + `licence` (WC);
 - a WC image file is missing, or its licence is not CC0 / public domain;
-- CC answer letters exceed 40% for any letter;
-- a CH card has `low > high`, or the answer lies outside `min`-`max`;
+- CC answer letters exceed 40% for any letter, or hindsight answers exceed 60% yes or no;
+- the right CC option is the single longest option in more than 40% of cards;
+- a CH card has `low > high`, an answer outside 10-1,000,000, or an answer that appears (as digits or words) in its battle's CC card;
+- a WC museum date range is wider than 50 years;
 - a card with `status: "draft"` is included in a production build.
 
 ---
@@ -185,6 +198,7 @@ Home (logo, Run, Last Stand, Codex, Timeline band, Settings) · Card (one per me
 - Vite + TypeScript, no UI framework (or Preact if needed). No backend.
 - Content loaded from the JSON files at build time.
 - Deploy: GitHub Pages with a custom domain (same setup as disc_central). Repo suggestion: `kingink3/battluria`.
+- Also runs as a Telegram Mini App from the same Pages build (Back button and safe areas handled; see README).
 - Accessibility: all controls reachable by keyboard; sliders have numeric inputs as an alternative; images have alt text (WC alt text must not give away the date).
 - Performance: first load ≤ 500 KB excluding images.
 

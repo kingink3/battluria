@@ -8,8 +8,6 @@
     "question": "How many ships of the line did Nelson bring to Trafalgar?",
     "unit": "ships of the line",
     "value": 27,
-    "min": 5,
-    "max": 200,
     "context": "He faced 33 French and Spanish ships of the line - and lost none of his own.",
     "sources": [
       {
@@ -17,7 +15,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-trafalgar-allied-ships",
@@ -28,8 +26,6 @@
     "question": "How many French and Spanish ships of the line sailed out to meet Nelson at Trafalgar?",
     "unit": "ships of the line",
     "value": 33,
-    "min": 5,
-    "max": 200,
     "context": "18 French and 15 Spanish, under Admiral Villeneuve.",
     "sources": [
       {
@@ -37,7 +33,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Trafalgar-European-history"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-constantinople-ships-overland",
@@ -47,18 +43,20 @@
     "difficulty": 2,
     "question": "In 1453 the Ottomans dragged ships over a hill into the Golden Horn. Roughly how many ships?",
     "unit": "ships",
-    "low": 70,
+    "low": 67,
     "high": 80,
-    "min": 2,
-    "max": 500,
-    "context": "Accounts differ, so any answer from 70 to 80 counts as exact.",
+    "context": "Accounts differ, so any answer from 67 to 80 counts as exact.",
     "sources": [
       {
         "title": "Charles Stanton, Medieval Maritime Warfare (2015)",
         "url": null
+      },
+      {
+        "title": "World History Encyclopedia - 1453: The Fall of Constantinople",
+        "url": "https://www.worldhistory.org/article/1180/the-fall-of-constantinople-in-1453/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-lepanto-escaped-galleys",
@@ -70,8 +68,6 @@
     "unit": "galleys",
     "low": 30,
     "high": 40,
-    "min": 1,
-    "max": 300,
     "context": "Accounts differ, so any answer from 30 to 40 counts as exact.",
     "sources": [
       {
@@ -79,7 +75,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Lepanto-1571"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-montgisard-king-age",
@@ -90,16 +86,18 @@
     "question": "How old was the leper king Baldwin IV when he beat Saladin at Montgisard?",
     "unit": "years",
     "value": 16,
-    "min": 5,
-    "max": 80,
     "context": "He had ruled without a regent for little more than a year.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Montgisard",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
+      },
+      {
+        "title": "Warhistory.org - Montgisard",
+        "url": "https://warhistory.org/2020/04/07/montgisard/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-montgisard-knights",
@@ -110,56 +108,18 @@
     "question": "According to William of Tyre, how many knights rode out with Baldwin IV before Montgisard?",
     "unit": "knights",
     "value": 375,
-    "min": 10,
-    "max": 20000,
     "context": "The Templars from Gaza and foot soldiers joined later; Saladin's army was many times larger.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Montgisard",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard"
-      }
-    ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-arsuf-days-to-jaffa",
-    "mechanic": "ch",
-    "battle_id": "arsuf-1191",
-    "century": 12,
-    "difficulty": 2,
-    "question": "How many days after the battle of Arsuf did Richard's army reach Jaffa?",
-    "unit": "days",
-    "value": 3,
-    "min": 1,
-    "max": 60,
-    "context": "Richard needed the port before any attempt on Jerusalem.",
-    "sources": [
+      },
       {
-        "title": "A History of the Crusades, vol. 2, ch. II (University of Wisconsin)",
-        "url": "https://search.library.wisc.edu/digital/A6YRA3XHH2ASDG8R/text/A4CBZSL5NHAYDJ8F"
+        "title": "Medievalists.net - Montgisard",
+        "url": "https://www.medievalists.net/?p=107404"
       }
     ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-stirling-bridge-abreast",
-    "mechanic": "ch",
-    "battle_id": "stirling-bridge-1297",
-    "century": 13,
-    "difficulty": 1,
-    "question": "How many horsemen could ride side by side over Stirling Bridge?",
-    "unit": "horsemen",
-    "value": 2,
-    "min": 1,
-    "max": 50,
-    "context": "A chronicler wrote that even two could scarcely ride side by side.",
-    "sources": [
-      {
-        "title": "Wikipedia - Battle of Stirling Bridge",
-        "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
-      }
-    ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-stirling-bridge-ford",
@@ -167,20 +127,21 @@
     "battle_id": "stirling-bridge-1297",
     "century": 13,
     "difficulty": 3,
-    "question": "A knight offered to lead the English over a ford upstream instead. How many horsemen could cross there at once?",
-    "unit": "horsemen",
-    "low": 60,
-    "high": 100,
-    "min": 2,
-    "max": 2000,
-    "context": "Accounts differ, so any answer from 60 to 100 counts as exact. The offer was refused.",
+    "question": "A knight offered to lead the English over a ford upstream instead. How many men abreast could cross there?",
+    "unit": "men abreast",
+    "context": "The war council turned the offer down as too risky.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Stirling Bridge",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge"
+      },
+      {
+        "title": "Historic Environment Scotland - Battle of Stirling Bridge",
+        "url": "https://portal.historicenvironment.scot/designation/BTL28"
       }
     ],
-    "status": "draft"
+    "status": "checked",
+    "value": 60
   },
   {
     "id": "ch-crecy-black-prince-age",
@@ -191,8 +152,6 @@
     "question": "How old was Edward the Black Prince when he fought at Crécy?",
     "unit": "years",
     "value": 16,
-    "min": 5,
-    "max": 80,
     "context": "He had been knighted on landing in France a few weeks before.",
     "sources": [
       {
@@ -204,27 +163,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy"
       }
     ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-grunwald-swords",
-    "mechanic": "ch",
-    "battle_id": "grunwald-1410",
-    "century": 15,
-    "difficulty": 1,
-    "question": "How many bare swords did the Grand Master's heralds bring to Jagiełło and Vytautas?",
-    "unit": "swords",
-    "value": 2,
-    "min": 1,
-    "max": 100,
-    "context": "They became the 'Grunwald Swords' and were kept as Polish treasures.",
-    "sources": [
-      {
-        "title": "Wikipedia - Grunwald Swords",
-        "url": "https://en.wikipedia.org/wiki/Grunwald_Swords"
-      }
-    ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-castillon-talbot-age",
@@ -234,11 +173,9 @@
     "difficulty": 2,
     "question": "Roughly how old was John Talbot when he died at Castillon?",
     "unit": "years",
-    "low": 65,
-    "high": 66,
-    "min": 15,
-    "max": 100,
-    "context": "Born around 1387, so any answer from 65 to 66 counts as exact.",
+    "low": 63,
+    "high": 69,
+    "context": "His birth year is uncertain, around 1384-1390, so any answer from 63 to 69 counts as exact.",
     "sources": [
       {
         "title": "Warfare History Network - Castillon",
@@ -256,8 +193,6 @@
     "question": "Jean Bureau's fortified camp at Castillon is said to have held how many guns?",
     "unit": "guns",
     "value": 300,
-    "min": 5,
-    "max": 5000,
     "context": "The figure comes from contemporary accounts; if true, the guns stood almost wheel to wheel.",
     "sources": [
       {
@@ -269,7 +204,7 @@
         "url": "https://www.longbow-archers.com/historycastillon.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-mohacs-king-age",
@@ -280,33 +215,11 @@
     "question": "How old was King Louis II of Hungary when he died at Mohács?",
     "unit": "years",
     "value": 20,
-    "min": 5,
-    "max": 80,
     "context": "His death ended the Jagiellonian line in Hungary and Bohemia.",
     "sources": [
       {
         "title": "Wikipedia - Louis II of Hungary",
         "url": "https://en.wikipedia.org/wiki/Louis_II_of_Hungary"
-      }
-    ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-armada-fireships",
-    "mechanic": "ch",
-    "battle_id": "gravelines-1588",
-    "century": 16,
-    "difficulty": 1,
-    "question": "How many fireships did the English send into the Armada off Calais?",
-    "unit": "fireships",
-    "value": 8,
-    "min": 1,
-    "max": 200,
-    "context": "Some Spanish letters counted seven, but most accounts say eight.",
-    "sources": [
-      {
-        "title": "Royal Museums Greenwich - Spanish Armada",
-        "url": "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
       }
     ],
     "status": "draft"
@@ -321,8 +234,6 @@
     "unit": "ships",
     "low": 60,
     "high": 70,
-    "min": 2,
-    "max": 1000,
     "context": "Counts differ, so any answer from 60 to 70 counts as exact. Royal Museums Greenwich gives 65 of about 150.",
     "sources": [
       {
@@ -330,7 +241,7 @@
         "url": "https://www.rmg.co.uk/stories/topics/spanish-armada-history-causes-timeline"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-naseby-new-model",
@@ -340,17 +251,20 @@
     "difficulty": 2,
     "question": "How many men did the New Model Army bring to Naseby?",
     "unit": "men",
-    "value": 14000,
-    "min": 500,
-    "max": 200000,
-    "context": "The king had only about half as many.",
+    "context": "Estimates differ, so any answer from 12,000 to 14,000 counts as exact. The king had far fewer.",
     "sources": [
       {
         "title": "Newcastle University - The Battle of Naseby",
         "url": "https://britishcivilwars.ncl.ac.uk/weapons-warfare/battles-sieges/the-battle-of-naseby/"
+      },
+      {
+        "title": "National Army Museum - Battle of Naseby",
+        "url": "https://www.nam.ac.uk/explore/battle-naseby"
       }
     ],
-    "status": "draft"
+    "status": "checked",
+    "low": 12000,
+    "high": 14000
   },
   {
     "id": "ch-vienna-siege-days",
@@ -362,8 +276,6 @@
     "unit": "days",
     "low": 57,
     "high": 60,
-    "min": 2,
-    "max": 1000,
     "context": "The siege began in mid-July; any answer from 57 to 60 counts as exact.",
     "sources": [
       {
@@ -375,7 +287,7 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-vienna-cavalry-charge",
@@ -386,8 +298,6 @@
     "question": "How many horsemen are said to have taken part in Sobieski's great charge at Vienna?",
     "unit": "horsemen",
     "value": 18000,
-    "min": 100,
-    "max": 500000,
     "context": "Often called the largest cavalry charge in history; the winged hussars led it.",
     "sources": [
       {
@@ -406,8 +316,6 @@
     "question": "How far did Marlborough march his army to reach the Danube in 1704?",
     "unit": "km",
     "value": 400,
-    "min": 10,
-    "max": 10000,
     "context": "About 250 miles, in five weeks.",
     "sources": [
       {
@@ -415,7 +323,7 @@
         "url": "https://www.nam.ac.uk/explore/battle-blenheim"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-poltava-swedes",
@@ -427,8 +335,6 @@
     "unit": "soldiers",
     "low": 16500,
     "high": 17000,
-    "min": 500,
-    "max": 500000,
     "context": "Accounts differ, so any answer from 16,500 to 17,000 counts as exact. Peter had several times more.",
     "sources": [
       {
@@ -451,8 +357,6 @@
     "question": "How high is the cliff Wolfe's men climbed at Anse-au-Foulon?",
     "unit": "metres",
     "value": 53,
-    "min": 2,
-    "max": 1000,
     "context": "They climbed it by night along a narrow path.",
     "sources": [
       {
@@ -460,7 +364,7 @@
         "url": "https://www.thecanadianencyclopedia.ca/en/article/battle-of-the-plains-of-abraham"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-quebec-minutes",
@@ -471,8 +375,6 @@
     "question": "How many minutes did the main fighting on the Plains of Abraham last?",
     "unit": "minutes",
     "value": 15,
-    "min": 1,
-    "max": 1440,
     "context": "Short enough to kill both commanders and decide Canada.",
     "sources": [
       {
@@ -480,7 +382,7 @@
         "url": "https://www.battlefields.org/learn/articles/conquering-continent-battle-quebec"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-moscow-occupation-days",
@@ -490,17 +392,16 @@
     "difficulty": 2,
     "question": "How many days did Napoleon's army occupy Moscow?",
     "unit": "days",
-    "value": 36,
-    "min": 1,
-    "max": 1000,
-    "context": "From 14 September to 19 October 1812.",
+    "context": "From 14 September to 19 October 1812: 35 or 36 days, depending on how you count.",
     "sources": [
       {
         "title": "Wikipedia - French occupation of Moscow",
         "url": "https://en.wikipedia.org/wiki/French_occupation_of_Moscow"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "low": 35,
+    "high": 36
   },
   {
     "id": "ch-grouchy-men",
@@ -512,16 +413,18 @@
     "unit": "men",
     "low": 32000,
     "high": 33000,
-    "min": 500,
-    "max": 500000,
     "context": "Accounts differ, so any answer from 32,000 to 33,000 counts as exact. He also had 80 guns.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Wavre",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Wavre"
+      },
+      {
+        "title": "War History Online - The Battle of Wavre",
+        "url": "https://www.warhistoryonline.com/napoleon/battle-wavre-ten-miles.html"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-grouchy-distance",
@@ -532,8 +435,6 @@
     "question": "How far was Grouchy from the Battle of Waterloo when he heard its guns?",
     "unit": "km",
     "value": 23,
-    "min": 1,
-    "max": 1000,
     "context": "A local notary told his staff exactly where the sound came from.",
     "sources": [
       {
@@ -552,8 +453,6 @@
     "question": "When the Light Brigade formed up again after the charge, how many men were still mounted?",
     "unit": "men",
     "value": 195,
-    "min": 2,
-    "max": 5000,
     "context": "About 670 had ridden down the valley some 25 minutes earlier.",
     "sources": [
       {
@@ -561,7 +460,7 @@
         "url": "https://www.pressreader.com/uk/bbc-history-magazine/20161201/281573765298569"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-light-brigade-men",
@@ -573,8 +472,6 @@
     "unit": "men",
     "low": 600,
     "high": 673,
-    "min": 10,
-    "max": 50000,
     "context": "Counts differ, so any answer from 600 to 673 counts as exact. Tennyson's poem says 'six hundred'.",
     "sources": [
       {
@@ -586,7 +483,7 @@
         "url": "https://en.wikipedia.org/wiki/Charge_of_the_Light_Brigade"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-picketts-charge-men",
@@ -597,8 +494,6 @@
     "question": "About how many Confederate infantrymen advanced in Pickett's Charge?",
     "unit": "men",
     "value": 12500,
-    "min": 100,
-    "max": 1000000,
     "context": "More than half of them were killed, wounded or captured.",
     "sources": [
       {
@@ -606,7 +501,7 @@
         "url": "https://www.battlefields.org/learn/articles/picketts-charge"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-little-bighorn-dead",
@@ -617,8 +512,6 @@
     "question": "How many soldiers, scouts and civilians of the 7th Cavalry's force died at the Little Bighorn?",
     "unit": "dead",
     "value": 268,
-    "min": 5,
-    "max": 50000,
     "context": "About 210 of them fell with Custer's own five companies.",
     "sources": [
       {
@@ -626,7 +519,7 @@
         "url": "https://home.nps.gov/libi/learn/a-chronology-of-the-battle-of-the-little-bighorn.htm"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-courtrai-spurs",
@@ -638,8 +531,6 @@
     "unit": "pairs of spurs",
     "low": 500,
     "high": 700,
-    "min": 5,
-    "max": 50000,
     "context": "Accounts differ, so any answer from 500 to 700 counts as exact. They were hung in a church in Courtrai.",
     "sources": [
       {
@@ -658,8 +549,6 @@
     "question": "How old was Richard III when he died at Bosworth?",
     "unit": "years",
     "value": 32,
-    "min": 10,
-    "max": 90,
     "context": "He was the last English king to fall in battle.",
     "sources": [
       {
@@ -667,7 +556,7 @@
         "url": "https://www.historyhit.com/the-significance-of-the-battle-of-bosworth/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-bosworth-plantagenet-years",
@@ -678,8 +567,6 @@
     "question": "Bosworth ended the Plantagenet dynasty. For how many years had it ruled England?",
     "unit": "years",
     "value": 331,
-    "min": 10,
-    "max": 3000,
     "context": "From Henry II in 1154 to Richard III in 1485.",
     "sources": [
       {
@@ -687,7 +574,7 @@
         "url": "https://www.historyhit.com/the-significance-of-the-battle-of-bosworth/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-otumba-horsemen",
@@ -698,8 +585,6 @@
     "question": "How many horsemen did Cortés have left at Otumba?",
     "unit": "horsemen",
     "value": 20,
-    "min": 1,
-    "max": 5000,
     "context": "About 440 Spaniards in all, plus allies from Tlaxcala.",
     "sources": [
       {
@@ -707,7 +592,7 @@
         "url": "https://warfarehistorynetwork.com/article/when-the-gods-die-the-battle-of-otumba/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-panipat-carts",
@@ -718,16 +603,18 @@
     "question": "How many carts did Babur tie together in front of his army at Panipat?",
     "unit": "carts",
     "value": 700,
-    "min": 5,
-    "max": 50000,
     "context": "Between the carts stood breastworks for his matchlockmen.",
     "sources": [
       {
         "title": "Wikipedia - First Battle of Panipat",
         "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      },
+      {
+        "title": "Britannica - Battles of Panipat",
+        "url": "https://www.britannica.com/topic/Battles-of-Panipat"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-panipat-elephants",
@@ -738,16 +625,18 @@
     "question": "How many war elephants did Ibrahim Lodi bring to Panipat?",
     "unit": "elephants",
     "value": 1000,
-    "min": 2,
-    "max": 100000,
     "context": "The noise of Babur's guns panicked them.",
     "sources": [
       {
         "title": "Wikipedia - First Battle of Panipat",
         "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+      },
+      {
+        "title": "Britannica - Battles of Panipat",
+        "url": "https://www.britannica.com/topic/Battles-of-Panipat"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-nagashino-gunners",
@@ -758,8 +647,6 @@
     "question": "How many matchlock gunners did Oda Nobunaga put behind the palisade at Nagashino?",
     "unit": "gunners",
     "value": 3000,
-    "min": 10,
-    "max": 500000,
     "context": "They fired in volleys as the cavalry came up to the fence.",
     "sources": [
       {
@@ -767,7 +654,7 @@
         "url": "https://www.britannica.com/event/Battle-of-Nagashino"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rocroi-enghien-age",
@@ -778,29 +665,7 @@
     "question": "How old was the Duke of Enghien when he won at Rocroi?",
     "unit": "years",
     "value": 21,
-    "min": 5,
-    "max": 90,
     "context": "He later became known as the Great Condé.",
-    "sources": [
-      {
-        "title": "Wikipedia - Battle of Rocroi",
-        "url": "https://en.wikipedia.org/wiki/Battle_of_Rocroi"
-      }
-    ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-rocroi-tercio-years",
-    "mechanic": "ch",
-    "battle_id": "rocroi-1643",
-    "century": 17,
-    "difficulty": 3,
-    "question": "For roughly how many years had the Spanish tercios dominated European battlefields before Rocroi?",
-    "unit": "years",
-    "value": 120,
-    "min": 2,
-    "max": 2000,
-    "context": "Rocroi is often called the graveyard of their legend.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Rocroi",
@@ -818,8 +683,6 @@
     "question": "Ottoman losses at Zenta ran to tens of thousands. How many Imperial soldiers were killed?",
     "unit": "killed",
     "value": 430,
-    "min": 5,
-    "max": 100000,
     "context": "Some 1,600 more were wounded, according to the Austria-Forum figures.",
     "sources": [
       {
@@ -827,7 +690,7 @@
         "url": "https://austria-forum.org/af/AEIOU/Zenta/Zenta_english"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-culloden-dead",
@@ -838,8 +701,6 @@
     "question": "About 1,300 men were killed at Culloden. Roughly how many of them were Jacobites?",
     "unit": "killed",
     "value": 1250,
-    "min": 10,
-    "max": 100000,
     "context": "The battle lasted less than an hour.",
     "sources": [
       {
@@ -847,7 +708,7 @@
         "url": "https://www.nts.org.uk/Culloden/PPF/TheBattle/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rossbach-minutes",
@@ -858,16 +719,18 @@
     "question": "How long did the Battle of Rossbach last?",
     "unit": "minutes",
     "value": 90,
-    "min": 2,
-    "max": 5000,
     "context": "Frederick beat an army twice the size of his own.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Rossbach",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      },
+      {
+        "title": "Warhistory.org - Rossbach",
+        "url": "https://warhistory.org/2019/02/07/rossbach/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rossbach-prussian-dead",
@@ -878,16 +741,18 @@
     "question": "How many Prussians were killed at Rossbach?",
     "unit": "killed",
     "value": 169,
-    "min": 5,
-    "max": 100000,
     "context": "The allies lost about 10,000 killed, wounded and captured.",
     "sources": [
       {
         "title": "Wikipedia - Battle of Rossbach",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach"
+      },
+      {
+        "title": "Warfare History Network - The Battle of Leuthen",
+        "url": "https://warfarehistorynetwork.com/article/the-battle-of-leuthen-covered-in-glory/"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-nile-french-ships",
@@ -898,8 +763,6 @@
     "question": "How many French ships of the line lay at anchor in Aboukir Bay?",
     "unit": "ships of the line",
     "value": 13,
-    "min": 2,
-    "max": 500,
     "context": "Nelson attacked them with fourteen.",
     "sources": [
       {
@@ -907,7 +770,7 @@
         "url": "https://www.britannica.com/event/Battle-of-the-Nile"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-nile-orient-guns",
@@ -918,36 +781,18 @@
     "question": "How many guns did the French flagship L'Orient carry?",
     "unit": "guns",
     "value": 120,
-    "min": 5,
-    "max": 2000,
     "context": "She blew up at about ten at night.",
     "sources": [
       {
         "title": "Wikipedia - Mediterranean campaign of 1798",
         "url": "https://en.wikipedia.org/wiki/Mediterranean_campaign_of_1798"
-      }
-    ],
-    "status": "draft"
-  },
-  {
-    "id": "ch-copenhagen-signal",
-    "mechanic": "ch",
-    "battle_id": "copenhagen-1801",
-    "century": 19,
-    "difficulty": 3,
-    "question": "What number was Parker's signal 'discontinue the action' at Copenhagen?",
-    "unit": "signal number",
-    "value": 39,
-    "min": 1,
-    "max": 500,
-    "context": "Nelson kept signal 16, 'engage the enemy more closely', flying instead.",
-    "sources": [
+      },
       {
-        "title": "The Spectator archive - Making attack decisions (1972)",
-        "url": "https://archive.spectator.co.uk/article/17th-june-1972/17/making-attack-decisions"
+        "title": "Britannica - Battle of the Nile",
+        "url": "https://www.britannica.com/event/Battle-of-the-Nile"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-borodino-guard",
@@ -958,16 +803,18 @@
     "question": "How many men were in the Imperial Guard that Napoleon held back at Borodino?",
     "unit": "men",
     "value": 20000,
-    "min": 100,
-    "max": 1000000,
     "context": "About 10,000 other fresh troops were also kept out of the fight.",
     "sources": [
       {
         "title": "Britannica - Battle of Borodino",
         "url": "https://www.britannica.com/event/Battle-of-Borodino"
+      },
+      {
+        "title": "Britannica - Battle of Borodino (print)",
+        "url": "https://www.britannica.com/print/article/74349"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-chancellorsville-jackson-men",
@@ -978,8 +825,6 @@
     "question": "How many men did Stonewall Jackson take on his flank march at Chancellorsville?",
     "unit": "men",
     "value": 28000,
-    "min": 100,
-    "max": 1000000,
     "context": "Lee kept only about 15,000 to face Hooker's front.",
     "sources": [
       {
@@ -987,7 +832,7 @@
         "url": "https://www.history.com/articles/battle-of-chancellorsville"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-chancellorsville-hooker-army",
@@ -998,10 +843,8 @@
     "question": "Lee had about 60,000 men at Chancellorsville. Roughly how many did Hooker have?",
     "unit": "men",
     "low": 115000,
-    "high": 130000,
-    "min": 1000,
-    "max": 5000000,
-    "context": "Accounts differ, so any answer from 115,000 to 130,000 counts as exact.",
+    "high": 134000,
+    "context": "Accounts differ, so any answer from 115,000 to 134,000 counts as exact.",
     "sources": [
       {
         "title": "Britannica - Battle of Chancellorsville",
@@ -1012,7 +855,7 @@
         "url": "https://www.history.com/articles/battle-of-chancellorsville"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rorkes-drift-vcs",
@@ -1023,8 +866,6 @@
     "question": "How many Victoria Crosses were awarded for the defence of Rorke's Drift?",
     "unit": "Victoria Crosses",
     "value": 11,
-    "min": 1,
-    "max": 500,
     "context": "Five Distinguished Conduct Medals were awarded too.",
     "sources": [
       {
@@ -1032,7 +873,7 @@
         "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   },
   {
     "id": "ch-rorkes-drift-zulus",
@@ -1044,8 +885,6 @@
     "unit": "warriors",
     "low": 3000,
     "high": 4000,
-    "min": 100,
-    "max": 1000000,
     "context": "Some accounts give 3,000 to 4,000; the National Army Museum says 4,000.",
     "sources": [
       {
@@ -1053,6 +892,6 @@
         "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
       }
     ],
-    "status": "draft"
+    "status": "checked"
   }
 ]
