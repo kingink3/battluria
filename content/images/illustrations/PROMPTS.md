@@ -211,6 +211,37 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
 
+## cc-zenta-1697
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Zenta, 1697. At sunset, show a broad river from an elevated viewpoint on the near bank. A continuous wooden pontoon bridge, visibly resting on a regular row of small boats, runs diagonally from the lower middle toward the far shore. A dense crowd of late-17th-century soldiers and several horse-drawn wooden wagons fills the narrow deck. An attacking army surges into the open near-bank foreground from one side. Leave open water beside the bridge and use pale reflected sunset light and layered silhouettes to distinguish the bridge, crowd and banks clearly. Show the commotion at landscape scale.
+```
+
+## cc-culloden-1746
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Culloden, 1746. On a broad, cold, boggy moor, Highland clansmen in period coats, bonnets and tartan plaids charge from the near left across uneven ground broken by puddles and reed tufts. Show their forward movement mostly from behind and from the side. Across the middle distance, a long steady line of 18th-century infantry stands in formation, partly veiled by pale clouds of field cannon smoke. Keep the open ground between the groups legible and the horizon low under a grey, windswept sky. Work at landscape scale with anonymous figures.
+```
+
+## cc-rossbach-1757
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Rossbach, 1757. From a slightly elevated side view, a mass of mid-18th-century cavalry pours over a low grassy ridge and down its gentle slope. Below them, long parallel marching columns of infantry and a few baggage wagons follow the same road across the open countryside. Put the ridgeline and road on opposing diagonals so the descending horsemen and extended columns read as separate masses within one landscape. Light dust hangs over the road, with distant fields and low hills fading through fine hatching. Use small anonymous faces and no close-up fighting.
+```
+
+## cc-nile-1798
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with extremely fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the line density, atmospheric depth and open highlights of the two attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognisable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Battle of the Nile, 1798. Wooden ships of the line lie at anchor across a wide sheltered bay at night, with bare yards and furled sails on the intact ships. From a viewpoint low across the dark water, show one warship in the middle distance breaking into a huge luminous blast amid rolling smoke, still identifiable as a ship. The explosion silhouettes the nearer anchored ships and their fine rigging, and its reflected light breaks into long ripples across the foreground. Keep a low distant shore under the dark sky. Render the brightest blast and reflections as open paper, with the night cut into dense black hatching. Use a broad view with no close-up figures.
+
 ## cc-otumba-1520
 
 ```text
