@@ -168,7 +168,7 @@
     "battle_name": "Battle of Lepanto",
     "date_label": "7 October 1571",
     "decision": "Don John of Austria had the spurs cut away.",
-    "outcome": "A practical fix that also sent a message: there was no going back. The Holy League destroyed most of the Ottoman fleet; Only Uluch Ali got away, with part of his wing.",
+    "outcome": "A practical fix that also sent a message: there was no going back. The Holy League destroyed most of the Ottoman fleet; only Uluch Ali got away, with part of his wing.",
     "illustration": "images/illustrations/cc-lepanto-1571.webp",
     "sources": [
       {
@@ -447,7 +447,7 @@
     },
     "battle_name": "Battle of Crécy",
     "date_label": "26 August 1346",
-    "decision": "Edward III made a stand on the hillside his men-at-arms fighting on foot alongside the archers.",
+    "decision": "Edward III made a stand on the hillside, his men-at-arms fighting on foot alongside the archers.",
     "outcome": "The French attacked uphill in waves. Arrow fire broke up charge after charge; the few that reached the line were beaten off on foot, and the French army was defeated with heavy losses among its nobles.",
     "illustration": "images/illustrations/cc-crecy-1346.webp",
     "sources": [
@@ -1037,7 +1037,7 @@
     "date_label": "16 July 1212",
     "decision": "Alfonso VIII and his allies took the hidden route over the Sierra Morena.",
     "outcome": "The army came down onto the plain beside the caliph's camp. Days later the Christian kings attacked and broke the Almohad army, a turning point of the Reconquista.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-las-navas-de-tolosa-1212.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of Las Navas de Tolosa",
@@ -1072,7 +1072,7 @@
     "date_label": "11 July 1302",
     "decision": "Robert of Artois pulled back his foot soldiers and sent the knights charging across the ditches.",
     "outcome": "The horses floundered in the streams and soft ground. The Flemish militia closed in and pulled the knights down; Robert of Artois and many nobles died. The townsmen hung the knights' golden spurs in a church.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-courtrai-1302.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of the Golden Spurs",
@@ -1111,7 +1111,7 @@
     "date_label": "25 September 1396",
     "decision": "The French knights insisted on leading the attack, and the king gave way.",
     "outcome": "The knights charged ahead of the main army into Ottoman infantry behind sharpened stakes, then were hit by the sultan's reserve cavalry. Most were killed or captured, and the crusade was destroyed.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-nicopolis-1396.webp",
     "sources": [
       {
         "title": "Britannica - Battle of Nicopolis",
@@ -1146,7 +1146,7 @@
     "date_label": "22 August 1485",
     "decision": "Richard III led his household cavalry in a charge straight at Henry Tudor.",
     "outcome": "Richard cut down Henry's standard-bearer and got close. Then Sir William Stanley's men attacked his flank, cut him off and killed him. He was the last English king to die in battle.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-bosworth-1485.webp",
     "sources": [
       {
         "title": "World History Encyclopedia - Battle of Bosworth",
@@ -1181,7 +1181,7 @@
     "date_label": "7 July 1520",
     "decision": "Hernán Cortés and a few riders charged at the Aztec commander and his standard.",
     "outcome": "The commander was killed and his standard taken. Without it the Aztec army lost its direction and scattered, and Cortés reached his allies in Tlaxcala to rebuild his army.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-otumba-1520.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of Otumba",
@@ -1220,7 +1220,7 @@
     "date_label": "21 April 1526",
     "decision": "Babur chained carts together into a long barrier, with gaps for his matchlockmen and guns.",
     "outcome": "The sultan's army crowded against the carts while guns fired from the front and horse archers struck its flanks and rear. The noise panicked the elephants, Ibrahim Lodi was killed, and Mughal rule in India began.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-panipat-1526.webp",
     "sources": [
       {
         "title": "Wikipedia - First Battle of Panipat",
@@ -1254,8 +1254,8 @@
     "battle_name": "Battle of Nagashino",
     "date_label": "28 June 1575",
     "decision": "Oda Nobunaga built a long fence of stakes facing the plain and placed his gunners behind it in ranks.",
-    "outcome": "The Takeda cavalry charged, and was met by volley fire at the fence. The fighting lasted into the afternoon before the Takeda broke, and Oda's rise to unify Japan looked certain.",
-    "illustration": null,
+    "outcome": "The Takeda cavalry charged and was met by volley fire at the fence. The fighting lasted into the afternoon before the Takeda broke, and Oda's rise to unify Japan looked certain.",
+    "illustration": "images/illustrations/cc-nagashino-1575.webp",
     "sources": [
       {
         "title": "Britannica - Battle of Nagashino",
@@ -1290,7 +1290,7 @@
     "date_label": "19 May 1643",
     "decision": "The Duke of Enghien swept his cavalry behind the Spanish lines.",
     "outcome": "The French horse dispersed the rest of the Spanish cavalry, and the famous infantry squares were left alone in the centre. After hours of fighting they gave way, and Rocroi ended the legend that the tercios could not be beaten.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-rocroi-1643.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of Rocroi",
@@ -1325,7 +1325,7 @@
     "date_label": "11 September 1697",
     "decision": "Prince Eugene of Savoy attacked the Ottoman army while it was halfway across the Tisza.",
     "outcome": "The troops left on the near bank were trapped against the river. The grand vizier was killed, the sultan watched from the far bank and then fled, and the Ottoman army was scattered for very light losses.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-zenta-1697.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of Zenta",
@@ -1364,7 +1364,7 @@
     "date_label": "16 April 1746",
     "decision": "Charles Edward Stuart chose to give battle on Drummossie Moor.",
     "outcome": "Government cannon tore into the waiting Highlanders before they charged across the boggy ground. The battle was over in less than an hour, and the rising was crushed.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-culloden-1746.webp",
     "sources": [
       {
         "title": "National Army Museum - Battle of Culloden",
@@ -1403,7 +1403,7 @@
     "date_label": "5 November 1757",
     "decision": "Frederick the Great moved his army behind the ridge, hidden from the enemy.",
     "outcome": "The allies thought the Prussians were retreating. Then guns opened from the hill and the Prussian cavalry came over the ridge into their marching columns. The battle was over before dark, at small cost to Frederick.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-rossbach-1757.webp",
     "sources": [
       {
         "title": "Wikipedia - Battle of Rossbach",
@@ -1442,7 +1442,7 @@
     "date_label": "1 August 1798",
     "decision": "Nelson attacked at once, and Captain Foley led the way around the head of the French line.",
     "outcome": "Several British ships sailed inside the anchored line and fired into the unprepared side. The French flagship L'Orient blew up, and almost the whole French fleet was destroyed or captured, leaving Bonaparte stranded in Egypt.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-nile-1798.webp",
     "sources": [
       {
         "title": "Britannica - Battle of the Nile",
@@ -1477,7 +1477,7 @@
     "date_label": "2 April 1801",
     "decision": "Nelson kept his signal for close action flying and ignored Parker's order.",
     "outcome": "His captains followed him, and by mid-afternoon the Danish line was nearly beaten; a truce followed. A famous story, probably a legend, says he put the telescope to his blind eye and did not see the signal.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-copenhagen-1801.webp",
     "sources": [
       {
         "title": "History Today - Nelson's Victory at Copenhagen",
@@ -1512,7 +1512,7 @@
     "date_label": "7 September 1812",
     "decision": "Napoleon refused to commit the Imperial Guard.",
     "outcome": "The next day the Russian army withdrew in good order. Napoleon held the field and marched on to Moscow, but the army he had failed to destroy came back to haunt his retreat.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-borodino-1812.webp",
     "sources": [
       {
         "title": "Britannica - Battle of Borodino",
@@ -1551,7 +1551,7 @@
     "date_label": "30 April - 6 May 1863",
     "decision": "Lee divided his army again and sent Stonewall Jackson around the Union right.",
     "outcome": "Jackson's men came out of the woods in the evening and rolled up the Union flank. Hooker's army withdrew across the river, but Jackson was mortally wounded by his own soldiers that night.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-chancellorsville-1863.webp",
     "sources": [
       {
         "title": "American Battlefield Trust - Chancellorsville",
@@ -1586,7 +1586,7 @@
     "date_label": "22-23 January 1879",
     "decision": "Chard and Bromhead, persuaded by Commissary Dalton, stayed and fortified the post.",
     "outcome": "Behind walls of mealie bags and biscuit boxes the garrison held off a far larger Zulu force through the night. Seventeen defenders died, and the defence became one of the most decorated actions in British history.",
-    "illustration": null,
+    "illustration": "images/illustrations/cc-rorkes-drift-1879.webp",
     "sources": [
       {
         "title": "National Army Museum - Defence of Rorke's Drift",
