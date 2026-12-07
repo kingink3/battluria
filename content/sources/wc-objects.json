@@ -1,0 +1,285 @@
+{
+  "note": "Which Century? batch 1, selected by Claude 2026-12-07 from the Cleveland Museum of Art Open Access API (cc0=1). Dates must be re-read from the API: year_low = creation_date_earliest, year_high = creation_date_latest.",
+  "objects": [
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1923.1121",
+      "object_url": "https://clevelandart.org/art/1923.1121",
+      "object_type": "Sword",
+      "difficulty": 3,
+      "expected_date": "1345-1355"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1921.1252",
+      "object_url": "https://clevelandart.org/art/1921.1252",
+      "object_type": "Sword",
+      "difficulty": 3,
+      "expected_date": "1395-1405"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1923.1119",
+      "object_url": "https://clevelandart.org/art/1923.1119",
+      "object_type": "Helmet visor",
+      "difficulty": 2,
+      "expected_date": "1395-1405"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1645",
+      "object_url": "https://clevelandart.org/art/1916.1645",
+      "object_type": "Mitten gauntlet",
+      "difficulty": 2,
+      "expected_date": "c. 1450"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1919",
+      "object_url": "https://clevelandart.org/art/1916.1919",
+      "object_type": "Kettle hat",
+      "difficulty": 2,
+      "expected_date": "c. 1460"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1551",
+      "object_url": "https://clevelandart.org/art/1916.1551",
+      "object_type": "Armet",
+      "difficulty": 2,
+      "expected_date": "c. 1460-75"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1725",
+      "object_url": "https://clevelandart.org/art/1916.1725",
+      "object_type": "Crossbow",
+      "difficulty": 2,
+      "expected_date": "c. 1460-70"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1565",
+      "object_url": "https://clevelandart.org/art/1916.1565",
+      "object_type": "Kettle hat",
+      "difficulty": 3,
+      "expected_date": "c. 1475-1500"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1556",
+      "object_url": "https://clevelandart.org/art/1916.1556",
+      "object_type": "Halberd",
+      "difficulty": 2,
+      "expected_date": "c. 1480-1500"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2012.39",
+      "object_url": "https://clevelandart.org/art/2012.39",
+      "object_type": "Cabacete (helmet)",
+      "difficulty": 2,
+      "expected_date": "c. 1480s-90s"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2014.393",
+      "object_url": "https://clevelandart.org/art/2014.393",
+      "object_type": "Sallet with visor",
+      "difficulty": 1,
+      "expected_date": "c. 1490-1500"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2012.38",
+      "object_url": "https://clevelandart.org/art/2012.38",
+      "object_type": "Field armour",
+      "difficulty": 1,
+      "expected_date": "c. 1510-15"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1642",
+      "object_url": "https://clevelandart.org/art/1916.1642",
+      "object_type": "Burgonet",
+      "difficulty": 2,
+      "expected_date": "c. 1510-40"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1526",
+      "object_url": "https://clevelandart.org/art/1916.1526",
+      "object_type": "Half shaffron (horse head defence)",
+      "difficulty": 2,
+      "expected_date": "1545-1555"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1804.a",
+      "object_url": "https://clevelandart.org/art/1916.1804.a",
+      "object_type": "Burgonet",
+      "difficulty": 2,
+      "expected_date": "1560-1570"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1504",
+      "object_url": "https://clevelandart.org/art/1916.1504",
+      "object_type": "Round shield",
+      "difficulty": 2,
+      "expected_date": "1565-1575"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1508",
+      "object_url": "https://clevelandart.org/art/1916.1508",
+      "object_type": "Two-handed sword",
+      "difficulty": 2,
+      "expected_date": "1574"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.672",
+      "object_url": "https://clevelandart.org/art/1916.672",
+      "object_type": "Wheel-lock pistol",
+      "difficulty": 1,
+      "expected_date": "1578"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1085",
+      "object_url": "https://clevelandart.org/art/1916.1085",
+      "object_type": "Morion",
+      "difficulty": 1,
+      "expected_date": "1580-1590"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2012.37",
+      "object_url": "https://clevelandart.org/art/2012.37",
+      "object_type": "Cuirassier armour",
+      "difficulty": 1,
+      "expected_date": "1595-1625"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2013.50",
+      "object_url": "https://clevelandart.org/art/2013.50",
+      "object_type": "Helmet",
+      "difficulty": 2,
+      "expected_date": "1595-1625"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1919.65",
+      "object_url": "https://clevelandart.org/art/1919.65",
+      "object_type": "Wheel-lock rifle",
+      "difficulty": 2,
+      "expected_date": "1618"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1923.1063",
+      "object_url": "https://clevelandart.org/art/1923.1063",
+      "object_type": "Pikeman's armour",
+      "difficulty": 1,
+      "expected_date": "1615-1635"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1782",
+      "object_url": "https://clevelandart.org/art/1916.1782",
+      "object_type": "Wheel-lock rifle",
+      "difficulty": 3,
+      "expected_date": "1630-1650"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1810",
+      "object_url": "https://clevelandart.org/art/1916.1810",
+      "object_type": "Cup-hilted rapier",
+      "difficulty": 2,
+      "expected_date": "1645-1655"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.52",
+      "object_url": "https://clevelandart.org/art/1916.52",
+      "object_type": "Pair of flintlock pistols",
+      "difficulty": 2,
+      "expected_date": "1665-1675"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1659",
+      "object_url": "https://clevelandart.org/art/1916.1659",
+      "object_type": "Plug bayonet",
+      "difficulty": 2,
+      "expected_date": "1685-1695"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.828",
+      "object_url": "https://clevelandart.org/art/1916.828",
+      "object_type": "Matchlock musket",
+      "difficulty": 3,
+      "expected_date": "1700-1710"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.50.1",
+      "object_url": "https://clevelandart.org/art/1916.50.1",
+      "object_type": "Flintlock pistol",
+      "difficulty": 2,
+      "expected_date": "1700-1725"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.693",
+      "object_url": "https://clevelandart.org/art/1916.693",
+      "object_type": "Basket-hilted broadsword",
+      "difficulty": 3,
+      "expected_date": "1700-1725"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "2007.164",
+      "object_url": "https://clevelandart.org/art/2007.164",
+      "object_type": "Parade halberd",
+      "difficulty": 3,
+      "expected_date": "1717"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1951.352",
+      "object_url": "https://clevelandart.org/art/1951.352",
+      "object_type": "Partisan",
+      "difficulty": 3,
+      "expected_date": "1729-1732"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1094",
+      "object_url": "https://clevelandart.org/art/1916.1094",
+      "object_type": "Small sword",
+      "difficulty": 2,
+      "expected_date": "1745-1765"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.1095",
+      "object_url": "https://clevelandart.org/art/1916.1095",
+      "object_type": "Court sword",
+      "difficulty": 2,
+      "expected_date": "1785-1795"
+    },
+    {
+      "museum": "Cleveland Museum of Art",
+      "accession_number": "1916.49",
+      "object_url": "https://clevelandart.org/art/1916.49",
+      "object_type": "Flintlock pistol",
+      "difficulty": 2,
+      "expected_date": "1788"
+    }
+  ]
+}
