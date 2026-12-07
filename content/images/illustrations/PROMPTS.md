@@ -226,3 +226,11 @@ Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal 
 
 Panipat, 1526. A broad view across a flat northern Indian plain. In the foreground, a line of wooden carts linked with plainly visible chains stretches across the field, with period cannon in gaps between the carts. War elephants charge through pale gun smoke in the middle ground, their outlines visible through the drifting banks. Contrast crisp foreground wheels and chains with the soft smoke and sparse distant horizon. Keep the carts, cannon and elephants easy to distinguish.
 ```
+
+## cc-nagashino-1575
+
+```text
+Create one full-bleed landscape 3:2 illustration at 1536 × 1024 for the reveal screen of an illustrated history game. Render it as a 17th- to 19th-century copperplate book engraving. Use fine incised hatching and cross-hatching, black ink on off-white paper, and strictly monochromatic values. Match the attached Battluria engravings in line density, atmospheric depth, contrast and open highlights. Use the references for style only. Evocative historical illustration with anonymous figures. No identifiable portraits of real commanders, injury detail, gore, borders, text, readable lettering on flags, logos or signatures.
+
+Nagashino, 1575. A wide view of a Japanese valley with a small stream and a low zigzag wooden palisade. Rows of anonymous matchlock gunners fire from behind the palisade, with thin wisps of pale powder smoke. Across the open ground, mounted warriors charge through the shallow water, their horses splashing at the ford. Make the stream, riders, palisade and rank of gunners distinct at a glance. Use fine contour lines on the grassy banks and soften distant trees and hills with light hatching.
+```
