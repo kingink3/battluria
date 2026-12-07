@@ -76,11 +76,18 @@ Use the two supplied Battluria engravings as references for the density and scal
 Montgisard, 1177. Armoured knights charge down a low hill into a scattered army camp of tents and baggage, with dust in the air. View the slope from the side so the descending horsemen, loose tent rows and dropped baggage are all legible. Let light airborne dust separate the darker horsemen from the far camp. Use a wide view with no central portrait.
 ```
 
-## cc-arsuf-1191
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
 Moscow, 1812. A great city burns at night, seen across a wide river. Onion domes and a long fortress wall stand out in silhouette against pale flame and rolling smoke. Let the smoke drift out over the river and render broken firelight reflections with sparse etched lines. Keep the city and the river legible at card size.
+
+## cc-arsuf-1191
+
+```text
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the delicate line density, atmospheric depth and open highlights of the attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognizable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
+
+Arsuf, 1191. A wide, elevated oblique view along a medieval coastal march. Keep the sea at the extreme left and leave a broad, conspicuously empty strip of dry beach between the surf and the first horse. Put the mounted knights wholly on dry sand in the middle of the long marching column, with the horses' hooves and dry footprints visible. Along the inland right edge of the column, a continuous wall of foot soldiers carries shields and crossbows. It clearly separates the knights from the opposing horse archers, who circle on the dunes at right with bows raised. Wooded hills rise farther inland. Compose the sea, the empty beach, the mounted column, the infantry wall and the dunes as distinct parallel bands receding diagonally into the distance.
 ```
+
 
 ## cc-wavre-1815
 Naseby, 1645. Cavalry wheels to strike the flank of an infantry block of pikes and muskets on a ridge. In a sweeping, elevated view of rolling English farmland, show the arcing movement of the riders in the foreground and the dense, upright silhouettes of pikes along the ridge. Use a little pale gun smoke to separate the ranks. The armies and landscape are the focus.
@@ -89,15 +96,6 @@ Use the two attached existing engravings as style references for the density of 
 ```
 
 ## cc-vienna-1683
-
-```text
-Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore.
-
-Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
-
-Arsuf, 1191. A long medieval army column marches beside the sea. Show the shoreline obliquely from above with four distinct bands from left to right: white surf, mounted knights close to the surf, a long continuous infantry wall with shields facing inland, and separate horse archers circling across the dunes farther inland. The dark infantry wall is visibly between the protected knights and the distant horse archers. All marchers recede together diagonally into the distance. Use flowing shoreline curves and light sea haze.
-```
-
 ## cc-mohi-1241
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
@@ -162,12 +160,14 @@ Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of
 Use the two supplied Battluria engravings as references for the density and scale of the fine lines, atmospheric depth, and monochrome printing texture. Create a new composition for this scene.
 
 Crécy, 1346. On a gentle slope at dusk a compact center of knights fights on foot, with ranks of longbow archers clearly visible on both wings. Armoured mounted knights charge uphill from the lower foreground toward them. A single small wooden windmill is silhouetted on the ridge against a strip of fading light. Use a broad, slightly elevated view from below and off to the side, with the defenders' three groups readable across the slope and the cavalry ascending toward them. Express dusk using dense hatching and pale openings in the sky.
+```
+
 ## cc-grunwald-1410
 
 ```text
-Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the delicate line density, atmospheric depth and open highlights of the attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognizable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
 
-Grunwald, 1410. Two mounted heralds at the edge of a forest present two bare swords, one in each herald's hand, to a mounted king. Frame the three anonymous medieval figures in profile or from behind. Beyond them, a great army waits in an open field under harsh summer light, its distant ranks fading into heat haze.
+Grunwald, 1410. A medieval king on horseback calmly receives a ceremonial challenge at the edge of a forest. In a wide three-quarter view, two mounted heralds sit upright in relaxed saddles facing him from several paces away, each holding one bare straight sword upright like a ceremonial standard. Both blades are vertical and both points face the sky. The king's hands remain low on the reins and his cloak is plain, with no fleur-de-lis. Behind the three figures, a great army waits in ranks across an open sunlit field, with the treeline to one side and clear daylight separating the riders from the distant ranks.
 ```
 
 ## cc-castillon-1453
@@ -189,17 +189,20 @@ Pavia, 1525. Heavy cavalry charges through a walled park among widely spaced tre
 ## cc-mohacs-1526
 
 ```text
-Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the delicate line density, atmospheric depth and open highlights of the attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognizable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
 
-Mohács, 1526. Compose a wide elevated panorama in broadside view. A broad marsh with crooked dark channels and reeds fills the entire empty foreground. In the right middle distance, a long band of small heavy cavalry silhouettes gallops from right to left toward distant rows of cannon and infantry near the left horizon. A river catches the light in the far distance. Keep the riders small and entirely in the middle distance, with no figure or horse in the foreground. Use long horizontal layers of land and sky, a pale bank of clouds, and several isolated low puffs of smoke over the far left.
+Mohács, 1526. A broad marshy plain beside a river, seen from a slightly raised broadside viewpoint close to the battle. Fill the middle of the image with large, legible ranks of heavily armoured cavalry charging across the plain toward a long opposing line of field cannon and infantry behind wagons. Show both formations at comparable scale, separated by a short stretch of open ground. Let pale gun smoke drift up from the cannon while leaving wheels, wagon sides and silhouettes distinct. Confine reeds and pools of water to a narrow foreground strip along the bottom edge, and let a distant river trace the horizon.
 ```
 
 ## cc-gravelines-1588
 
 ```text
-Create one landscape 3:2 illustration, 1536×1024 pixels, for the reveal page of an illustrated history game. Evoke a 17th-19th-century copperplate book engraving with fine incised line hatching, closely spaced cross-hatching, and black ink on off-white paper. Strictly monochrome, with tonal values produced by the lines and open paper. Make it atmospheric and evocative without presenting it as a documentary reconstruction. Use anonymous distant or helmeted figures, with no recognizable portraits of any real commander. No text, numerals, labels, lettering on flags, signatures, watermarks, or logos. Full-bleed historical scene, with no frames or biomechanical ornament. Keep it non-graphic, with no visible injuries or gore. Match the fine linework, gray tonal range, and landscape composition of the attached engraving references.
+Create one landscape 3:2 illustration, 1536 × 1024 pixels, for the reveal page of an illustrated history game. Render it as a 17th-19th-century copperplate book engraving, with fine incised hatching and cross-hatching in black ink on off-white paper. Strictly monochrome. Match the delicate line density, atmospheric depth and open highlights of the attached Battluria engravings. Use them for style only. Full-bleed, evocative historical illustration with anonymous figures, no recognizable portraits of real commanders, no injury detail or gore, no border, no text, no readable flag lettering, no logos or signatures.
 
-Gravelines, 1588. At night, several small burning fireships drift across dark water toward a crowded fleet of tall late-16th-century sailing ships at anchor. Set the pale fires and their broken reflections low in the foreground, with anchored galleons, towering rigging, and furled sails filling the right and middle distance. Show fire only as bare paper and fine black lines against a heavily cross-hatched night sky, with the thin illumination catching the edges of nearby hulls. Use a broad view from just above the waterline, with the vessels and dark sea as the subjects.
+Gravelines, 1588. A nocturnal view across dark water. On the left and across the middle, seven small late-16th-century sailing ships drift in a staggered line with the wind and tide toward a crowded fleet of tall galleons at anchor on the right. Draw each burning vessel as a seaworthy wooden sailing ship with a deep hull, one or two tall masts, yards, shrouds and torn sailcloth. Flames climb the rigging and surround the yards high above the decks. Keep the burning ships large enough to identify as sailing vessels. Several galleons are still anchored with sails furled. On nearer galleons crews cut anchor cables at the bows and shake out their topsails as the ships start to turn away. Keep the distant masts clear through the smoke. Use open paper for fire and broken white reflections on the sea, against fine black cross-hatching in the night sky.
+```
+
+```text
 Match the provided engraving references in line density, atmospheric depth, and the contrast of dark ink with light paper. Use the references for style only.
 
 Little Bighorn, 1876. A few cavalrymen stand by their horses on a grassy hill above a winding river valley. A large camp of tipis spreads along the low ground below. Bands of drifting dust and smoke make the scene tense while the river bend, hill and camp stay distinct. Use a broad elevated view and small anonymous figures.
