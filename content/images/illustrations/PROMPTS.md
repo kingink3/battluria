@@ -210,3 +210,9 @@ Quebec, 1759. At night, soldiers climb a steep wooded cliff above a wide river a
 
 Use the two attached existing engravings as style references for the density of the linework, the depth of the landscape, and the balance of dark ink and open paper. Compose a new image from the scene description.
 ```
+
+## cc-las-navas-de-tolosa-1212
+
+```text
+Create one full-bleed landscape 3:2 illustration (1536 × 1024) for a history game. Render it as a 17th-19th-century copperplate engraving, using very fine black-ink hatching and cross-hatching on light off-white paper. Strictly monochrome. Use the attached Battluria engravings only as style references for line density, tonal contrast, and atmospheric perspective. The Battle of Las Navas de Tolosa, 1212. Viewed from high in a narrow, steep-sided rocky mountain gorge, a shepherd on foot with a plain walking staff leads a long medieval army down a winding track. The shepherd and the first soldiers are on the lower stretch of the same downhill trail, with the rest of the column visibly following behind. Beyond the mouth of the gorge a vast tent camp spreads across the open plain far below. Use dark deeply etched near rocks and progressively lighter fine marks toward the plain. Keep the figures anonymous and the scene evocative. No recognizable portraits of real commanders, no gore, no text, no readable flag lettering, no logos, no signature, no border.
+```
