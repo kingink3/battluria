@@ -1,11 +1,11 @@
 # One-off: run the Which Century? importer on a GitHub runner (it has internet).
-# Read-only: uploads the result as an artifact; Claude commits it to PR #22 and deletes this workflow.
+# Commits the result to this branch only (owner OK 2026-12-10); Claude moves it to PR #22 and deletes this workflow.
 name: Fetch museum objects (one-off)
 on:
   push:
     branches: [claude/fetch-objects]
 permissions:
-  contents: read
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-24.04
@@ -25,11 +25,12 @@ jobs:
       - name: Import
         run: node scripts/fetch-objects.mjs 2>&1 | tee fetch.log
       - run: npm run validate 2>&1 | tee -a fetch.log
-      - uses: actions/upload-artifact@v4
-        with:
-          name: which-century
-          path: |
-            content/which-century.json
-            content/images/objects/
-            fetch.log
-          retention-days: 3
+      - name: Commit the result to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          mkdir -p content/sources && cp fetch.log content/sources/fetch-objects.log
+          git add content/which-century.json content/images/objects content/sources/fetch-objects.log
+          git add -u content/images/objects || true
+          git commit -m "Which Century? import from the Cleveland Museum of Art (runner)" || echo "nothing to commit"
+          git push origin HEAD:claude/fetch-objects
