@@ -45,13 +45,15 @@ describe("card selection", () => {
   });
 
   it("uses only unseen eligible cards and refills their mechanic after exhaustion", () => {
-    const onlyCentury = groupCards(deck.wc);
-    const seen = { ...emptySeen(), wc: [deck.wc[0].id, deck.wc[1].id] };
+    // Three easy cards: the first rounds only draw difficulty 1, and one difficulty keeps the order fixed.
+    const pool = deck.wc.filter(card => card.difficulty === 1).slice(0, 3);
+    const onlyCentury = groupCards(pool);
+    const seen = { ...emptySeen(), wc: [pool[0].id, pool[1].id] };
     const first = drawSurvival(onlyCentury, { ...original, seen }, 1, () => 0)!;
-    expect(first.card.id).toBe(deck.wc[2].id);
+    expect(first.card.id).toBe(pool[2].id);
     const refill = drawSurvival(onlyCentury, first.state, 2, () => 0)!;
-    expect(refill.card.id).toBe(deck.wc[0].id);
-    expect(refill.state.seen.wc).toEqual([deck.wc[0].id]);
+    expect(refill.card.id).toBe(pool[0].id);
+    expect(refill.state.seen.wc).toEqual([pool[0].id]);
   });
 
   it("does not refill a pool while a blocked battle is still unseen", () => {
