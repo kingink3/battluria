@@ -1,0 +1,35 @@
+# One-off: run the Which Century? importer on a GitHub runner (it has internet).
+# Read-only: uploads the result as an artifact; Claude commits it to PR #22 and deletes this workflow.
+name: Fetch museum objects (one-off)
+on:
+  push:
+    branches: [claude/fetch-objects]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: ImageMagick with WebP
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick webp
+          command -v magick || sudo ln -s "$(command -v convert)" /usr/local/bin/magick
+          magick -list format | grep -i webp
+      - run: npm ci
+      - name: Import
+        run: node scripts/fetch-objects.mjs 2>&1 | tee fetch.log
+      - run: npm run validate 2>&1 | tee -a fetch.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: which-century
+          path: |
+            content/which-century.json
+            content/images/objects/
+            fetch.log
+          retention-days: 3
