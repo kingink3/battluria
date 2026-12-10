@@ -40,6 +40,7 @@ describe("card validation", () => {
   it("rejects a draft in the production deck and compiles only checked cards", () => {
     expect(validateDeck(readDeck(), { production: true }).join("\n")).toContain("draft in the production deck");
     expect(Object.values(loadDeck(false)).flat().every(card => card.status === "checked")).toBe(true);
-    expect(loadDeck(true).wc.some(card => card.placeholder)).toBe(true);
+    expect(Object.values(loadDeck(true)).flat().length).toBeGreaterThan(Object.values(loadDeck(false)).flat().length);
+    expect(loadDeck(true).wc.some(card => card.placeholder)).toBe(false);
   });
 });
