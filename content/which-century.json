@@ -1,59 +1,1566 @@
 [
   {
-    "id": "wc-placeholder-1",
+    "id": "wc-sword-1923-1121",
     "mechanic": "wc",
     "battle_id": null,
-    "century": 13,
-    "difficulty": 1,
-    "sources": [],
+    "century": 14,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Sword",
+        "url": "https://clevelandart.org/art/1923.1121"
+      }
+    ],
     "status": "draft",
-    "placeholder": true,
-    "object_type": "Object image placeholder 1",
-    "image": "images/objects/placeholder-1.png",
-    "title": "Which Century? demo card 1",
-    "museum": null,
-    "object_url": null,
-    "date_label": "Demo answer: 1250-1290 (synthetic)",
-    "year_low": 1250,
-    "year_high": 1290,
-    "licence": "CC0-1.0"
+    "object_type": "Sword",
+    "image": "images/objects/wc-sword-1923-1121.webp",
+    "title": "Sword",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1923.1121",
+    "date_label": "c. 1350",
+    "year_low": 1345,
+    "year_high": 1355,
+    "licence": "CC0"
   },
   {
-    "id": "wc-placeholder-2",
+    "id": "wc-sword-1921-1252",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Sword",
+        "url": "https://clevelandart.org/art/1921.1252"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Sword",
+    "image": "images/objects/wc-sword-1921-1252.webp",
+    "title": "Sword",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1921.1252",
+    "date_label": "c. 1400",
+    "year_low": 1395,
+    "year_high": 1405,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-helmet-visor-1923-1119",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Visor",
+        "url": "https://clevelandart.org/art/1923.1119"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Helmet visor",
+    "image": "images/objects/wc-helmet-visor-1923-1119.webp",
+    "title": "Visor",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1923.1119",
+    "date_label": "c. 1400",
+    "year_low": 1395,
+    "year_high": 1405,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-mitten-gauntlet-1916-1645",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Gothic Mitten Gauntlet",
+        "url": "https://clevelandart.org/art/1916.1645"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Mitten gauntlet",
+    "image": "images/objects/wc-mitten-gauntlet-1916-1645.webp",
+    "title": "Gothic Mitten Gauntlet",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1645",
+    "date_label": "c. 1450",
+    "year_low": 1445,
+    "year_high": 1455,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-kettle-hat-1916-1919",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art -  Kettle Hat (War Hat)",
+        "url": "https://clevelandart.org/art/1916.1919"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Kettle hat",
+    "image": "images/objects/wc-kettle-hat-1916-1919.webp",
+    "title": " Kettle Hat (War Hat)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1919",
+    "date_label": "c. 1460",
+    "year_low": 1455,
+    "year_high": 1465,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-armet-1916-1551",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Armet à Rondelle",
+        "url": "https://clevelandart.org/art/1916.1551"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Armet",
+    "image": "images/objects/wc-armet-1916-1551.webp",
+    "title": "Armet à Rondelle",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1551",
+    "date_label": "c. 1460-75",
+    "year_low": 1455,
+    "year_high": 1480,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-crossbow-1916-1725",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Crossbow",
+        "url": "https://clevelandart.org/art/1916.1725"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Crossbow",
+    "image": "images/objects/wc-crossbow-1916-1725.webp",
+    "title": "Crossbow",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1725",
+    "date_label": "c. 1460-70",
+    "year_low": 1455,
+    "year_high": 1475,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-kettle-hat-1916-1565",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - War Hat (or Kettle Hat)",
+        "url": "https://clevelandart.org/art/1916.1565"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Kettle hat",
+    "image": "images/objects/wc-kettle-hat-1916-1565.webp",
+    "title": "War Hat (or Kettle Hat)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1565",
+    "date_label": "c. 1475-1500",
+    "year_low": 1475,
+    "year_high": 1500,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-halberd-1916-1556",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Halberd",
+        "url": "https://clevelandart.org/art/1916.1556"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Halberd",
+    "image": "images/objects/wc-halberd-1916-1556.webp",
+    "title": "Halberd",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1556",
+    "date_label": "c. 1480-1500",
+    "year_low": 1480,
+    "year_high": 1500,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-cabacete-helmet-2012-39",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Cabacete (Helmet)",
+        "url": "https://clevelandart.org/art/2012.39"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Cabacete (helmet)",
+    "image": "images/objects/wc-cabacete-helmet-2012-39.webp",
+    "title": "Cabacete (Helmet)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2012.39",
+    "date_label": "c. 1480s-90s",
+    "year_low": 1480,
+    "year_high": 1500,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-sallet-with-visor-2014-393",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 15,
+    "difficulty": 1,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Visored Sallet",
+        "url": "https://clevelandart.org/art/2014.393"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Sallet with visor",
+    "image": "images/objects/wc-sallet-with-visor-2014-393.webp",
+    "title": "Visored Sallet",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2014.393",
+    "date_label": "c. 1490-1500",
+    "year_low": 1485,
+    "year_high": 1505,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-field-armour-2012-38",
     "mechanic": "wc",
     "battle_id": null,
     "century": 16,
     "difficulty": 1,
-    "sources": [],
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Field Armor in Maximilian Style",
+        "url": "https://clevelandart.org/art/2012.38"
+      }
+    ],
     "status": "draft",
-    "placeholder": true,
-    "object_type": "Object image placeholder 2",
-    "image": "images/objects/placeholder-2.png",
-    "title": "Which Century? demo card 2",
-    "museum": null,
-    "object_url": null,
-    "date_label": "Demo answer: 1520-1570 (synthetic)",
-    "year_low": 1520,
-    "year_high": 1570,
-    "licence": "CC0-1.0"
+    "object_type": "Field armour",
+    "image": "images/objects/wc-field-armour-2012-38.webp",
+    "title": "Field Armor in Maximilian Style",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2012.38",
+    "date_label": "c. 1510-15",
+    "year_low": 1505,
+    "year_high": 1520,
+    "licence": "CC0"
   },
   {
-    "id": "wc-placeholder-3",
+    "id": "wc-burgonet-1916-1642",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Burgonet",
+        "url": "https://clevelandart.org/art/1916.1642"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Burgonet",
+    "image": "images/objects/wc-burgonet-1916-1642.webp",
+    "title": "Burgonet",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1642",
+    "date_label": "c. 1510-40",
+    "year_low": 1505,
+    "year_high": 1545,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-half-shaffron-horse-head-defence-1916-1526",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Demi-Chanfron",
+        "url": "https://clevelandart.org/art/1916.1526"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Half shaffron (horse head defence)",
+    "image": "images/objects/wc-half-shaffron-horse-head-defence-1916-1526.webp",
+    "title": "Demi-Chanfron",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1526",
+    "date_label": "c. 1550",
+    "year_low": 1545,
+    "year_high": 1555,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-burgonet-1916-1804-a",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Triple-Crested Burgonet",
+        "url": "https://clevelandart.org/art/1916.1804.a"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Burgonet",
+    "image": "images/objects/wc-burgonet-1916-1804-a.webp",
+    "title": "Triple-Crested Burgonet",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1804.a",
+    "date_label": "c. 1560-70",
+    "year_low": 1560,
+    "year_high": 1570,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-round-shield-1916-1504",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Rondache (Round Shield)",
+        "url": "https://clevelandart.org/art/1916.1504"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Round shield",
+    "image": "images/objects/wc-round-shield-1916-1504.webp",
+    "title": "Rondache (Round Shield)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1504",
+    "date_label": "c. 1570",
+    "year_low": 1565,
+    "year_high": 1575,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-two-handed-sword-1916-1508",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Two-Handed Sword of the State Guard of Julius of Brunswick-Lunüneburg",
+        "url": "https://clevelandart.org/art/1916.1508"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Two-handed sword",
+    "image": "images/objects/wc-two-handed-sword-1916-1508.webp",
+    "title": "Two-Handed Sword of the State Guard of Julius of Brunswick-Lunüneburg",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1508",
+    "date_label": "1574",
+    "year_low": 1574,
+    "year_high": 1574,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-wheel-lock-pistol-1916-672",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 1,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Wheel-Lock Hunting Pistol",
+        "url": "https://clevelandart.org/art/1916.672"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Wheel-lock pistol",
+    "image": "images/objects/wc-wheel-lock-pistol-1916-672.webp",
+    "title": "Wheel-Lock Hunting Pistol",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.672",
+    "date_label": "1578",
+    "year_low": 1578,
+    "year_high": 1578,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-morion-1916-1085",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 16,
+    "difficulty": 1,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Peaked Morion",
+        "url": "https://clevelandart.org/art/1916.1085"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Morion",
+    "image": "images/objects/wc-morion-1916-1085.webp",
+    "title": "Peaked Morion",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1085",
+    "date_label": "c. 1580-90",
+    "year_low": 1580,
+    "year_high": 1590,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-cuirassier-armour-2012-37",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 1,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Cuirassier's Armor",
+        "url": "https://clevelandart.org/art/2012.37"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Cuirassier armour",
+    "image": "images/objects/wc-cuirassier-armour-2012-37.webp",
+    "title": "Cuirassier's Armor",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2012.37",
+    "date_label": "c. 1600-20",
+    "year_low": 1595,
+    "year_high": 1625,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-helmet-2013-50",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Savoyard Helmet (Todenkopf)",
+        "url": "https://clevelandart.org/art/2013.50"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Helmet",
+    "image": "images/objects/wc-helmet-2013-50.webp",
+    "title": "Savoyard Helmet (Todenkopf)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2013.50",
+    "date_label": "c. 1600-20",
+    "year_low": 1595,
+    "year_high": 1625,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-wheel-lock-rifle-1919-65",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Wheel-Lock Rifle",
+        "url": "https://clevelandart.org/art/1919.65"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Wheel-lock rifle",
+    "image": "images/objects/wc-wheel-lock-rifle-1919-65.webp",
+    "title": "Wheel-Lock Rifle",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1919.65",
+    "date_label": "1618",
+    "year_low": 1618,
+    "year_high": 1618,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-pikemans-armour-1923-1063",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 1,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Pikeman’s Armor",
+        "url": "https://clevelandart.org/art/1923.1063"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Pikeman's armour",
+    "image": "images/objects/wc-pikemans-armour-1923-1063.webp",
+    "title": "Pikeman’s Armor",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1923.1063",
+    "date_label": "c. 1620-30",
+    "year_low": 1615,
+    "year_high": 1635,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-wheel-lock-rifle-1916-1782",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Tschinki (Wheel-Lock Hunting Rifle)",
+        "url": "https://clevelandart.org/art/1916.1782"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Wheel-lock rifle",
+    "image": "images/objects/wc-wheel-lock-rifle-1916-1782.webp",
+    "title": "Tschinki (Wheel-Lock Hunting Rifle)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1782",
+    "date_label": "c. 1630-50",
+    "year_low": 1630,
+    "year_high": 1650,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-cup-hilted-rapier-1916-1810",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Cup-Hilted Rapier",
+        "url": "https://clevelandart.org/art/1916.1810"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Cup-hilted rapier",
+    "image": "images/objects/wc-cup-hilted-rapier-1916-1810.webp",
+    "title": "Cup-Hilted Rapier",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1810",
+    "date_label": "c. 1650",
+    "year_low": 1645,
+    "year_high": 1655,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-pair-of-flintlock-pistols-1916-52",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Pair of Flintlock Pistols",
+        "url": "https://clevelandart.org/art/1916.52"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Pair of flintlock pistols",
+    "image": "images/objects/wc-pair-of-flintlock-pistols-1916-52.webp",
+    "title": "Pair of Flintlock Pistols",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.52",
+    "date_label": "c. 1670",
+    "year_low": 1665,
+    "year_high": 1675,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-plug-bayonet-1916-1659",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 17,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Officer's Plug Bayonette",
+        "url": "https://clevelandart.org/art/1916.1659"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Plug bayonet",
+    "image": "images/objects/wc-plug-bayonet-1916-1659.webp",
+    "title": "Officer's Plug Bayonette",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1659",
+    "date_label": "c.1690",
+    "year_low": 1685,
+    "year_high": 1695,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-matchlock-musket-1916-828",
     "mechanic": "wc",
     "battle_id": null,
     "century": 18,
-    "difficulty": 1,
-    "sources": [],
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Matchlock Musket",
+        "url": "https://clevelandart.org/art/1916.828"
+      }
+    ],
     "status": "draft",
-    "placeholder": true,
-    "object_type": "Object image placeholder 3",
-    "image": "images/objects/placeholder-3.png",
-    "title": "Which Century? demo card 3",
-    "museum": null,
-    "object_url": null,
-    "date_label": "Demo answer: 1730-1780 (synthetic)",
-    "year_low": 1730,
-    "year_high": 1780,
-    "licence": "CC0-1.0"
+    "object_type": "Matchlock musket",
+    "image": "images/objects/wc-matchlock-musket-1916-828.webp",
+    "title": "Matchlock Musket",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.828",
+    "date_label": "c. 1750",
+    "year_low": 1700,
+    "year_high": 1710,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-flintlock-pistol-1916-50-1",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Flintlock Pistol (1 of 2)",
+        "url": "https://clevelandart.org/art/1916.50.1"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Flintlock pistol",
+    "image": "images/objects/wc-flintlock-pistol-1916-50-1.webp",
+    "title": "Flintlock Pistol (1 of 2)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.50.1",
+    "date_label": "early 1700s",
+    "year_low": 1700,
+    "year_high": 1725,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-basket-hilted-broadsword-1916-693",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Schiavona Broadsword",
+        "url": "https://clevelandart.org/art/1916.693"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Basket-hilted broadsword",
+    "image": "images/objects/wc-basket-hilted-broadsword-1916-693.webp",
+    "title": "Schiavona Broadsword",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.693",
+    "date_label": "early 1700s",
+    "year_low": 1700,
+    "year_high": 1725,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-parade-halberd-2007-164",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Parade Halberd (from the bodyguard of Ludwig Rudolf, Duke of Brunswick- Wolfenbüttel [1671-1735])",
+        "url": "https://clevelandart.org/art/2007.164"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Parade halberd",
+    "image": "images/objects/wc-parade-halberd-2007-164.webp",
+    "title": "Parade Halberd (from the bodyguard of Ludwig Rudolf, Duke of Brunswick- Wolfenbüttel [1671-1735])",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2007.164",
+    "date_label": "1717",
+    "year_low": 1717,
+    "year_high": 1717,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-partisan-1951-352",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Partisan",
+        "url": "https://clevelandart.org/art/1951.352"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Partisan",
+    "image": "images/objects/wc-partisan-1951-352.webp",
+    "title": "Partisan",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1951.352",
+    "date_label": "1729-32",
+    "year_low": 1729,
+    "year_high": 1732,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-small-sword-1916-1094",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Small Sword",
+        "url": "https://clevelandart.org/art/1916.1094"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Small sword",
+    "image": "images/objects/wc-small-sword-1916-1094.webp",
+    "title": "Small Sword",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1094",
+    "date_label": "c.1750-60",
+    "year_low": 1745,
+    "year_high": 1765,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-court-sword-1916-1095",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Court Sword",
+        "url": "https://clevelandart.org/art/1916.1095"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Court sword",
+    "image": "images/objects/wc-court-sword-1916-1095.webp",
+    "title": "Court Sword",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.1095",
+    "date_label": "c. 1790",
+    "year_low": 1785,
+    "year_high": 1795,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-flintlock-pistol-1916-49",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 18,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Flintlock Pistol",
+        "url": "https://clevelandart.org/art/1916.49"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Flintlock pistol",
+    "image": "images/objects/wc-flintlock-pistol-1916-49.webp",
+    "title": "Flintlock Pistol",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1916.49",
+    "date_label": "1788",
+    "year_low": 1788,
+    "year_high": 1788,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-carved-ivory-plaque-1978-40",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Plaque: The Journey to Bethlehem",
+        "url": "https://clevelandart.org/art/1978.40"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Carved ivory plaque",
+    "image": "images/objects/wc-carved-ivory-plaque-1978-40.webp",
+    "title": "Plaque: The Journey to Bethlehem",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1978.40",
+    "date_label": "c. 1100-1120",
+    "year_low": 1100,
+    "year_high": 1120,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-crucifix-figure-1980-1",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Corpus from a Crucifix",
+        "url": "https://clevelandart.org/art/1980.1"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Crucifix figure",
+    "image": "images/objects/wc-crucifix-figure-1980-1.webp",
+    "title": "Corpus from a Crucifix",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1980.1",
+    "date_label": "c. 1130-1140",
+    "year_low": 1130,
+    "year_high": 1140,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-altar-cross-with-stand-1944-320",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Altar Cross with Stand",
+        "url": "https://clevelandart.org/art/1944.320"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Altar cross with stand",
+    "image": "images/objects/wc-altar-cross-with-stand-1944-320.webp",
+    "title": "Altar Cross with Stand",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1944.320",
+    "date_label": "1140-1150",
+    "year_low": 1140,
+    "year_high": 1150,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-incense-burner-and-stand-1926-555",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Incense Burner and Stand for an Altar Cross",
+        "url": "https://clevelandart.org/art/1926.555"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Incense burner and stand",
+    "image": "images/objects/wc-incense-burner-and-stand-1926-555.webp",
+    "title": "Incense Burner and Stand for an Altar Cross",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1926.555",
+    "date_label": "1150-75",
+    "year_low": 1150,
+    "year_high": 1175,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-pair-of-stone-guardian-griffins-1928-861",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Guardian Griffin (pair)",
+        "url": "https://clevelandart.org/art/1928.861"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Pair of stone guardian griffins",
+    "image": "images/objects/wc-pair-of-stone-guardian-griffins-1928-861.webp",
+    "title": "Guardian Griffin (pair)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1928.861",
+    "date_label": "1150-1175",
+    "year_low": 1150,
+    "year_high": 1175,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-enamelled-pendant-1926-428",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Pendant with the Virgin and Child",
+        "url": "https://clevelandart.org/art/1926.428"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Enamelled pendant",
+    "image": "images/objects/wc-enamelled-pendant-1926-428.webp",
+    "title": "Pendant with the Virgin and Child",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1926.428",
+    "date_label": "c. 1160-1170",
+    "year_low": 1160,
+    "year_high": 1170,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-arm-shaped-reliquary-1930-739",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Arm Reliquary of the Apostles",
+        "url": "https://clevelandart.org/art/1930.739"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Arm-shaped reliquary",
+    "image": "images/objects/wc-arm-shaped-reliquary-1930-739.webp",
+    "title": "Arm Reliquary of the Apostles",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1930.739",
+    "date_label": "c. 1190",
+    "year_low": 1180,
+    "year_high": 1200,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-enamelled-cross-1923-1051",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 12,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - The \"Spitzer Cross\"",
+        "url": "https://clevelandart.org/art/1923.1051"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Enamelled cross",
+    "image": "images/objects/wc-enamelled-cross-1923-1051.webp",
+    "title": "The \"Spitzer Cross\"",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1923.1051",
+    "date_label": "c. 1190",
+    "year_low": 1185,
+    "year_high": 1195,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-lion-shaped-water-vessel-1972-167",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Lion Aquamanile",
+        "url": "https://clevelandart.org/art/1972.167"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Lion-shaped water vessel",
+    "image": "images/objects/wc-lion-shaped-water-vessel-1972-167.webp",
+    "title": "Lion Aquamanile",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1972.167",
+    "date_label": "1200-1250",
+    "year_low": 1200,
+    "year_high": 1250,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-reliquary-cross-with-panel-1952-89",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Reliquary of the True Cross",
+        "url": "https://clevelandart.org/art/1952.89"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Reliquary cross with panel",
+    "image": "images/objects/wc-reliquary-cross-with-panel-1952-89.webp",
+    "title": "Reliquary of the True Cross",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1952.89",
+    "date_label": "c. 1214",
+    "year_low": 1214,
+    "year_high": 1214,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-painted-crucifix-with-scenes-1995-5",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Crucifix with Scenes of the Passion",
+        "url": "https://clevelandart.org/art/1995.5"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Painted crucifix with scenes",
+    "image": "images/objects/wc-painted-crucifix-with-scenes-1995-5.webp",
+    "title": "Crucifix with Scenes of the Passion",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1995.5",
+    "date_label": "c. 1230-40",
+    "year_low": 1225,
+    "year_high": 1245,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-stone-head-from-a-cathedral-portal-1978-56-2",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Head of an Apostle from the South Portal of the Cathedral of Thérouanne",
+        "url": "https://clevelandart.org/art/1978.56.2"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Stone head from a cathedral portal",
+    "image": "images/objects/wc-stone-head-from-a-cathedral-portal-1978-56-2.webp",
+    "title": "Head of an Apostle from the South Portal of the Cathedral of Thérouanne",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1978.56.2",
+    "date_label": "c. 1235-1240",
+    "year_low": 1230,
+    "year_high": 1240,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-leaf-from-a-latin-bible-2011-53",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Leaf from a Latin Bible: Initial P: St. Paul with a Sword and a Book",
+        "url": "https://clevelandart.org/art/2011.53"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Leaf from a Latin Bible",
+    "image": "images/objects/wc-leaf-from-a-latin-bible-2011-53.webp",
+    "title": "Leaf from a Latin Bible: Initial P: St. Paul with a Sword and a Book",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2011.53",
+    "date_label": "c. 1230-40",
+    "year_low": 1225,
+    "year_high": 1245,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-carved-virgin-and-child-2014-392",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Virgin and Child",
+        "url": "https://clevelandart.org/art/2014.392"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Carved Virgin and Child",
+    "image": "images/objects/wc-carved-virgin-and-child-2014-392.webp",
+    "title": "Virgin and Child",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2014.392",
+    "date_label": "late 1200s",
+    "year_low": 1250,
+    "year_high": 1299,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-leaf-from-a-psalter-1985-82",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Single Leaf Excised from a Psalter: Initial D[ominus illuminatio mea] with Samuel Anointing David",
+        "url": "https://clevelandart.org/art/1985.82"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Leaf from a psalter",
+    "image": "images/objects/wc-leaf-from-a-psalter-1985-82.webp",
+    "title": "Single Leaf Excised from a Psalter: Initial D[ominus illuminatio mea] with Samuel Anointing David",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1985.82",
+    "date_label": "c. 1270-1290",
+    "year_low": 1270,
+    "year_high": 1290,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-bifolium-from-a-bible-1959-272",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 13,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Bifolium from a Bible: Initial E[t factum est] with Ezekiel",
+        "url": "https://clevelandart.org/art/1959.272"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Bifolium from a Bible",
+    "image": "images/objects/wc-bifolium-from-a-bible-1959-272.webp",
+    "title": "Bifolium from a Bible: Initial E[t factum est] with Ezekiel",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1959.272",
+    "date_label": "c. 1290",
+    "year_low": 1285,
+    "year_high": 1295,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-table-fountain-1924-859",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Table Fountain",
+        "url": "https://clevelandart.org/art/1924.859"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Table fountain",
+    "image": "images/objects/wc-table-fountain-1924-859.webp",
+    "title": "Table Fountain",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1924.859",
+    "date_label": "c. 1320-40",
+    "year_low": 1320,
+    "year_high": 1340,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-ivory-mirror-case-1940-1200",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Mirror Case with a Couple Playing Chess",
+        "url": "https://clevelandart.org/art/1940.1200"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Ivory mirror case",
+    "image": "images/objects/wc-ivory-mirror-case-1940-1200.webp",
+    "title": "Mirror Case with a Couple Playing Chess",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1940.1200",
+    "date_label": "1325-50",
+    "year_low": 1325,
+    "year_high": 1350,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-three-ivory-casket-panels-1978-39",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Set of Three Panels from a Casket with Scenes from Courtly Romances",
+        "url": "https://clevelandart.org/art/1978.39"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Three ivory casket panels",
+    "image": "images/objects/wc-three-ivory-casket-panels-1978-39.webp",
+    "title": "Set of Three Panels from a Casket with Scenes from Courtly Romances",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1978.39",
+    "date_label": "c. 1330-50",
+    "year_low": 1330,
+    "year_high": 1350,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-initial-from-a-law-book-1953-637",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Initial E from a Municipal Law Book: The Last Judgment",
+        "url": "https://clevelandart.org/art/1953.637"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Initial from a law book",
+    "image": "images/objects/wc-initial-from-a-law-book-1953-637.webp",
+    "title": "Initial E from a Municipal Law Book: The Last Judgment",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1953.637",
+    "date_label": "c. 1330",
+    "year_low": 1325,
+    "year_high": 1335,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-carved-angel-1954-387",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - The Archangel Gabriel from an Annunciation Group",
+        "url": "https://clevelandart.org/art/1954.387"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Carved angel",
+    "image": "images/objects/wc-carved-angel-1954-387.webp",
+    "title": "The Archangel Gabriel from an Annunciation Group",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1954.387",
+    "date_label": "c. 1350",
+    "year_low": 1345,
+    "year_high": 1355,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-illuminated-missal-1962-287",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - The Gotha Missal",
+        "url": "https://clevelandart.org/art/1962.287"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Illuminated missal",
+    "image": "images/objects/wc-illuminated-missal-1962-287.webp",
+    "title": "The Gotha Missal",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1962.287",
+    "date_label": "c. 1375",
+    "year_low": 1370,
+    "year_high": 1380,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-womans-belt-1930-742",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Belt for a Lady's Dress",
+        "url": "https://clevelandart.org/art/1930.742"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Woman's belt",
+    "image": "images/objects/wc-womans-belt-1930-742.webp",
+    "title": "Belt for a Lady's Dress",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1930.742",
+    "date_label": "c. 1375-1400",
+    "year_low": 1370,
+    "year_high": 1405,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-painted-panel-with-a-kneeling-monk-1964-454",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 14,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Calvary with a Carthusian Monk",
+        "url": "https://clevelandart.org/art/1964.454"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Painted panel with a kneeling monk",
+    "image": "images/objects/wc-painted-panel-with-a-kneeling-monk-1964-454.webp",
+    "title": "Calvary with a Carthusian Monk",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1964.454",
+    "date_label": "1389-95",
+    "year_low": 1389,
+    "year_high": 1395,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-silver-covered-tureen-on-stand-1968-242",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Covered Tureen on Stand",
+        "url": "https://clevelandart.org/art/1968.242"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Silver covered tureen on stand",
+    "image": "images/objects/wc-silver-covered-tureen-on-stand-1968-242.webp",
+    "title": "Covered Tureen on Stand",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1968.242",
+    "date_label": "1812",
+    "year_low": 1812,
+    "year_high": 1812,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-silver-wine-ewer-1943-181",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Wine Ewer",
+        "url": "https://clevelandart.org/art/1943.181"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Silver wine ewer",
+    "image": "images/objects/wc-silver-wine-ewer-1943-181.webp",
+    "title": "Wine Ewer",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1943.181",
+    "date_label": "1815",
+    "year_low": 1815,
+    "year_high": 1815,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-silver-ewer-1980-183",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Ewer (aiguière)",
+        "url": "https://clevelandart.org/art/1980.183"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Silver ewer",
+    "image": "images/objects/wc-silver-ewer-1980-183.webp",
+    "title": "Ewer (aiguière)",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1980.183",
+    "date_label": "c. 1817",
+    "year_low": 1812,
+    "year_high": 1822,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-sideboard-1985-72",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Sideboard",
+        "url": "https://clevelandart.org/art/1985.72"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Sideboard",
+    "image": "images/objects/wc-sideboard-1985-72.webp",
+    "title": "Sideboard",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1985.72",
+    "date_label": "c. 1855",
+    "year_low": 1850,
+    "year_high": 1860,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-fire-screen-1997-58",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Fire Screen",
+        "url": "https://clevelandart.org/art/1997.58"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Fire screen",
+    "image": "images/objects/wc-fire-screen-1997-58.webp",
+    "title": "Fire Screen",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1997.58",
+    "date_label": "c. 1878-80",
+    "year_low": 1878,
+    "year_high": 1880,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-enamelled-wall-charger-1985-69",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Wall Charger Depicting Two Birds",
+        "url": "https://clevelandart.org/art/1985.69"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Enamelled wall charger",
+    "image": "images/objects/wc-enamelled-wall-charger-1985-69.webp",
+    "title": "Wall Charger Depicting Two Birds",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1985.69",
+    "date_label": "1879",
+    "year_low": 1879,
+    "year_high": 1879,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-jewelled-egg-with-surprises-1966-436",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 1,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Lapis Lazuli Easter Egg",
+        "url": "https://clevelandart.org/art/1966.436"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Jewelled egg with surprises",
+    "image": "images/objects/wc-jewelled-egg-with-surprises-1966-436.webp",
+    "title": "Lapis Lazuli Easter Egg",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1966.436",
+    "date_label": "c. 1885-90",
+    "year_low": 1880,
+    "year_high": 1900,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-ceramic-vase-2017-208",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 3,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Vase",
+        "url": "https://clevelandart.org/art/2017.208"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Ceramic vase",
+    "image": "images/objects/wc-ceramic-vase-2017-208.webp",
+    "title": "Vase",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/2017.208",
+    "date_label": "1889",
+    "year_low": 1889,
+    "year_high": 1889,
+    "licence": "CC0"
+  },
+  {
+    "id": "wc-armchair-1990-91",
+    "mechanic": "wc",
+    "battle_id": null,
+    "century": 19,
+    "difficulty": 2,
+    "sources": [
+      {
+        "title": "Cleveland Museum of Art - Armchair",
+        "url": "https://clevelandart.org/art/1990.91"
+      }
+    ],
+    "status": "draft",
+    "object_type": "Armchair",
+    "image": "images/objects/wc-armchair-1990-91.webp",
+    "title": "Armchair",
+    "museum": "Cleveland Museum of Art",
+    "object_url": "https://clevelandart.org/art/1990.91",
+    "date_label": "c. 1891-93",
+    "year_low": 1891,
+    "year_high": 1893,
+    "licence": "CC0"
   }
 ]
